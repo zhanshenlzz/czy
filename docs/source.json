@@ -5498,6 +5498,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.zephyr.breeze@3.1.4/Breeze-3.1.4.ipa",
       "size": 29177806,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback-iOS",
+      "subtitle": "娱乐",
+      "localizedDescription": "现代漫画阅读器，支持扩展源",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/dev.faizandurrani.moe.paperback.app.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "0.8.11",
+          "date": "2026-12-22T12:13:57.637Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
+          "size": 13597210,
+          "minOSVersion": "13.0",
+          "localizedDescription": "官方 0.8.11 首次收录"
+        }
+      ],
+      "version": "0.8.11",
+      "versionDate": "2026-12-22T12:13:57.637Z",
+      "versionDescription": "官方 0.8.11 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
+      "size": 13597210,
+      "minOSVersion": "13.0"
     }
   ],
   "news": [

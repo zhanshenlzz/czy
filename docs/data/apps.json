@@ -5200,6 +5200,30 @@
       "localizedDescription": "Flutter 漫画阅读器，支持插件源",
       "icon": "icons/com.zephyr.breeze.png",
       "sourceIssue": 13
+    },
+    {
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "versions": [
+        {
+          "version": "0.8.11",
+          "build": "2",
+          "date": "2026-12-22T12:13:57.637Z",
+          "size": 13597210,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
+          "notes": "官方 0.8.11 首次收录",
+          "notesAuto": false,
+          "issue": 14,
+          "releaseTag": "dev.faizandurrani.moe.paperback.app@0.8.11"
+        }
+      ],
+      "name": "Paperback",
+      "developerName": "Paperback-iOS",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "现代漫画阅读器，支持扩展源",
+      "icon": "icons/dev.faizandurrani.moe.paperback.app.png",
+      "sourceIssue": 14
     }
   ]
 }

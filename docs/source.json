@@ -3112,6 +3112,32 @@
       "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.2.0/Crest_1.2.0_Sideload_1.ipa",
       "size": 6926547,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "红果短剧",
+      "bundleIdentifier": "com.phoenix.video",
+      "developerName": "",
+      "subtitle": "娱乐",
+      "localizedDescription": "红果短剧 v7.4.5",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.phoenix.video.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "7.4.5",
+          "date": "2026-12-22T11:37:49.594Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.phoenix.video@7.4.5/com.phoenix.video-7.4.5.ipa",
+          "size": 355069033,
+          "minOSVersion": "15.0.1",
+          "localizedDescription": "v7.4.5（构建 7.4.5.33）首次收录\n安装包 339 MB · 最低 iOS 15.0.1"
+        }
+      ],
+      "version": "7.4.5",
+      "versionDate": "2026-12-22T11:37:49.594Z",
+      "versionDescription": "v7.4.5（构建 7.4.5.33）首次收录\n安装包 339 MB · 最低 iOS 15.0.1",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.phoenix.video@7.4.5/com.phoenix.video-7.4.5.ipa",
+      "size": 355069033,
+      "minOSVersion": "15.0.1"
     }
   ],
   "news": [

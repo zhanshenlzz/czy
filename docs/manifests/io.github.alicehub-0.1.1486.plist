@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>items</key>
+  <array>
+    <dict>
+      <key>assets</key>
+      <array>
+        <dict>
+          <key>kind</key><string>software-package</string>
+          <key>url</key><string>https://github.com/TomorrowX6/AliceHub/releases/download/7bb3d9c/AliceHub-7bb3d9c-ios-unsigned.ipa</string>
+        </dict>
+        <dict>
+          <key>kind</key><string>display-image</string>
+          <key>needs-shine</key><false/>
+          <key>url</key><string>https://zhanshenlzz.github.io/czy/icons/io.github.alicehub.png</string>
+        </dict>
+        <dict>
+          <key>kind</key><string>full-size-image</string>
+          <key>needs-shine</key><false/>
+          <key>url</key><string>https://zhanshenlzz.github.io/czy/icons/io.github.alicehub.png</string>
+        </dict>
+      </array>
+      <key>metadata</key>
+      <dict>
+        <key>bundle-identifier</key><string>io.github.alicehub</string>
+        <key>bundle-version</key><string>1486</string>
+        <key>kind</key><string>software</string>
+        <key>title</key><string>AliceHub</string>
+        <key>subtitle</key><string>TomorrowX6</string>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>

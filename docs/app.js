@@ -7,7 +7,10 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
-  const state = { data: null, q: '', cat: 'all', sort: 'recent' };
+  const state = { data: null, q: '', cat: 'all', sort: 'recent', page: 1, per: 24 };
+
+  /* 每页条数：宽屏 24，窄屏 12，让手机上一屏一页 */
+  const perPage = () => (window.matchMedia('(max-width:760px)').matches ? 12 : 24);
 
   /* ---------------- 工具 ---------------- */
   function fmtSize(bytes) {
@@ -155,8 +158,9 @@
     $('#chips').innerHTML = html;
     $$('#chips .chip').forEach((b) => b.addEventListener('click', () => {
       state.cat = b.dataset.cat;
+      state.page = 1;
       renderChips();
-      renderGrid();
+      renderGrid(true);
     }));
   }
 
@@ -180,12 +184,14 @@
     </button>`;
   }
 
-  function renderGrid() {
+  function renderGrid(keepScroll) {
     const list = filtered();
     const all = apps();
-    const grid = $('#grid'), empty = $('#empty');
+    const grid = $('#grid'), empty = $('#empty'), pager = $('#pager');
     if (!list.length) {
       grid.innerHTML = '';
+      pager.hidden = true;
+      pager.innerHTML = '';
       empty.hidden = false;
       if (!all.length) {
         $('#emptyTitle').textContent = '这个源里还没有应用';
@@ -199,8 +205,61 @@
       return;
     }
     empty.hidden = true;
-    grid.innerHTML = list.map(card).join('');
+
+    state.per = perPage();
+    const pages = Math.max(1, Math.ceil(list.length / state.per));
+    if (state.page > pages) state.page = pages;
+    if (state.page < 1) state.page = 1;
+    const start = (state.page - 1) * state.per;
+    const slice = list.slice(start, start + state.per);
+
+    grid.innerHTML = slice.map(card).join('');
     $$('#grid .card').forEach((b) => b.addEventListener('click', () => openDetail(b.dataset.app)));
+    renderPager(pages, list.length, start, slice.length);
+    if (keepScroll) $('#catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* 页码序列：1 … 4 5 6 … 12 */
+  function pageNumbers(cur, pages) {
+    if (pages <= 7) return Array.from({ length: pages }, (_, i) => i + 1);
+    const out = [1];
+    const from = Math.max(2, cur - 1), to = Math.min(pages - 1, cur + 1);
+    if (from > 2) out.push('…');
+    for (let i = from; i <= to; i++) out.push(i);
+    if (to < pages - 1) out.push('…');
+    out.push(pages);
+    return out;
+  }
+
+  function renderPager(pages, total, start, shown) {
+    const pager = $('#pager');
+    if (pages <= 1) {
+      pager.hidden = true;
+      pager.innerHTML = '';
+      return;
+    }
+    pager.hidden = false;
+    const nums = pageNumbers(state.page, pages).map((n) => (n === '…'
+      ? '<span class="pager__gap">…</span>'
+      : `<button class="pager__btn ${n === state.page ? 'on' : ''}" data-page="${n}" aria-label="第 ${n} 页"${n === state.page ? ' aria-current="page"' : ''}>${n}</button>`)).join('');
+    pager.innerHTML = `
+      <div class="pager__info">第 ${start + 1}–${start + shown} 个，共 ${total} 个</div>
+      <div class="pager__row">
+        <button class="pager__btn pager__btn--wide" data-page="${state.page - 1}" ${state.page === 1 ? 'disabled' : ''} aria-label="上一页">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg>上一页
+        </button>
+        <div class="pager__nums">${nums}</div>
+        <button class="pager__btn pager__btn--wide" data-page="${state.page + 1}" ${state.page === pages ? 'disabled' : ''} aria-label="下一页">
+          下一页<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+        </button>
+      </div>`;
+    $$('#pager [data-page]').forEach((b) => b.addEventListener('click', () => {
+      if (b.disabled) return;
+      const n = Number(b.dataset.page);
+      if (!n || n === state.page) return;
+      state.page = n;
+      renderGrid(true);
+    }));
   }
 
   /* ---------------- 详情 ---------------- */
@@ -313,15 +372,27 @@
     let t = 0;
     $('#q').addEventListener('input', (e) => {
       clearTimeout(t);
-      t = setTimeout(() => { state.q = e.target.value; renderGrid(); }, 120);
+      t = setTimeout(() => { state.q = e.target.value; state.page = 1; renderGrid(); }, 120);
     });
-    $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; renderGrid(); });
+    $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; state.page = 1; renderGrid(true); });
     $$('[data-cat-jump]').forEach((a) => a.addEventListener('click', (e) => {
       e.preventDefault();
-      state.cat = 'all'; state.q = ''; $('#q').value = '';
+      state.cat = 'all'; state.q = ''; state.page = 1; $('#q').value = '';
       renderChips(); renderGrid();
       $('#catalog').scrollIntoView({ behavior: 'smooth' });
     }));
+
+    /* 窗口宽度跨过断点时每页条数会变，重排一次 */
+    let rt = 0, lastPer = perPage();
+    window.addEventListener('resize', () => {
+      clearTimeout(rt);
+      rt = setTimeout(() => {
+        if (perPage() === lastPer) return;
+        lastPer = perPage();
+        state.page = 1;
+        renderGrid();
+      }, 200);
+    });
   }
 
   /* ---------------- 启动 ---------------- */

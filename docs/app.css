@@ -337,6 +337,30 @@ html[data-theme="dark"] .chip.on .chip__n{opacity:.7}
 }
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+/* ================= 分页 ================= */
+.pager{margin:26px 0 4px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.pager__info{font-size:12.5px;color:var(--text-3);letter-spacing:.01em}
+.pager__row{display:flex;align-items:center;gap:8px}
+.pager__nums{display:flex;align-items:center;gap:6px}
+.pager__btn{
+  height:34px;min-width:34px;padding:0 11px;display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  border:1px solid var(--line-2);border-radius:10px;background:var(--card);color:var(--text-2);
+  font:inherit;font-size:13px;cursor:pointer;transition:background .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease);
+}
+.pager__btn svg{width:15px;height:15px;flex:none}
+.pager__btn:hover:not(:disabled){background:var(--bg-soft);color:var(--text);border-color:var(--line)}
+.pager__btn:active:not(:disabled){transform:scale(.97)}
+.pager__btn.on{background:var(--text);color:var(--bg);border-color:transparent;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.14),0 6px 14px -8px rgba(0,0,0,.35)}
+html[data-theme="dark"] .pager__btn.on{background:rgba(255,255,255,.15);color:var(--text);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.pager__btn:disabled{opacity:.38;cursor:not-allowed}
+.pager__btn--wide{padding:0 13px}
+.pager__gap{min-width:18px;text-align:center;color:var(--text-3);font-size:13px}
+@media (max-width:480px){
+  .pager__btn--wide{padding:0 9px;font-size:12px}
+  .pager__btn--wide svg{display:none}
+  .pager__nums{gap:4px}
+}
+
 /* ================= 响应式 ================= */
 @media (max-width:900px){
   .steps{grid-template-columns:1fr}

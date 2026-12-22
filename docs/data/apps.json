@@ -6116,6 +6116,30 @@
       "localizedDescription": "GBA 超级猴子球原生重编译版，未签名",
       "icon": "icons/io.github.gusdslara.smbjr.png",
       "sourceIssue": 35
+    },
+    {
+      "bundleIdentifier": "app.lunacore.ipados",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "build": "26",
+          "date": "2026-12-22T13:03:51.183Z",
+          "size": 4059194,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.lunacore.ipados@2.0.3/LunaONE-2.0.3.ipa",
+          "notes": "v2.0.3（构建 26）首次收录\n安装包 3.9 MB · 最低 iOS 17.0\n开发者 kazar-root",
+          "notesAuto": true,
+          "issue": 36,
+          "releaseTag": "app.lunacore.ipados@2.0.3"
+        }
+      ],
+      "name": "LunaONE",
+      "developerName": "kazar-root",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "非官方 Amazon Luna 云游戏客户端，需自有账号",
+      "icon": "icons/app.lunacore.ipados.png",
+      "sourceIssue": 36
     }
   ]
 }

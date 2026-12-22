@@ -6044,6 +6044,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.gusdslara.smbjr@1.0.5/Super_Monkey_Ball_Jr.-1.0.5.ipa",
       "size": 1188243,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "LunaONE",
+      "bundleIdentifier": "app.lunacore.ipados",
+      "developerName": "kazar-root",
+      "subtitle": "娱乐",
+      "localizedDescription": "非官方 Amazon Luna 云游戏客户端，需自有账号",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/app.lunacore.ipados.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-22T13:03:51.183Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.lunacore.ipados@2.0.3/LunaONE-2.0.3.ipa",
+          "size": 4059194,
+          "minOSVersion": "17.0",
+          "localizedDescription": "v2.0.3（构建 26）首次收录\n安装包 3.9 MB · 最低 iOS 17.0\n开发者 kazar-root"
+        }
+      ],
+      "version": "2.0.3",
+      "versionDate": "2026-12-22T13:03:51.183Z",
+      "versionDescription": "v2.0.3（构建 26）首次收录\n安装包 3.9 MB · 最低 iOS 17.0\n开发者 kazar-root",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.lunacore.ipados@2.0.3/LunaONE-2.0.3.ipa",
+      "size": 4059194,
+      "minOSVersion": "17.0"
     }
   ],
   "news": [

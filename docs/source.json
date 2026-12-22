@@ -6304,6 +6304,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.github.kiastr.venera-ssr@2.1.5/Venera_SSR-2.1.5.ipa",
       "size": 15740079,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Session",
+      "bundleIdentifier": "com.loki-project.loki-messenger",
+      "developerName": "Session Foundation",
+      "subtitle": "网络",
+      "localizedDescription": "无需手机号的匿名加密聊天",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.loki-project.loki-messenger.png",
+      "tintColor": "0071e3",
+      "category": "网络",
+      "versions": [
+        {
+          "version": "2.15.10",
+          "date": "2026-12-22T13:24:13.570Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.loki-project.loki-messenger@2.15.10/Session-2.15.10.ipa",
+          "size": 58604296,
+          "minOSVersion": "15.6",
+          "localizedDescription": "v2.15.10（构建 731）首次收录\n安装包 55.9 MB · 最低 iOS 15.6\n开发者 Session Foundation"
+        }
+      ],
+      "version": "2.15.10",
+      "versionDate": "2026-12-22T13:24:13.570Z",
+      "versionDescription": "v2.15.10（构建 731）首次收录\n安装包 55.9 MB · 最低 iOS 15.6\n开发者 Session Foundation",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.loki-project.loki-messenger@2.15.10/Session-2.15.10.ipa",
+      "size": 58604296,
+      "minOSVersion": "15.6"
     }
   ],
   "news": [

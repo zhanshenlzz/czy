@@ -6355,6 +6355,30 @@
       "localizedDescription": "漫画阅读器，AI 超分上色翻译",
       "icon": "icons/com.github.kiastr.venera-ssr.png",
       "sourceIssue": 45
+    },
+    {
+      "bundleIdentifier": "com.loki-project.loki-messenger",
+      "versions": [
+        {
+          "version": "2.15.10",
+          "build": "731",
+          "date": "2026-12-22T13:24:13.570Z",
+          "size": 58604296,
+          "minOSVersion": "15.6",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.loki-project.loki-messenger@2.15.10/Session-2.15.10.ipa",
+          "notes": "v2.15.10（构建 731）首次收录\n安装包 55.9 MB · 最低 iOS 15.6\n开发者 Session Foundation",
+          "notesAuto": true,
+          "issue": 46,
+          "releaseTag": "com.loki-project.loki-messenger@2.15.10"
+        }
+      ],
+      "name": "Session",
+      "developerName": "Session Foundation",
+      "category": "c_net",
+      "tintColor": "#0071e3",
+      "localizedDescription": "无需手机号的匿名加密聊天",
+      "icon": "icons/com.loki-project.loki-messenger.png",
+      "sourceIssue": 46
     }
   ]
 }

@@ -496,6 +496,776 @@
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "size": 827131559,
       "minOSVersion": "17.0"
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Claration",
+      "subtitle": "侧载工具",
+      "localizedDescription": "免电脑的设备内签名与安装工具，支持 p12 证书与 Apple ID 双通道签名，兼容 LiveContainer",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/thewonderofyou.Feather.png",
+      "tintColor": "2E7D6F",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-09T00:00:00.000Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方 2.10.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05T00:00:00.000Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22T00:00:00.000Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "size": 14242031,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-04-05T00:00:00.000Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "size": 14154834,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-02-04T00:00:00.000Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "size": 14118478,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2025-12-23T00:00:00.000Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
+          "size": 12720470,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "2.10.0",
+      "versionDate": "2026-12-09T00:00:00.000Z",
+      "versionDescription": "官方 2.10.0 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "侧载工具",
+      "localizedDescription": "完全在 iPhone 上安装 SideStore，无需电脑与 AltServer，自动处理配对文件",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.frizzlem.sideinstaller.png",
+      "tintColor": "3B5BDB",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "size": 13030842,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方 2.6.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T00:00:00.000Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "size": 12088921,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T00:00:00.000Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+          "size": 12014652,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T00:00:00.000Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "size": 11996821,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T00:00:00.000Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "size": 11989802,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-11-30T00:00:00.000Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
+          "size": 11924303,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "2.6.0",
+      "versionDate": "2026-12-20T00:00:00.000Z",
+      "versionDescription": "官方 2.6.0 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+      "size": 13030842,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "Miraz B.",
+      "subtitle": "侧载工具",
+      "localizedDescription": "一台设备搞定 AltStore / SideStore 安装，内置常见侧载工具的一键部署",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.mirazbakis.altload.png",
+      "tintColor": "0B7285",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-21T00:00:00.000Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+          "size": 15765806,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方 2.9.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.8.0",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+          "size": 14289219,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-12-19T00:00:00.000Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-12-19T00:00:00.000Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-18T00:00:00.000Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "2.9.0",
+      "versionDate": "2026-12-21T00:00:00.000Z",
+      "versionDescription": "官方 2.9.0 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
+      "size": 15765806,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "subtitle": "侧载工具",
+      "localizedDescription": "原生源管理器，浏览、搜索并下载任意 AltStore 源的安装包，支持本地缓存",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/Lolendor.LBox.png",
+      "tintColor": "5F3DC4",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-12-08T00:00:00.000Z",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "size": 614768,
+          "minOSVersion": "17.6",
+          "localizedDescription": "官方 1.2 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-12-06T00:00:00.000Z",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.1/LBox.ipa",
+          "size": 603138,
+          "minOSVersion": "17.6",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.2",
+      "versionDate": "2025-12-08T00:00:00.000Z",
+      "versionDescription": "官方 1.2 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+      "size": 614768,
+      "minOSVersion": "17.6"
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "娱乐",
+      "localizedDescription": "开源阅读的 iOS 版，兼容「阅读」书源，支持搜书、书架、换源与离线缓存",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.epiboly.legado.png",
+      "tintColor": "C2410C",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "0.1.26",
+          "date": "2026-12-18T00:00:00.000Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+          "size": 32155485,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方 0.1.26 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.1.25",
+          "date": "2026-12-15T00:00:00.000Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
+          "size": 32118834,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.1.24",
+          "date": "2026-12-12T00:00:00.000Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
+          "size": 31960557,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.1.23",
+          "date": "2026-12-12T00:00:00.000Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
+          "size": 30903779,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.1.22",
+          "date": "2026-12-11T00:00:00.000Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.22/legado-ios-v0.1.22-build37-unsigned.ipa",
+          "size": 30550874,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.1.21",
+          "date": "2026-12-08T00:00:00.000Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.21/legado-ios-v0.1.21-build36-unsigned.ipa",
+          "size": 30456190,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "0.1.26",
+      "versionDate": "2026-12-18T00:00:00.000Z",
+      "versionDescription": "官方 0.1.26 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+      "size": 32155485,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "PICO-8 幻想主机的原生 iOS 模拟器，可直接加载卡带与手柄操作",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.jevon.pocket8.png",
+      "tintColor": "B5179E",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-01-22T00:00:00.000Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "size": 19479747,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-01-22T00:00:00.000Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
+          "size": 19479442,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方 1.6.1 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.6",
+          "date": "2026-01-02T00:00:00.000Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6/pocket8.ipa",
+          "size": 5289024,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-12-30T00:00:00.000Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.5/pocket8.ipa",
+          "size": 5281979,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2025-12-27T00:00:00.000Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4.1/pocket8.ipa",
+          "size": 14234978,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2025-12-27T00:00:00.000Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v.1.4.2/pocket8.ipa",
+          "size": 14236112,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.6.2",
+      "versionDate": "2026-01-22T00:00:00.000Z",
+      "versionDescription": "官方历史版本",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+      "size": 19479747,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "iDesk",
+      "bundleIdentifier": "dev.kryvanta.idesk",
+      "developerName": "Kryvanta",
+      "subtitle": "效率",
+      "localizedDescription": "把 iPhone / iPad 变成桌面模式，支持多窗口、文件管理与外接键鼠",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/dev.kryvanta.idesk.png",
+      "tintColor": "1971C2",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v1.0.0/iDesk-1.0.0.ipa",
+          "size": 8564574,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-12-14T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.8.0/iDesk-0.8.0.ipa",
+          "size": 8429653,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方 0.8.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.7.5",
+          "date": "2026-12-10T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.5/iDesk-0.7.5.ipa",
+          "size": 13048963,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.7.4",
+          "date": "2026-12-09T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.4/iDesk-0.7.4.ipa",
+          "size": 13019308,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.7.3",
+          "date": "2026-12-08T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.3/iDesk-0.7.3.ipa",
+          "size": 10960270,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.7.2",
+          "date": "2026-12-07T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.2/iDesk-0.7.2.ipa",
+          "size": 10950713,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T00:00:00.000Z",
+      "versionDescription": "官方历史版本",
+      "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v1.0.0/iDesk-1.0.0.ipa",
+      "size": 8564574,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "包裹助手",
+      "bundleIdentifier": "com.macxk.Box",
+      "developerName": "Mac-XK",
+      "subtitle": "效率",
+      "localizedDescription": "快递取件码集中管理，支持淘宝、京东、菜鸟、丰巢等平台的取件提醒",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.macxk.Box.png",
+      "tintColor": "E8590C",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-21T00:00:00.000Z",
+          "downloadURL": "https://github.com/Mac-XK/parcel-assistant/releases/download/v1.3.0/ParcelPal-1.3.0-ios15-unsigned.ipa",
+          "size": 1332054,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方 1.3.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-11-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/Mac-XK/parcel-assistant/releases/download/v1.2.0/ParcelPal-1.2.0-ios15-unsigned.ipa",
+          "size": 1313017,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.3.0",
+      "versionDate": "2026-11-21T00:00:00.000Z",
+      "versionDescription": "官方 1.3.0 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/Mac-XK/parcel-assistant/releases/download/v1.3.0/ParcelPal-1.3.0-ios15-unsigned.ipa",
+      "size": 1332054,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "developerName": "zxfccmm4",
+      "subtitle": "网络",
+      "localizedDescription": "Cloudflare 账号管理客户端，覆盖 DNS 解析、SSL/TLS、规则与流量分析",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.surgeee.stevecfdns.png",
+      "tintColor": "F08C00",
+      "category": "网络",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-18T00:00:00.000Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa",
+          "size": 14709381,
+          "minOSVersion": "17",
+          "localizedDescription": "官方 1.2.1 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-12T00:00:00.000Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+          "size": 20767733,
+          "minOSVersion": "17",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-12-08T00:00:00.000Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
+          "size": 20049755,
+          "minOSVersion": "17",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-07T00:00:00.000Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
+          "size": 19769294,
+          "minOSVersion": "17",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-02T00:00:00.000Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.5/SteveCFDNS_v1.0.5_b6.ipa",
+          "size": 18916441,
+          "minOSVersion": "17",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-02T00:00:00.000Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.4/SteveCFDNS_v1.0.4_b5.ipa",
+          "size": 21369191,
+          "minOSVersion": "17",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.2.1",
+      "versionDate": "2026-12-18T00:00:00.000Z",
+      "versionDescription": "官方 1.2.1 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa",
+      "size": 14709381,
+      "minOSVersion": "17"
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "娱乐",
+      "localizedDescription": "原生 SwiftUI 的 Pixiv 第三方客户端，支持 iPhone、iPad 与 Mac，含下载与标签屏蔽",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.duke486.pixez.ipad.png",
+      "tintColor": "1C7ED6",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "2.4.4",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
+          "size": 17240268,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方 2.4.4 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.4.3",
+          "date": "2026-12-19T00:00:00.000Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
+          "size": 17129605,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-14T00:00:00.000Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-12-13T00:00:00.000Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
+          "size": 16526416,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.3.9",
+          "date": "2026-12-12T00:00:00.000Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+          "size": 15834359,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.3.7",
+          "date": "2026-12-11T00:00:00.000Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
+          "size": 15831948,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "2.4.4",
+      "versionDate": "2026-12-20T00:00:00.000Z",
+      "versionDescription": "官方 2.4.4 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
+      "size": 17240268,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "侧载工具",
+      "localizedDescription": "只读式的沙盒越权检测与 IPA 审查工具，安装前先看清包内权限与注入内容",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.wqguard.app.png",
+      "tintColor": "495057",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-14T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方 1.3.7 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.3.6",
+          "date": "2026-11-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-11-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
+          "size": 2773064,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-19T00:00:00.000Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.4/WQGuard_v1.3.4.ipa",
+          "size": 2376779,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.3.7",
+      "versionDate": "2026-12-14T00:00:00.000Z",
+      "versionDescription": "官方 1.3.7 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+      "size": 2790172,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "Mike Villarroel",
+      "subtitle": "开发调试",
+      "localizedDescription": "在 iPhone 上把 Swift 源码编译成未签名 IPA，可签名、安装并查看编译日志",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.mikevillarroel.buildbox.png",
+      "tintColor": "0C8599",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-18T00:00:00.000Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size": 28376493,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方 2.2.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.1.9",
+          "date": "2026-11-28T00:00:00.000Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.1.8",
+          "date": "2026-11-17T00:00:00.000Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+          "size": 25079319,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.1.7",
+          "date": "2026-11-07T00:00:00.000Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.7/BuildBox-2.1.7.ipa",
+          "size": 15942746,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.1.6",
+          "date": "2026-11-06T00:00:00.000Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.6/BuildBox-2.1.6.ipa",
+          "size": 15597600,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "2.1.4",
+          "date": "2026-11-03T00:00:00.000Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.4/BuildBox-2.1.4.ipa",
+          "size": 15595926,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "2.2.0",
+      "versionDate": "2026-12-18T00:00:00.000Z",
+      "versionDescription": "官方 2.2.0 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+      "size": 28376493,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "3uFPSync",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "侧载工具",
+      "localizedDescription": "把本地 IPA 无线同步安装到设备，支持 3uTools 通道与原生加密包",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.sociart.fpsync.png",
+      "tintColor": "6741D9",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-21T00:00:00.000Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方 1.0.6 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+          "size": 5957882,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
+          "size": 5770887,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.2/3uFPSync-iOS-1.0.2-unsigned.ipa",
+          "size": 5746684,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-20T00:00:00.000Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.1/3uFPSync-iOS-1.0.1-unsigned.ipa",
+          "size": 5786037,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19T00:00:00.000Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.0/3uFPSync-iOS-1.0.0-unsigned.ipa",
+          "size": 5609147,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方历史版本"
+        }
+      ],
+      "version": "1.0.6",
+      "versionDate": "2026-12-21T00:00:00.000Z",
+      "versionDescription": "官方 1.0.6 构建，作者在 GitHub Release 直接发布",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+      "size": 6033058,
+      "minOSVersion": "17.0"
     }
   ],
   "news": [
@@ -521,6 +1291,15 @@
       "identifier": "czy-history-2026-12-22",
       "title": "历史版本补全：38 个版本可随时回滚",
       "caption": "SideStore 回溯到 0.6.0、LiveContainer 到 3.5.1、PPSSPP 到 1.20.2、Aidoku 到 0.8.3、UTM SE 到 5.0.6、RetroArch 到 1.19.1，StikDebug 补到 3.2.0——点进应用详情页就能看到全部版本，每个版本都带独立 manifest，可直接安装或回滚。红果短剧、AltStore Classic、Provenance 上游只放出过一个安装包，暂时没有旧版可补。",
+      "date": "2026-12-22",
+      "tintColor": "0071e3",
+      "url": "https://zhanshenlzz.github.io/czy/",
+      "notify": true
+    },
+    {
+      "identifier": "czy-expand-2026-12-22b",
+      "title": "新增 13 个应用：签名工具、桌面模式与开源阅读器",
+      "caption": "Feather、SideInstaller、AltLoad、LBox、3uFPSync、WQGuard 补齐侧载工具链；BuildBox 可在手机上直接编译 Swift；另有 iDesk 桌面模式、SteveCFDNS、包裹助手、小浣熊阅读、PixAP 与 PICO-8 模拟器 Pocket8。全部为开发者自行公开发布的开源包，共 70 个版本可回滚。",
       "date": "2026-12-22",
       "tintColor": "0071e3",
       "url": "https://zhanshenlzz.github.io/czy/",

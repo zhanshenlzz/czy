@@ -5368,6 +5368,30 @@
       "localizedDescription": "原生 Swift 种子客户端，支持磁力链",
       "icon": "icons/com.xitrix.iTorrent2.png",
       "sourceIssue": 20
+    },
+    {
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "versions": [
+        {
+          "version": "10.3.2",
+          "build": "0",
+          "date": "2026-12-22T12:20:03.677Z",
+          "size": 16288960,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
+          "notes": "官方 10.3.2 首次收录",
+          "notesAuto": false,
+          "issue": 21,
+          "releaseTag": "com.leemin.Cowabunga@10.3.2"
+        }
+      ],
+      "name": "Cowabunga",
+      "developerName": "leminlimez",
+      "category": "c_eff",
+      "tintColor": "#0071e3",
+      "localizedDescription": "iOS 14-16.1.2 免越狱个性化工具箱",
+      "icon": "icons/com.leemin.Cowabunga.png",
+      "sourceIssue": 21
     }
   ]
 }

@@ -5680,6 +5680,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
       "size": 25073464,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "developerName": "leminlimez",
+      "subtitle": "效率",
+      "localizedDescription": "iOS 14-16.1.2 免越狱个性化工具箱",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.leemin.Cowabunga.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "10.3.2",
+          "date": "2026-12-22T12:20:03.677Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
+          "size": 16288960,
+          "minOSVersion": "14.0",
+          "localizedDescription": "官方 10.3.2 首次收录"
+        }
+      ],
+      "version": "10.3.2",
+      "versionDate": "2026-12-22T12:20:03.677Z",
+      "versionDescription": "官方 10.3.2 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
+      "size": 16288960,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

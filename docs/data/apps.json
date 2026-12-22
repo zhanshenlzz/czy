@@ -5248,6 +5248,30 @@
       "localizedDescription": "appdb.to 的 iOS 客户端，可安装侧载应用",
       "icon": "icons/it.ned.appdb-ios.png",
       "sourceIssue": 15
+    },
+    {
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "versions": [
+        {
+          "version": "1.0",
+          "build": "1",
+          "date": "2026-12-22T12:15:43.332Z",
+          "size": 1532047,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
+          "notes": "官方 1.0 首次收录",
+          "notesAuto": false,
+          "issue": 16,
+          "releaseTag": "Lilliana.AzulaApp@1.0"
+        }
+      ],
+      "name": "Azula",
+      "developerName": "Paisseon",
+      "category": "c_dev",
+      "tintColor": "#0071e3",
+      "localizedDescription": "设备上向 IPA 注入动态库的补丁工具",
+      "icon": "icons/Lilliana.AzulaApp.png",
+      "sourceIssue": 16
     }
   ]
 }

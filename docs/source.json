@@ -5550,6 +5550,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
       "size": 23229778,
       "minOSVersion": "12.0"
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "developerName": "Paisseon",
+      "subtitle": "开发调试",
+      "localizedDescription": "设备上向 IPA 注入动态库的补丁工具",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/Lilliana.AzulaApp.png",
+      "tintColor": "0071e3",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-22T12:15:43.332Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
+          "size": 1532047,
+          "minOSVersion": "14.0",
+          "localizedDescription": "官方 1.0 首次收录"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-22T12:15:43.332Z",
+      "versionDescription": "官方 1.0 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
+      "size": 1532047,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

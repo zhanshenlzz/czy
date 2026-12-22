@@ -5706,6 +5706,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
       "size": 16288960,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "效率",
+      "localizedDescription": "基于 Gecko 的 iOS 浏览器",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.minh-ton.Reynard.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-22T12:23:12.262Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.minh-ton.Reynard@0.25.1/Reynard_Browser-0.25.1.ipa",
+          "size": 111138226,
+          "minOSVersion": "13.0",
+          "localizedDescription": "官方 0.25.1 首次收录"
+        }
+      ],
+      "version": "0.25.1",
+      "versionDate": "2026-12-22T12:23:12.262Z",
+      "versionDescription": "官方 0.25.1 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.minh-ton.Reynard@0.25.1/Reynard_Browser-0.25.1.ipa",
+      "size": 111138226,
+      "minOSVersion": "13.0"
     }
   ],
   "news": [

@@ -5392,6 +5392,30 @@
       "localizedDescription": "iOS 14-16.1.2 免越狱个性化工具箱",
       "icon": "icons/com.leemin.Cowabunga.png",
       "sourceIssue": 21
+    },
+    {
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "build": "b23e5be",
+          "date": "2026-12-22T12:23:12.262Z",
+          "size": 111138226,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.minh-ton.Reynard@0.25.1/Reynard_Browser-0.25.1.ipa",
+          "notes": "官方 0.25.1 首次收录",
+          "notesAuto": false,
+          "issue": 23,
+          "releaseTag": "com.minh-ton.Reynard@0.25.1"
+        }
+      ],
+      "name": "Reynard Browser",
+      "developerName": "minh-ton",
+      "category": "c_eff",
+      "tintColor": "#0071e3",
+      "localizedDescription": "基于 Gecko 的 iOS 浏览器",
+      "icon": "icons/com.minh-ton.Reynard.png",
+      "sourceIssue": 23
     }
   ]
 }

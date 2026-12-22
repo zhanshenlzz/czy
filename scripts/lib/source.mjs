@@ -143,6 +143,10 @@ export function manifestPlist(app, v, base) {
 `;
 }
 
+// AltStore/BariStore 的 tintColor 约定是 6 位十六进制、不带 #（官方源写作 "15337F"），
+// 带 # 时部分客户端解析失败会退回默认色，这里统一去掉前缀
+const hexColor = (c) => String(c || '#0071e3').replace(/^#/, '');
+
 export function buildSource(data, base) {
   const s = data.source || {};
   const cats = data.categories || [];
@@ -168,7 +172,7 @@ export function buildSource(data, base) {
       subtitle: catName(a.category) || a.subtitle || '',
       localizedDescription: a.localizedDescription || '',
       iconURL: a.icon ? new URL(a.icon, base).href : new URL('favicon.png', base).href,
-      tintColor: a.tintColor || s.tintColor || '#0071e3',
+      tintColor: hexColor(a.tintColor || s.tintColor),
       ...(catName(a.category) ? { category: catName(a.category) } : {}),
       versions,
       version: cur.version || '',
@@ -187,7 +191,7 @@ export function buildSource(data, base) {
     description: s.description || '',
     iconURL: new URL('favicon.png', base).href,
     headerURL: new URL('favicon.png', base).href,
-    tintColor: s.tintColor || '#0071e3',
+    tintColor: hexColor(s.tintColor),
     website: base,
     featuredApps: apps.slice(0, 3).map((a) => a.bundleIdentifier),
     apps,

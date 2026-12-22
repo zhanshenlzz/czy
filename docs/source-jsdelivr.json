@@ -5,7 +5,7 @@
   "description": "一个静态托管的 iOS 侧载源。投稿走 GitHub Issue，维护者打上 approved 标签后由 Actions 自动解析并发布。",
   "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/favicon.png",
   "headerURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/favicon.png",
-  "tintColor": "#0071e3",
+  "tintColor": "0071e3",
   "website": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/",
   "featuredApps": [
     "com.phoenix.video"
@@ -18,7 +18,7 @@
       "subtitle": "娱乐",
       "localizedDescription": "红果短剧 v7.4.5",
       "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.phoenix.video.png",
-      "tintColor": "#0071e3",
+      "tintColor": "0071e3",
       "category": "娱乐",
       "versions": [
         {

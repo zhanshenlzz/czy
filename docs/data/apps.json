@@ -14,6 +14,10 @@
       "name": "侧载工具"
     },
     {
+      "id": "c_emu",
+      "name": "游戏模拟器"
+    },
+    {
       "id": "c_dev",
       "name": "开发调试"
     },
@@ -146,7 +150,7 @@
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "name": "PPSSPP",
       "developerName": "Henrik Rydgård",
-      "category": "c_fun",
+      "category": "c_emu",
       "localizedDescription": "PSP 模拟器 iOS 版，支持 Vulkan 渲染与存档互转",
       "icon": "icons/org.ppsspp.ppsspp.png",
       "versions": [
@@ -158,6 +162,86 @@
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
           "notes": "官方 2.0.1（包内版本号显示为 20000.1.0，属正常）"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "name": "Aidoku",
+      "developerName": "Aidoku",
+      "category": "c_fun",
+      "tintColor": "#7B61FF",
+      "localizedDescription": "开源漫画阅读器：书架管理、第三方源、离线缓存",
+      "icon": "icons/app.aidoku.Aidoku.png",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "build": "2",
+          "date": "2026-11-30T19:57:32Z",
+          "size": 15039389,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "notes": "官方 0.9.1；漫画源需在应用内自行添加"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "name": "UTM SE",
+      "developerName": "UTM App",
+      "category": "c_tool",
+      "tintColor": "#3A6EA5",
+      "localizedDescription": "开源虚拟机：在 iPhone/iPad 上运行 Windows、Linux 等 ARM 系统",
+      "icon": "icons/com.utmapp.UTM-SE.png",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "build": "132",
+          "date": "2026-11-18T09:03:04Z",
+          "size": 237418770,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "notes": "SE 版不走 JIT，装上即可用（速度受限）；追求性能可自行换 UTM-HV 包"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.libretro.RetroArchiOS11",
+      "name": "RetroArch",
+      "developerName": "Libretro",
+      "category": "c_emu",
+      "tintColor": "#C0392B",
+      "localizedDescription": "多平台模拟器前端：一套界面跑 FC/GBA/SFC/PS1/N64 等几十种核心",
+      "icon": "icons/com.libretro.RetroArchiOS11.png",
+      "versions": [
+        {
+          "version": "1.22.2",
+          "build": "1",
+          "date": "2026-12-22T07:03:20Z",
+          "size": 461036714,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+          "notes": "官方 buildbot 稳定版，461MB 已内置全部核心，装完直接选核心开跑"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "name": "Provenance Alpha",
+      "developerName": "Provenance Emu",
+      "category": "c_emu",
+      "tintColor": "#1E6F5C",
+      "localizedDescription": "全平台模拟器前端：FC/SFC/MD/PS1/N64/NDS/PSP 等一站式管理",
+      "icon": "icons/org.provenance-emu.provenance.alpha.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "build": "11761",
+          "date": "2026-12-22T09:08:17Z",
+          "size": 827131559,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "notes": "Alpha 频道 3.4.0；NoExtensions 版体积更小（789MB），不含附加扩展"
         }
       ]
     }

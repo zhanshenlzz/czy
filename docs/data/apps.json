@@ -6307,6 +6307,30 @@
       "tintColor": "#0071e3",
       "localizedDescription": "本地与 NAS 视频播放器，弹幕字幕",
       "sourceIssue": 43
+    },
+    {
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "versions": [
+        {
+          "version": "1.21.0",
+          "build": "260",
+          "date": "2026-12-22T13:22:43.187Z",
+          "size": 22276471,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.github.cyrilpeng.veneranext@1.21.0/VeneraNext-1.21.0.ipa",
+          "notes": "v1.21.0（构建 260）首次收录\n安装包 21.2 MB · 最低 iOS 14.0\n开发者 CyrilPeng",
+          "notesAuto": true,
+          "issue": 44,
+          "releaseTag": "com.github.cyrilpeng.veneranext@1.21.0"
+        }
+      ],
+      "name": "VeneraNext",
+      "developerName": "CyrilPeng",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "漫画阅读器，跨源搜索",
+      "icon": "icons/com.github.cyrilpeng.veneranext.png",
+      "sourceIssue": 44
     }
   ]
 }

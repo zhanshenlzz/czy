@@ -5966,6 +5966,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.diasurgical.devilutionx@1.5.5/DevilutionX-1.5.5.ipa",
       "size": 8603944,
       "minOSVersion": ""
+    },
+    {
+      "name": "OXCE iOS",
+      "bundleIdentifier": "me.dresserr.OpenXcom",
+      "developerName": "dresserr",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "X-COM 幽浮开源引擎，需自备原版游戏数据",
+      "iconURL": "https://zhanshenlzz.github.io/czy/favicon.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22T13:01:30.919Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.dresserr.OpenXcom@1.0.0/OXCE_iOS-1.0.0.ipa",
+          "size": 8169462,
+          "minOSVersion": "8.0",
+          "localizedDescription": "v1.0.0（构建 1.0）首次收录\n安装包 7.8 MB · 最低 iOS 8.0\n开发者 dresserr"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-22T13:01:30.919Z",
+      "versionDescription": "v1.0.0（构建 1.0）首次收录\n安装包 7.8 MB · 最低 iOS 8.0\n开发者 dresserr",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.dresserr.OpenXcom@1.0.0/OXCE_iOS-1.0.0.ipa",
+      "size": 8169462,
+      "minOSVersion": "8.0"
     }
   ],
   "news": [

@@ -6045,6 +6045,29 @@
       "tintColor": "#0071e3",
       "localizedDescription": "《暗黑破坏神 I》开源引擎，需自备原版游戏数据",
       "sourceIssue": 32
+    },
+    {
+      "bundleIdentifier": "me.dresserr.OpenXcom",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "build": "1.0",
+          "date": "2026-12-22T13:01:30.919Z",
+          "size": 8169462,
+          "minOSVersion": "8.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.dresserr.OpenXcom@1.0.0/OXCE_iOS-1.0.0.ipa",
+          "notes": "v1.0.0（构建 1.0）首次收录\n安装包 7.8 MB · 最低 iOS 8.0\n开发者 dresserr",
+          "notesAuto": true,
+          "issue": 33,
+          "releaseTag": "me.dresserr.OpenXcom@1.0.0"
+        }
+      ],
+      "name": "OXCE iOS",
+      "developerName": "dresserr",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "X-COM 幽浮开源引擎，需自备原版游戏数据",
+      "sourceIssue": 33
     }
   ]
 }

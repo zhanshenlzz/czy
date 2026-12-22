@@ -5057,6 +5057,30 @@
       "localizedDescription": "自有 Switch 游戏 ARM64 原生运行测试版",
       "icon": "icons/io.s2arm.games.png",
       "sourceIssue": 7
+    },
+    {
+      "bundleIdentifier": "com.jaxenisr.azaharipad",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "build": "2",
+          "date": "2026-12-22T12:06:58.434Z",
+          "size": 12592903,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jaxenisr.azaharipad@0.2.0/Azahar-iOS14-0.2.0.ipa",
+          "notes": "官方 0.2.0 首次收录",
+          "notesAuto": false,
+          "issue": 8,
+          "releaseTag": "com.jaxenisr.azaharipad@0.2.0"
+        }
+      ],
+      "name": "Azahar-iOS14",
+      "developerName": "jaxenisr",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "任天堂 3DS 模拟器，无需 JIT",
+      "icon": "icons/com.jaxenisr.azaharipad.png",
+      "sourceIssue": 8
     }
   ]
 }

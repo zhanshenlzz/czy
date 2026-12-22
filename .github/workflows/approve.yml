@@ -1,0 +1,83 @@
+name: publish
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: '要发布的 Issue 编号'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publish-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: |
+      github.event_name == 'workflow_dispatch' ||
+      github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    outputs:
+      app_name: ${{ steps.pub.outputs.app_name }}
+      version: ${{ steps.pub.outputs.version }}
+      bundle: ${{ steps.pub.outputs.bundle }}
+    steps:
+      - name: 检出
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+          fetch-depth: 1
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 校验现有清单
+        run: node scripts/build-source.mjs --check || true
+
+      - name: 发布
+        id: pub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+          SOURCE_BASE_URL: ${{ vars.SOURCE_BASE_URL }}
+          SUMMARY_FILE: ${{ runner.temp }}/publish-summary.md
+        run: node scripts/publish-release.mjs
+
+      - name: 写入运行摘要
+        if: always()
+        run: |
+          if [ -f "${{ runner.temp }}/publish-summary.md" ]; then
+            cat "${{ runner.temp }}/publish-summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: 提交清单
+        env:
+          APP_NAME: ${{ steps.pub.outputs.app_name }}
+          VERSION: ${{ steps.pub.outputs.version }}
+        run: |
+          git config user.name  "sideload-bot"
+          git config user.email "sideload-bot@users.noreply.github.com"
+          git add docs/data/apps.json docs/source.json docs/icons docs/manifests
+          if git diff --cached --quiet; then
+            echo "清单无变化"
+          else
+            git commit -m "publish: ${APP_NAME:-app} ${VERSION:-}" 
+            git push
+          fi
+
+  deploy:
+    needs: publish
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

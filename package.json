@@ -1,0 +1,18 @@
+{
+  "name": "sideload-pages",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "description": "零服务器的 iOS 侧载源：GitHub Pages 托管、Issue 投稿、label 审核、Actions 发布",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build-source.mjs",
+    "check": "node scripts/build-source.mjs --check",
+    "dev": "node scripts/serve.mjs",
+    "import": "node scripts/import-releases.mjs",
+    "reject": "node scripts/reject.mjs",
+    "labels": "node scripts/setup-labels.mjs"
+  }
+}

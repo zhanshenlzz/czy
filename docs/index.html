@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>侧载源</title>
+<meta name="description" content="一个静态托管的 iOS 侧载源（SideStore / AltStore），投稿走 GitHub Issue，审核通过即自动发布。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" sizes="1024x1024" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="brand" href="./">
+      <span class="brand__mark">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4.5 13.2h6.1L10 22l9.4-11.6h-6.3L13 2Z" fill="currentColor"/></svg>
+      </span>
+      <span id="brandName">侧载源</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#catalog">应用</a>
+      <a href="#catalog" data-cat-jump>分类</a>
+      <a id="navSubmit" href="#" target="_blank" rel="noopener">投稿</a>
+    </nav>
+    <div class="nav__right">
+      <button class="btn btn--ghost btn--sm nav__src" data-copy-src title="复制源地址">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg>
+        <span>复制源链接</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <button class="btn btn--primary btn--sm nav__add" id="addSourceBtn">添加源</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="eyebrow"><span class="dot"></span>iOS 侧载源</div>
+      <h1 id="srcTitle">侧载源</h1>
+      <p class="hero__desc" id="srcDesc">加载中…</p>
+      <div class="srcbox">
+        <div class="srcbox__label">源地址</div>
+        <div class="srcbox__row">
+          <input id="srcUrl" readonly spellcheck="false">
+          <button class="btn btn--soft" id="copySrc">复制</button>
+        </div>
+      </div>
+      <div class="hero__stats" id="stats"></div>
+      <div class="hero__actions">
+        <button class="btn btn--primary btn--lg" id="addSourceBtn2">添加到 SideStore / AltStore</button>
+        <button class="btn btn--ghost btn--lg" id="submitBtn2" target="_blank">投稿我的应用</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section catalog" id="catalog">
+    <div class="wrap">
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="q" placeholder="搜索应用、开发者或 Bundle ID" spellcheck="false">
+        </label>
+        <div class="toolbar__right">
+          <select id="sort" aria-label="排序">
+            <option value="recent">最近更新</option>
+            <option value="name">名称 A-Z</option>
+            <option value="size">体积从小到大</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <div class="empty" id="empty" hidden>
+        <div class="empty__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5v-7Z"/><path d="m3 8.5 9 4.5 9-4.5M12 13v7"/></svg>
+        </div>
+        <h3 id="emptyTitle">这个源里还没有应用</h3>
+        <p id="emptyDesc">投稿后由维护者在 GitHub 上审核，通过即自动发布到本页。</p>
+        <button class="btn btn--primary" id="emptySubmit">去投稿</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow"><span class="dot"></span>工作原理</div>
+          <h2 class="sec-title">没有服务器，也能审核和更新</h2>
+          <p class="sec-desc">整站是 GitHub 上的静态文件。投稿、审核、发布全部由 Issue 和 Actions 完成，源站 7×24 在线。</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__n">1</span><div><b>投稿</b><p>用仓库的 Issue 表单填写应用信息和安装包直链，自动获得一个待审条目。</p></div></li>
+        <li><span class="steps__n">2</span><div><b>审核</b><p>维护者给 Issue 打上 <code>approved</code> 标签（或直接合并 PR），Actions 立即开始处理。</p></div></li>
+        <li><span class="steps__n">3</span><div><b>解析与归档</b><p>系统下载 IPA，读取 Info.plist 得到 Bundle ID、版本、最低系统与图标，存进 Release。</p></div></li>
+        <li><span class="steps__n">4</span><div><b>发布</b><p>重建 <code>source.json</code> 并推送到 Pages，几秒后客户端刷新就能看到新版本。</p></div></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4.5 13.2h6.1L10 22l9.4-11.6h-6.3L13 2Z" fill="currentColor"/></svg></span>
+      <div><b id="footName">侧载源</b><p>静态托管 · GitHub Pages</p></div>
+    </div>
+    <div class="foot__links">
+      <a id="footRepo" href="#" target="_blank" rel="noopener">源码仓库</a>
+      <a id="footSubmit" href="#" target="_blank" rel="noopener">投稿</a>
+      <a id="footIssues" href="#" target="_blank" rel="noopener">已发布</a>
+      <a href="#how">工作原理</a>
+    </div>
+    <p class="foot__note">本站仅收录条目与安装包链接，不托管版权内容；请自行确认安装包的签名与来源合法。iOS 16.0 及以上需开启开发者模式。</p>
+  </div>
+</footer>
+
+<!-- 详情 -->
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet__mask" data-close></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="dName">
+    <button class="sheet__close" data-close aria-label="关闭">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="sheet__head">
+      <img class="sheet__icon" id="dIcon" alt="">
+      <div class="sheet__intro">
+        <h2 id="dName">—</h2>
+        <p id="dDev" class="muted">—</p>
+        <div class="sheet__badges" id="dBadges"></div>
+      </div>
+    </div>
+    <div class="sheet__actions">
+      <button class="btn btn--primary" id="dInstall">直接安装</button>
+      <button class="btn btn--ghost" id="dCopySrc">复制源地址</button>
+      <a class="btn btn--ghost" id="dIssue" target="_blank" rel="noopener">查看投稿记录</a>
+    </div>
+    <div class="sheet__body">
+      <h3>简介</h3>
+      <p id="dDesc" class="sheet__text">—</p>
+      <h3>当前版本</h3>
+      <div class="kv" id="dMeta"></div>
+      <h3>更新说明 <span class="tag tag--auto" id="dAutoTag" hidden>自动生成</span></h3>
+      <p id="dNotes" class="sheet__text">—</p>
+      <h3>历史版本 <span class="muted" id="dVerCount"></span></h3>
+      <div class="vers" id="dVersions"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 添加源 -->
+<div class="modal" id="addModal" hidden>
+  <div class="modal__mask" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="amTitle">
+    <button class="modal__close" data-close aria-label="关闭">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <h2 id="amTitle">添加源</h2>
+    <p class="muted">在客户端里添加下面这个地址，之后每次发布都会自动同步。</p>
+    <div class="srcbox srcbox--flat">
+      <div class="srcbox__row">
+        <input id="srcUrl2" readonly spellcheck="false">
+        <button class="btn btn--soft" id="copySrc2">复制</button>
+      </div>
+    </div>
+    <div class="modal__btns">
+      <a class="btn btn--primary" id="openSideStore">在 SideStore 中打开</a>
+      <a class="btn btn--ghost" id="openAltStore">在 AltStore 中打开</a>
+    </div>
+    <details class="modal__how">
+      <summary>手动添加步骤</summary>
+      <ol>
+        <li>复制上面的源地址；</li>
+        <li>打开 SideStore / AltStore，进入 <b>Sources</b> 页；</li>
+        <li>点左上角 <b>+</b>，粘贴地址并确认；</li>
+        <li>回到 Sources 列表即可看到本源的 App。</li>
+      </ol>
+    </details>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

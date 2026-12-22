@@ -1,0 +1,90 @@
+name: takedown
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle:
+        description: '要下架的 Bundle ID'
+        required: true
+        type: string
+      version:
+        description: '只下架某个版本（留空 = 整个应用）'
+        required: false
+        type: string
+      reason:
+        description: '下架原因'
+        required: true
+        default: takedown
+        type: choice
+        options:
+          - takedown
+          - copyright
+          - malware
+          - policy
+          - author
+          - manual
+      issue_number:
+        description: '在哪个 Issue 上回评说明（可留空）'
+        required: false
+        type: string
+      purge:
+        description: '同时删除 Release 安装包（下载链接失效）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: takedown
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.td.outputs.changed }}
+      bundle: ${{ inputs.bundle }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 执行下架
+        id: td
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SOURCE_BASE_URL: ${{ vars.SOURCE_BASE_URL }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          ARGS="--bundle '${{ inputs.bundle }}' --reason '${{ inputs.reason }}'"
+          if [ -n "${{ inputs.version }}" ]; then ARGS="$ARGS --version '${{ inputs.version }}'"; fi
+          if [ -n "${{ inputs.issue_number }}" ]; then ARGS="$ARGS --issue '${{ inputs.issue_number }}'"; fi
+          if [ "${{ inputs.purge }}" = "true" ]; then ARGS="$ARGS --purge"; fi
+          eval node scripts/takedown.mjs $ARGS
+
+      - name: 提交变更
+        if: steps.td.outputs.changed == 'true'
+        run: |
+          git config user.name  "sideload-bot"
+          git config user.email "sideload-bot@users.noreply.github.com"
+          git add docs/data docs/source.json docs/manifests docs/icons
+          if git diff --cached --quiet; then echo "无变化"; else
+            git commit -m "takedown: ${{ inputs.bundle }} ${{ inputs.version }}"
+            git push
+          fi
+
+  deploy:
+    needs: run
+    if: needs.run.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

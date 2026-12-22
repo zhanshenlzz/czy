@@ -1,0 +1,56 @@
+name: restore
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle:
+        description: '要恢复的 Bundle ID（见 docs/data/removed.json）'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: restore
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.rs.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 从归档恢复
+        id: rs
+        env:
+          SOURCE_BASE_URL: ${{ vars.SOURCE_BASE_URL }}
+        run: node scripts/restore.mjs --bundle '${{ inputs.bundle }}'
+
+      - name: 提交变更
+        if: steps.rs.outputs.changed == 'true'
+        run: |
+          git config user.name  "sideload-bot"
+          git config user.email "sideload-bot@users.noreply.github.com"
+          git add docs/data docs/source.json docs/manifests
+          if git diff --cached --quiet; then echo "无变化"; else
+            git commit -m "restore: ${{ inputs.bundle }}"
+            git push
+          fi
+
+  deploy:
+    needs: run
+    if: needs.run.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

@@ -1,0 +1,74 @@
+name: reject
+
+on:
+  issues:
+    types: [closed]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: reject-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  reject:
+    # 关闭一个未发布的投稿，或维护者评论 /reject
+    if: |
+      (github.event_name == 'issues' &&
+       github.event.action == 'closed' &&
+       !contains(github.event.issue.labels.*.name, 'published')) ||
+      (github.event_name == 'issue_comment' &&
+       !github.event.issue.pull_request &&
+       startsWith(github.event.comment.body, '/reject'))
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.rej.outputs.changed }}
+    steps:
+      - name: 检出
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 回评拒绝模板
+        id: rej
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          EVENT_NAME: ${{ github.event_name }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          COMMENT_AUTHOR_ASSOC: ${{ github.event.comment.author_association }}
+          LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+          ACTOR: ${{ github.event.sender.login }}
+          SOURCE_BASE_URL: ${{ vars.SOURCE_BASE_URL }}
+        run: node scripts/reject.mjs
+
+      - name: 提交下架变更
+        if: steps.rej.outputs.changed == 'true'
+        run: |
+          git config user.name  "sideload-bot"
+          git config user.email "sideload-bot@users.noreply.github.com"
+          git add docs/data docs/source.json docs/manifests
+          if git diff --cached --quiet; then
+            echo "无变化"
+          else
+            git commit -m "reject: delist ${{ github.event.issue.number }}"
+            git push
+          fi
+
+  deploy:
+    needs: reject
+    if: needs.reject.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

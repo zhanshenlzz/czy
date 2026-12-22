@@ -1,0 +1,110 @@
+name: 投稿应用
+description: 提交新应用，或为已有应用发布新版本
+title: '[投稿] '
+labels: ['submission']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢投稿。请先在下方确认几件事：
+
+        - 安装包必须是可以**公开直接下载**的 `.ipa` 直链（不要网盘页面链接，要能直接下到文件的那种）；
+        - 维护者会在打上 `approved` 标签后自动解析安装包、归档到 Release 并发布到源；
+        - 如果自动解析失败，Issue 会收到失败原因，修正后重新打标签即可重试。
+
+  - type: input
+    id: app-name
+    attributes:
+      label: 应用名称
+      description: 展示在源里的名字，建议与应用图标下显示的一致
+      placeholder: 例如 FlowTest
+    validations:
+      required: true
+
+  - type: input
+    id: bundle-id
+    attributes:
+      label: Bundle ID
+      description: 必须与安装包内 Info.plist 的 CFBundleIdentifier 完全一致，否则会被拒绝
+      placeholder: 例如 com.example.flowtest
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      description: 与安装包内 CFBundleShortVersionString 一致；不一致时以安装包为准
+      placeholder: 例如 1.2.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      description: 列表里没有合适的分类，请先在 Issue 里说明，由维护者添加后再提交
+      options:
+        - 效率
+        - 娱乐
+        - 开发调试
+        - 网络
+    validations:
+      required: true
+
+  - type: textarea
+    id: tagline
+    attributes:
+      label: 一句话简介
+      description: 30 字以内，会显示在卡片上
+      placeholder: 例如 轻量的接口调试工具，支持断点与历史记录
+    validations:
+      required: true
+
+  - type: input
+    id: ipa-url
+    attributes:
+      label: 安装包直链
+      description: 以 http(s):// 开头的 .ipa 直链。也可以先把包上传到本仓库 Release，再粘贴资产链接
+      placeholder: https://example.com/FlowTest-1.2.0.ipa
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 更新说明
+      description: 留空则由系统按与上一版的差异自动生成（版本号、构建号、包体变化、最低系统等）
+      placeholder: 例如 修复登录态失效；新增深色模式
+    validations:
+      required: false
+
+  - type: input
+    id: developer
+    attributes:
+      label: 开发者 / 团队
+      description: 留空则读取安装包内的 iTunesMetadata
+      placeholder: 例如 Example Studio
+    validations:
+      required: false
+
+  - type: input
+    id: icon-url
+    attributes:
+      label: 图标直链
+      description: 可选。留空则从安装包内自动提取（512×512 以上 PNG/JPG 效果最好）
+      placeholder: https://example.com/icon.png
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 投稿声明
+      options:
+        - label: 我确认拥有该应用的合法分发权，或已获得权利人授权
+          required: true
+        - label: 我确认安装包来源可信，不含恶意代码，且签名有效可安装
+          required: true
+        - label: 我理解维护者有权拒绝投稿，拒绝后不会出现在源中
+          required: true

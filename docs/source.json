@@ -1,0 +1,12 @@
+{
+  "name": "侧载源",
+  "identifier": "com.zhanshenlzz.czy",
+  "subtitle": "精选 iOS 应用",
+  "description": "一个静态托管的 iOS 侧载源。投稿走 GitHub Issue，维护者打上 approved 标签后由 Actions 自动解析并发布。",
+  "iconURL": "https://zhanshenlzz.github.io/czy/favicon.png",
+  "headerURL": "https://zhanshenlzz.github.io/czy/favicon.png",
+  "tintColor": "#0071e3",
+  "website": "https://zhanshenlzz.github.io/czy/",
+  "featuredApps": [],
+  "apps": []
+}

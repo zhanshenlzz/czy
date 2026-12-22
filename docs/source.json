@@ -5888,6 +5888,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
       "size": 117699653,
       "minOSVersion": "15.5"
+    },
+    {
+      "name": "Hinoki",
+      "bundleIdentifier": "org.vita3k.ios",
+      "developerName": "oledz-i",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "PS Vita 与 3DS 双核模拟器",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/org.vita3k.ios.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-22T12:53:39.390Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.vita3k.ios@2.0.1/Hinoki-2.0.1.ipa",
+          "size": 28253477,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v2.0.1（构建 448）首次收录\n安装包 26.9 MB · 最低 iOS 15.0\n开发者 oledz-i"
+        }
+      ],
+      "version": "2.0.1",
+      "versionDate": "2026-12-22T12:53:39.390Z",
+      "versionDescription": "v2.0.1（构建 448）首次收录\n安装包 26.9 MB · 最低 iOS 15.0\n开发者 oledz-i",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.vita3k.ios@2.0.1/Hinoki-2.0.1.ipa",
+      "size": 28253477,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

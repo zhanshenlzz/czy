@@ -5940,6 +5940,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.7.5/VCMI-1.7.5.ipa",
       "size": 28187923,
       "minOSVersion": "12.0"
+    },
+    {
+      "name": "DevilutionX",
+      "bundleIdentifier": "com.diasurgical.devilutionx",
+      "developerName": "diasurgical",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "《暗黑破坏神 I》开源引擎，需自备原版游戏数据",
+      "iconURL": "https://zhanshenlzz.github.io/czy/favicon.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.5.5",
+          "date": "2026-12-22T12:56:38.355Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.diasurgical.devilutionx@1.5.5/DevilutionX-1.5.5.ipa",
+          "size": 8603944,
+          "minOSVersion": "",
+          "localizedDescription": "v1.5.5（构建 1.5.5）首次收录\n安装包 8.2 MB · 最低 iOS —\n开发者 diasurgical"
+        }
+      ],
+      "version": "1.5.5",
+      "versionDate": "2026-12-22T12:56:38.355Z",
+      "versionDescription": "v1.5.5（构建 1.5.5）首次收录\n安装包 8.2 MB · 最低 iOS —\n开发者 diasurgical",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.diasurgical.devilutionx@1.5.5/DevilutionX-1.5.5.ipa",
+      "size": 8603944,
+      "minOSVersion": ""
     }
   ],
   "news": [

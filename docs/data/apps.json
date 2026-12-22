@@ -6022,6 +6022,29 @@
       "localizedDescription": "《英雄无敌 III》开源引擎，需自备原版游戏数据",
       "icon": "icons/eu.vcmi.vcmiclient.png",
       "sourceIssue": 31
+    },
+    {
+      "bundleIdentifier": "com.diasurgical.devilutionx",
+      "versions": [
+        {
+          "version": "1.5.5",
+          "build": "1.5.5",
+          "date": "2026-12-22T12:56:38.355Z",
+          "size": 8603944,
+          "minOSVersion": "",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.diasurgical.devilutionx@1.5.5/DevilutionX-1.5.5.ipa",
+          "notes": "v1.5.5（构建 1.5.5）首次收录\n安装包 8.2 MB · 最低 iOS —\n开发者 diasurgical",
+          "notesAuto": true,
+          "issue": 32,
+          "releaseTag": "com.diasurgical.devilutionx@1.5.5"
+        }
+      ],
+      "name": "DevilutionX",
+      "developerName": "diasurgical",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "《暗黑破坏神 I》开源引擎，需自备原版游戏数据",
+      "sourceIssue": 32
     }
   ]
 }

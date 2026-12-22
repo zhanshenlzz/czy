@@ -6284,6 +6284,29 @@
       "localizedDescription": "open-ani 动漫追番应用",
       "icon": "icons/org.animeko.animeko.png",
       "sourceIssue": 42
+    },
+    {
+      "bundleIdentifier": "com.aimessoft.nipaplay",
+      "versions": [
+        {
+          "version": "1.11.13",
+          "build": "1.11.13",
+          "date": "2026-12-22T13:21:39.239Z",
+          "size": 86748921,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.aimessoft.nipaplay@1.11.13/NipaPlay-Reload-1.11.13.ipa",
+          "notes": "v1.11.13（构建 1.11.13）首次收录\n安装包 82.7 MB · 最低 iOS 15.0\n开发者 AimesSoft",
+          "notesAuto": true,
+          "issue": 43,
+          "releaseTag": "com.aimessoft.nipaplay@1.11.13"
+        }
+      ],
+      "name": "NipaPlay-Reload",
+      "developerName": "AimesSoft",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "本地与 NAS 视频播放器，弹幕字幕",
+      "sourceIssue": 43
     }
   ]
 }

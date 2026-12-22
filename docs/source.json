@@ -6226,6 +6226,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.animeko.animeko@6.4.1/Animeko-6.4.1.ipa",
       "size": 48615556,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "NipaPlay-Reload",
+      "bundleIdentifier": "com.aimessoft.nipaplay",
+      "developerName": "AimesSoft",
+      "subtitle": "娱乐",
+      "localizedDescription": "本地与 NAS 视频播放器，弹幕字幕",
+      "iconURL": "https://zhanshenlzz.github.io/czy/favicon.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.11.13",
+          "date": "2026-12-22T13:21:39.239Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.aimessoft.nipaplay@1.11.13/NipaPlay-Reload-1.11.13.ipa",
+          "size": 86748921,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v1.11.13（构建 1.11.13）首次收录\n安装包 82.7 MB · 最低 iOS 15.0\n开发者 AimesSoft"
+        }
+      ],
+      "version": "1.11.13",
+      "versionDate": "2026-12-22T13:21:39.239Z",
+      "versionDescription": "v1.11.13（构建 1.11.13）首次收录\n安装包 82.7 MB · 最低 iOS 15.0\n开发者 AimesSoft",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.aimessoft.nipaplay@1.11.13/NipaPlay-Reload-1.11.13.ipa",
+      "size": 86748921,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

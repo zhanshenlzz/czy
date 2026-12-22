@@ -5536,6 +5536,30 @@
       "localizedDescription": "面向开发者的位置测试工具",
       "icon": "icons/com.roamcontrol.png",
       "sourceIssue": 28
+    },
+    {
+      "bundleIdentifier": "apple.hiddify.com",
+      "versions": [
+        {
+          "version": "5.9.15",
+          "build": "50915",
+          "date": "2026-12-22T12:29:37.290Z",
+          "size": 117699653,
+          "minOSVersion": "15.5",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
+          "notes": "官方 5.9.15 首次收录",
+          "notesAuto": false,
+          "issue": 29,
+          "releaseTag": "apple.hiddify.com@5.9.15"
+        }
+      ],
+      "name": "Hiddify",
+      "developerName": "Hiddify 团队",
+      "category": "c_net",
+      "tintColor": "#0071e3",
+      "localizedDescription": "基于 sing-box 的多协议代理客户端",
+      "icon": "icons/apple.hiddify.com.png",
+      "sourceIssue": 29
     }
   ]
 }

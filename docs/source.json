@@ -5862,6 +5862,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
       "size": 4627321,
       "minOSVersion": "27.0"
+    },
+    {
+      "name": "Hiddify",
+      "bundleIdentifier": "apple.hiddify.com",
+      "developerName": "Hiddify 团队",
+      "subtitle": "网络",
+      "localizedDescription": "基于 sing-box 的多协议代理客户端",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/apple.hiddify.com.png",
+      "tintColor": "0071e3",
+      "category": "网络",
+      "versions": [
+        {
+          "version": "5.9.15",
+          "date": "2026-12-22T12:29:37.290Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
+          "size": 117699653,
+          "minOSVersion": "15.5",
+          "localizedDescription": "官方 5.9.15 首次收录"
+        }
+      ],
+      "version": "5.9.15",
+      "versionDate": "2026-12-22T12:29:37.290Z",
+      "versionDescription": "官方 5.9.15 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
+      "size": 117699653,
+      "minOSVersion": "15.5"
     }
   ],
   "news": [

@@ -5576,6 +5576,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
       "size": 1532047,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "Amer Alotaibi",
+      "subtitle": "侧载工具",
+      "localizedDescription": "追踪 GitHub 侧载应用新版本",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/org.ipawatch.app.png",
+      "tintColor": "0071e3",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-22T12:16:34.151Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
+          "size": 10948741,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方 1.3.7 首次收录"
+        }
+      ],
+      "version": "1.3.7",
+      "versionDate": "2026-12-22T12:16:34.151Z",
+      "versionDescription": "官方 1.3.7 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
+      "size": 10948741,
+      "minOSVersion": "16.0"
     }
   ],
   "news": [

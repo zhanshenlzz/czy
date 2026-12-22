@@ -5272,6 +5272,30 @@
       "localizedDescription": "设备上向 IPA 注入动态库的补丁工具",
       "icon": "icons/Lilliana.AzulaApp.png",
       "sourceIssue": 16
+    },
+    {
+      "bundleIdentifier": "org.ipawatch.app",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "build": "1",
+          "date": "2026-12-22T12:16:34.151Z",
+          "size": 10948741,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
+          "notes": "官方 1.3.7 首次收录",
+          "notesAuto": false,
+          "issue": 17,
+          "releaseTag": "org.ipawatch.app@1.3.7"
+        }
+      ],
+      "name": "IPA Watch",
+      "developerName": "Amer Alotaibi",
+      "category": "c_tool",
+      "tintColor": "#0071e3",
+      "localizedDescription": "追踪 GitHub 侧载应用新版本",
+      "icon": "icons/org.ipawatch.app.png",
+      "sourceIssue": 17
     }
   ]
 }

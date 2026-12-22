@@ -208,7 +208,7 @@ export function buildSource(data, base) {
       notify: n.notify === true,
     }))
     .filter((n) => n.title && n.caption && n.date)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    .sort((a, b) => (a.date === b.date ? 0 : a.date < b.date ? 1 : -1));
 
   return {
     name: s.name || '侧载源',

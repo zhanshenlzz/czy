@@ -1270,18 +1270,9 @@
   ],
   "news": [
     {
-      "identifier": "czy-launch-2026-12-22",
-      "title": "侧载源已上线：投稿即审核，通过自动发布",
-      "caption": "本源只做分发，不做签名：安装包必须由投稿人自行签名有效。投稿走 GitHub Issue 表单，维护者打上 approved 标签后由 Actions 自动下载、解析 Info.plist、创建 Release 并更新这里，通常两分钟内可见；未通过的投稿会收到带原因的回评，站点上不会出现。新版本请对同一个应用再投一次，旧版本会自动保留在「历史版本」里可回滚。",
-      "date": "2026-12-22",
-      "tintColor": "0071e3",
-      "url": "https://zhanshenlzz.github.io/czy/",
-      "notify": false
-    },
-    {
-      "identifier": "czy-expand-2026-12-22",
-      "title": "新增模拟器分类：Aidoku、UTM SE、RetroArch、Provenance",
-      "caption": "侧载工具扩到 5 款（新增 UTM SE 虚拟机），并单独开出「游戏模拟器」分类：PPSSPP、RetroArch、Provenance 一并收录，Aidoku 作为开源漫画阅读器进了娱乐区。全部为开发者自己公开发布的官方安装包，直接指向上游下载，上游发新版这里会跟着更新。",
+      "identifier": "czy-expand-2026-12-22b",
+      "title": "新增 13 个应用：签名工具、桌面模式与开源阅读器",
+      "caption": "Feather、SideInstaller、AltLoad、LBox、3uFPSync、WQGuard 补齐侧载工具链；BuildBox 可在手机上直接编译 Swift；另有 iDesk 桌面模式、SteveCFDNS、包裹助手、小浣熊阅读、PixAP 与 PICO-8 模拟器 Pocket8。全部为开发者自行公开发布的开源包，新增 67 条版本记录，可随时回滚。",
       "date": "2026-12-22",
       "tintColor": "0071e3",
       "url": "https://zhanshenlzz.github.io/czy/",
@@ -1297,13 +1288,22 @@
       "notify": true
     },
     {
-      "identifier": "czy-expand-2026-12-22b",
-      "title": "新增 13 个应用：签名工具、桌面模式与开源阅读器",
-      "caption": "Feather、SideInstaller、AltLoad、LBox、3uFPSync、WQGuard 补齐侧载工具链；BuildBox 可在手机上直接编译 Swift；另有 iDesk 桌面模式、SteveCFDNS、包裹助手、小浣熊阅读、PixAP 与 PICO-8 模拟器 Pocket8。全部为开发者自行公开发布的开源包，新增 67 条版本记录，可随时回滚。",
+      "identifier": "czy-expand-2026-12-22",
+      "title": "新增模拟器分类：Aidoku、UTM SE、RetroArch、Provenance",
+      "caption": "侧载工具扩到 5 款（新增 UTM SE 虚拟机），并单独开出「游戏模拟器」分类：PPSSPP、RetroArch、Provenance 一并收录，Aidoku 作为开源漫画阅读器进了娱乐区。全部为开发者自己公开发布的官方安装包，直接指向上游下载，上游发新版这里会跟着更新。",
       "date": "2026-12-22",
       "tintColor": "0071e3",
       "url": "https://zhanshenlzz.github.io/czy/",
       "notify": true
+    },
+    {
+      "identifier": "czy-launch-2026-12-22",
+      "title": "侧载源已上线：投稿即审核，通过自动发布",
+      "caption": "本源只做分发，不做签名：安装包必须由投稿人自行签名有效。投稿走 GitHub Issue 表单，维护者打上 approved 标签后由 Actions 自动下载、解析 Info.plist、创建 Release 并更新这里，通常两分钟内可见；未通过的投稿会收到带原因的回评，站点上不会出现。新版本请对同一个应用再投一次，旧版本会自动保留在「历史版本」里可回滚。",
+      "date": "2026-12-22",
+      "tintColor": "0071e3",
+      "url": "https://zhanshenlzz.github.io/czy/",
+      "notify": false
     }
   ]
 }

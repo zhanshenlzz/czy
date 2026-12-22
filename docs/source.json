@@ -5810,6 +5810,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
       "size": 6774794,
       "minOSVersion": "26.0"
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "开发调试",
+      "localizedDescription": "VS Code 风格代码编辑器，带终端与 Git",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/thebaselab.VS-Code.png",
+      "tintColor": "0071e3",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-12-22T12:26:45.063Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
+          "size": 386723038,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方 1.12.4 首次收录"
+        }
+      ],
+      "version": "1.12.4",
+      "versionDate": "2026-12-22T12:26:45.063Z",
+      "versionDescription": "官方 1.12.4 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
+      "size": 386723038,
+      "minOSVersion": "16.0"
     }
   ],
   "news": [

@@ -5488,6 +5488,30 @@
       "localizedDescription": "MobileGestalt 编辑器，改地区码与设备预设",
       "icon": "icons/com.huami.gestultx.png",
       "sourceIssue": 26
+    },
+    {
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "build": "336",
+          "date": "2026-12-22T12:26:45.063Z",
+          "size": 386723038,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
+          "notes": "官方 1.12.4 首次收录",
+          "notesAuto": false,
+          "issue": 27,
+          "releaseTag": "thebaselab.VS-Code@1.12.4"
+        }
+      ],
+      "name": "Code App",
+      "developerName": "thebaselab",
+      "category": "c_dev",
+      "tintColor": "#0071e3",
+      "localizedDescription": "VS Code 风格代码编辑器，带终端与 Git",
+      "icon": "icons/thebaselab.VS-Code.png",
+      "sourceIssue": 27
     }
   ]
 }

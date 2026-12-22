@@ -6092,6 +6092,30 @@
       "localizedDescription": "洛克人 EXE 风格 Roguelike，需自备 ROM",
       "icon": "icons/io.github.saschb2b.cyberworldendless.png",
       "sourceIssue": 34
+    },
+    {
+      "bundleIdentifier": "io.github.gusdslara.smbjr",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "build": "1.0.5",
+          "date": "2026-12-22T13:02:51.350Z",
+          "size": 1188243,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.gusdslara.smbjr@1.0.5/Super_Monkey_Ball_Jr.-1.0.5.ipa",
+          "notes": "v1.0.5（构建 1.0.5）首次收录\n安装包 1.1 MB · 最低 iOS 14.0\n开发者 gusdslara",
+          "notesAuto": true,
+          "issue": 35,
+          "releaseTag": "io.github.gusdslara.smbjr@1.0.5"
+        }
+      ],
+      "name": "Super Monkey Ball Jr.",
+      "developerName": "gusdslara",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "GBA 超级猴子球原生重编译版，未签名",
+      "icon": "icons/io.github.gusdslara.smbjr.png",
+      "sourceIssue": 35
     }
   ]
 }

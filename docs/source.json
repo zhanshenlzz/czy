@@ -6018,6 +6018,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.saschb2b.cyberworldendless@0.29.2/Cyberworld_Endless-0.29.2.ipa",
       "size": 4436344,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Super Monkey Ball Jr.",
+      "bundleIdentifier": "io.github.gusdslara.smbjr",
+      "developerName": "gusdslara",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "GBA 超级猴子球原生重编译版，未签名",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/io.github.gusdslara.smbjr.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-22T13:02:51.350Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.gusdslara.smbjr@1.0.5/Super_Monkey_Ball_Jr.-1.0.5.ipa",
+          "size": 1188243,
+          "minOSVersion": "14.0",
+          "localizedDescription": "v1.0.5（构建 1.0.5）首次收录\n安装包 1.1 MB · 最低 iOS 14.0\n开发者 gusdslara"
+        }
+      ],
+      "version": "1.0.5",
+      "versionDate": "2026-12-22T13:02:51.350Z",
+      "versionDescription": "v1.0.5（构建 1.0.5）首次收录\n安装包 1.1 MB · 最低 iOS 14.0\n开发者 gusdslara",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.gusdslara.smbjr@1.0.5/Super_Monkey_Ball_Jr.-1.0.5.ipa",
+      "size": 1188243,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

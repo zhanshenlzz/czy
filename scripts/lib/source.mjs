@@ -69,6 +69,18 @@ export function validate(data, base, { requireBase = true } = {}) {
     else catIds.add(c.id);
   });
 
+  const newsIds = new Set();
+  (Array.isArray(data.news) ? data.news : []).forEach((n, i) => {
+    const tag = `news[${i}]${n && n.title ? `（${n.title}）` : ''}`;
+    if (!n || !n.title) err(`${tag} 缺少 title`);
+    if (!n || !n.caption) err(`${tag} 缺少 caption`);
+    if (!n || !/^\d{4}-\d{2}-\d{2}$/.test(String(n.date || ''))) err(`${tag} date 需为 YYYY-MM-DD`);
+    if (n && n.identifier) {
+      if (newsIds.has(n.identifier)) err(`news identifier 重复：${n.identifier}`);
+      newsIds.add(n.identifier);
+    }
+  });
+
   const seen = new Set();
   (Array.isArray(data.apps) ? data.apps : []).forEach((a, i) => {
     const tag = `apps[${i}]${a && a.name ? `（${a.name}）` : ''}`;
@@ -184,6 +196,20 @@ export function buildSource(data, base) {
     };
   });
 
+  // BariStore / AltStore 的「更新公告」：date 只接受 YYYY-MM-DD，tintColor 不带 #
+  const news = (data.news || [])
+    .map((n, i) => ({
+      identifier: String(n.identifier || `news-${i + 1}`).trim(),
+      title: String(n.title || '').trim(),
+      caption: String(n.caption || '').trim(),
+      date: String(n.date || '').slice(0, 10),
+      tintColor: hexColor(n.tintColor || s.tintColor),
+      url: n.url || base,
+      notify: n.notify === true,
+    }))
+    .filter((n) => n.title && n.caption && n.date)
+    .sort((a, b) => (a.date < b.date ? 1 : -1));
+
   return {
     name: s.name || '侧载源',
     identifier: s.identifier || 'com.example.sideload',
@@ -195,6 +221,7 @@ export function buildSource(data, base) {
     website: base,
     featuredApps: apps.slice(0, 3).map((a) => a.bundleIdentifier),
     apps,
+    ...(news.length ? { news } : {}),
   };
 }
 

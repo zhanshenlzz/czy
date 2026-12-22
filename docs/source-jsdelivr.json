@@ -37,5 +37,16 @@
       "size": 355069033,
       "minOSVersion": "15.0.1"
     }
+  ],
+  "news": [
+    {
+      "identifier": "czy-launch-2026-12-22",
+      "title": "侧载源已上线：投稿即审核，通过自动发布",
+      "caption": "本源只做分发，不做签名：安装包必须由投稿人自行签名有效。投稿走 GitHub Issue 表单，维护者打上 approved 标签后由 Actions 自动下载、解析 Info.plist、创建 Release 并更新这里，通常两分钟内可见；未通过的投稿会收到带原因的回评，站点上不会出现。新版本请对同一个应用再投一次，旧版本会自动保留在「历史版本」里可回滚。",
+      "date": "2026-12-22",
+      "tintColor": "0071e3",
+      "url": "https://zhanshenlzz.github.io/czy/",
+      "notify": false
+    }
   ]
 }

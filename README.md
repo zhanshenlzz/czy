@@ -212,6 +212,24 @@ node scripts/takedown.mjs --bundle com.x.app --issue 12 --purge # 通知 + 删�
 
 然后 `npm run build`（会校验字段并生成 `source.json`、`manifests/`）。
 
+### 4.1 更新公告（`news`）
+
+客户端（SideStore / AltStore / BariStore）列表顶部的「公告」取自 `source.json` 的 `news` 数组，内容在 `apps.json` 顶层的 `news[]` 里维护：
+
+```json
+{
+  "identifier": "czy-launch-2026-12-22",
+  "title": "标题",
+  "caption": "正文，纯文本或 Markdown",
+  "date": "2026-12-22",
+  "tintColor": "#0071e3",
+  "url": "https://zhanshenlzz.github.io/czy/",
+  "notify": false
+}
+```
+
+约束：`date` 必须是 `YYYY-MM-DD`（带时间会校验失败）；`identifier` 全局唯一（重复会报错）；`notify: true` 会让客户端推送通知，默认 `false`；`tintColor` 写入 `source.json` 时会自动去掉 `#`（BariStore 官方源就是这种写法）。
+
 ## 自动更新日志规则
 
 投稿者留空「更新说明」时按差异生成，并在前台打上 `自动生成` 标记：

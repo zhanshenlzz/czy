@@ -163,7 +163,7 @@
   function card(a) {
     const icon = a.icon ? abs(a.icon) : abs('favicon.png');
     return `<button class="card" data-app="${esc(a.bundleIdentifier)}">
-      <img class="card__icon" src="${esc(icon)}" alt="" loading="lazy" onerror="this.src='${abs('favicon.png')}'">
+      <img class="card__icon" src="${esc(icon)}" alt="" loading="lazy" onerror="this.dataset.n=(+this.dataset.n||0)+1;if(this.dataset.n<3){this.src='${esc(icon)}'+(this.src.indexOf('?')<0?'?':'&')+'r='+Date.now()}else{this.onerror=null;this.src='${abs('favicon.png')}'}">
       <div class="card__main">
         <div class="card__name">${esc(a.name)}</div>
         <div class="card__dev">${esc(a.developerName || '未知开发者')}</div>

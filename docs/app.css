@@ -398,9 +398,12 @@ html[data-theme="dark"] .pager__btn.on{background:rgba(255,255,255,.15);color:va
   .nav__src span{display:none}
   .nav__src{width:32px;padding:0}
   .hero{padding:56px 0 46px}
-  .hero__stats{gap:20px}
-  .hero__stats>div+div{padding-left:20px}
+  .hero__stats{display:grid;grid-template-columns:1fr 1fr;gap:16px 0;margin-top:24px}
+  .hero__stats>div+div{padding-left:0;border-left:0}
+  .hero__stats>div:nth-child(even){padding-left:20px;border-left:1px solid var(--line-2)}
+  .hero__stats>div:nth-child(n+3){padding-top:14px;border-top:1px solid var(--line-2)}
   .stat__n{font-size:20px}
+  .stat__k{font-size:11.5px}
   .grid{grid-template-columns:1fr}
   .sheet__panel{width:100%}
   .section{padding:58px 0}

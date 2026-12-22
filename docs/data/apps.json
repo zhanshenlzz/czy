@@ -6164,6 +6164,30 @@
       "localizedDescription": "Jellyfin 影音客户端，需自建影音库",
       "icon": "icons/com.fredrikburmester.streamyfin.png",
       "sourceIssue": 37
+    },
+    {
+      "bundleIdentifier": "com.ryan.anymex",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "build": "45",
+          "date": "2026-12-22T13:05:53.942Z",
+          "size": 91007343,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ryan.anymex@3.2.3/AnymeX-3.2.3.ipa",
+          "notes": "v3.2.3（构建 45）首次收录\n安装包 86.8 MB · 最低 iOS 15.0\n开发者 RyanYuuki",
+          "notesAuto": true,
+          "issue": 38,
+          "releaseTag": "com.ryan.anymex@3.2.3"
+        }
+      ],
+      "name": "AnymeX",
+      "developerName": "RyanYuuki",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "动漫漫画轻小说追踪管理",
+      "icon": "icons/com.ryan.anymex.png",
+      "sourceIssue": 38
     }
   ]
 }

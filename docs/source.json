@@ -6096,6 +6096,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.fredrikburmester.streamyfin@0.55.2/Streamyfin-0.55.2.ipa",
       "size": 73761532,
       "minOSVersion": "16.4"
+    },
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "subtitle": "娱乐",
+      "localizedDescription": "动漫漫画轻小说追踪管理",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.ryan.anymex.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "date": "2026-12-22T13:05:53.942Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ryan.anymex@3.2.3/AnymeX-3.2.3.ipa",
+          "size": 91007343,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v3.2.3（构建 45）首次收录\n安装包 86.8 MB · 最低 iOS 15.0\n开发者 RyanYuuki"
+        }
+      ],
+      "version": "3.2.3",
+      "versionDate": "2026-12-22T13:05:53.942Z",
+      "versionDescription": "v3.2.3（构建 45）首次收录\n安装包 86.8 MB · 最低 iOS 15.0\n开发者 RyanYuuki",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ryan.anymex@3.2.3/AnymeX-3.2.3.ipa",
+      "size": 91007343,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

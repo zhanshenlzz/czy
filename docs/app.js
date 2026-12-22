@@ -39,15 +39,18 @@
   }
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  function toast(msg) {
+  function toast(msg, kind) {
     const el = $('#toast');
     el.textContent = msg;
+    el.classList.toggle('toast--ok', kind !== 'err');
+    el.classList.toggle('toast--err', kind === 'err');
     el.classList.add('on');
     clearTimeout(toast._t);
     toast._t = setTimeout(() => el.classList.remove('on'), 1900);
   }
 
-  async function copy(text) {
+  async function copy(text, btn) {
+    let ok = false;
     try {
       if (navigator.clipboard && window.isSecureContext) {
         await navigator.clipboard.writeText(text);
@@ -60,12 +63,44 @@
         document.execCommand('copy');
         ta.remove();
       }
-      toast('已复制到剪贴板');
-      return true;
-    } catch (_) {
-      toast('复制失败，请手动选择文本');
-      return false;
+      ok = true;
+    } catch (_) { ok = false; }
+    if (ok) {
+      toast('已复制到剪贴板', 'ok');
+      // Button feedback: green "已复制" state, then restore original label.
+      if (btn && btn.classList && !btn.classList.contains('btn--copied')) {
+        const orig = btn.textContent;
+        const hadSvg = btn.querySelector('svg');
+        btn.classList.add('btn--copied');
+        if (!hadSvg && orig.trim()) btn.textContent = '已复制 ✓';
+        clearTimeout(btn._ct);
+        btn._ct = setTimeout(() => {
+          btn.classList.remove('btn--copied');
+          if (!hadSvg && orig.trim()) btn.textContent = orig;
+        }, 1600);
+      }
+    } else {
+      toast('复制失败，请手动选择文本', 'err');
     }
+    return ok;
+  }
+
+  /* Ripple on buttons (transform/opacity only). Cards are buttons too,
+   * so they are excluded - their hover lift is feedback enough. */
+  function bindRipple() {
+    document.addEventListener('pointerdown', (e) => {
+      const b = e.target.closest('.btn');
+      if (!b || b.closest('.card')) return;
+      const r = b.getBoundingClientRect();
+      const s = document.createElement('span');
+      s.className = 'ripple';
+      const d = Math.max(r.width, r.height) * 2.1;
+      s.style.width = s.style.height = d + 'px';
+      s.style.left = (e.clientX - r.left - d / 2) + 'px';
+      s.style.top = (e.clientY - r.top - d / 2) + 'px';
+      b.appendChild(s);
+      setTimeout(() => s.remove(), 600);
+    });
   }
 
   /* ---------------- 数据视图 ---------------- */
@@ -191,12 +226,12 @@
     }));
   }
 
-  function card(a) {
+  function card(a, i) {
     const icon = a.icon ? abs(a.icon) : abs('favicon.png');
     const badges = [];
     if (isNew(a)) badges.push('<span class="card__badge">新上架</span>');
     /* 卡名旁只放「新上架」；TrollStore 标识统一放在底部 pill，避免重复 */
-    return `<button class="card" data-app="${esc(a.bundleIdentifier)}">
+    return `<button class="card" data-app="${esc(a.bundleIdentifier)}" style="--i:${Number(i) || 0}">
       <img class="card__icon" src="${esc(icon)}" alt="" width="58" height="58" loading="lazy" decoding="async" onerror="this.dataset.n=(+this.dataset.n||0)+1;if(this.dataset.n<3){this.src='${esc(icon)}'+(this.src.indexOf('?')<0?'?':'&')+'r='+Date.now()}else{this.onerror=null;this.src='${abs('favicon.png')}'}">
       <div class="card__main">
         <div class="card__name">${esc(a.name)}${badges.join('')}</div>
@@ -245,9 +280,14 @@
     const start = (state.page - 1) * state.per;
     const slice = list.slice(start, start + state.per);
 
-    grid.innerHTML = slice.map(card).join('');
+    grid.innerHTML = slice.map((a, i) => card(a, i)).join('');
     $$('#grid .card').forEach((b) => b.addEventListener('click', () => openDetail(b.dataset.app)));
-    if (rc) rc.textContent = `共 ${list.length} 个应用 · 显示第 ${start + 1}–${start + slice.length} 个${state.onlyNew ? ' · 仅新上架' : ''}`;
+    if (rc) {
+      rc.textContent = `共 ${list.length} 个应用 · 显示第 ${start + 1}–${start + slice.length} 个${state.onlyNew ? ' · 仅新上架' : ''}`;
+      rc.classList.remove('is-flash');
+      void rc.offsetWidth;
+      rc.classList.add('is-flash');
+    }
     renderPager(pages, list.length, start, slice.length);
     if (keepScroll) $('#catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -341,7 +381,7 @@
       location.href = `itms-services://?action=download-manifest&url=${encodeURIComponent(m)}`;
       toast('正在交给系统安装…如无响应请用 SideStore 安装');
     };
-    $('#dCopySrc').onclick = () => copy(sourceUrl());
+    $('#dCopySrc').onclick = (e) => copy(sourceUrl(), e.currentTarget);
     const repo = (state.data.source || {}).repository;
     const issue = a.cur.issue || a.sourceIssue;
     const link = $('#dIssue');
@@ -358,7 +398,7 @@
           ${v.size ? `<button class="btn btn--ghost" data-cp="${esc(v.downloadURL)}">复制</button>` : ''}
         </span>
       </div>`).join('');
-    $$('#dVersions [data-cp]').forEach((b) => b.addEventListener('click', () => copy(b.dataset.cp)));
+    $$('#dVersions [data-cp]').forEach((b) => b.addEventListener('click', () => copy(b.dataset.cp, b)));
     $$('#dVersions [data-dl]').forEach((b) => b.addEventListener('click', () => window.open(b.dataset.dl, '_blank', 'noopener')));
 
     $('#sheet').hidden = false;
@@ -367,9 +407,23 @@
   }
 
   function closeDetail() {
-    $('#sheet').hidden = true;
-    document.body.style.overflow = '';
+    const sheet = $('#sheet');
+    if (sheet.hidden || sheet.classList.contains('is-closing')) return;
+    sheet.classList.add('is-closing');
+    setTimeout(() => {
+      sheet.hidden = true;
+      sheet.classList.remove('is-closing');
+      document.body.style.overflow = '';
+    }, 180);
     history.replaceState(null, '', location.pathname + location.search);
+  }
+
+  /* Animated close for the add-source modal. */
+  function closeModal() {
+    const m = $('#addModal');
+    if (m.hidden || m.classList.contains('is-closing')) return;
+    m.classList.add('is-closing');
+    setTimeout(() => { m.hidden = true; m.classList.remove('is-closing'); }, 170);
   }
 
   /* ---------------- 主题 ---------------- */
@@ -384,32 +438,47 @@
     try { t = localStorage.getItem('sl-theme') || ''; } catch (_) {}
     if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     applyTheme(t);
-    $('#themeToggle').addEventListener('click', () => {
+    $('#themeToggle').addEventListener('click', (e) => {
+      const btn = e.currentTarget;
       applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+      btn.classList.add('is-spinning');
+      setTimeout(() => btn.classList.remove('is-spinning'), 480);
     });
   }
 
   /* ---------------- 事件 ---------------- */
   function bind() {
-    $('#copySrc').addEventListener('click', () => copy(sourceUrl()));
-    $('#copySrc2').addEventListener('click', () => copy(sourceUrl()));
-    $$('[data-copy-src]').forEach((b) => b.addEventListener('click', () => copy(sourceUrl())));
+    $('#copySrc').addEventListener('click', (e) => copy(sourceUrl(), e.currentTarget));
+    $('#copySrc2').addEventListener('click', (e) => copy(sourceUrl(), e.currentTarget));
+    $$('[data-copy-src]').forEach((b) => b.addEventListener('click', () => copy(sourceUrl(), b)));
     const openAdd = () => { $('#addModal').hidden = false; };
     $('#addSourceBtn').addEventListener('click', openAdd);
     $('#addSourceBtn2').addEventListener('click', openAdd);
 
     $$('[data-close]').forEach((el) => el.addEventListener('click', () => {
-      $('#addModal').hidden = true;
+      closeModal();
       if (!$('#sheet').hidden) closeDetail();
     }));
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
-      if (!$('#addModal').hidden) $('#addModal').hidden = true;
+      if (!$('#addModal').hidden) closeModal();
       else if (!$('#sheet').hidden) closeDetail();
     });
 
+    bindRipple();
+    const clearBtn = $('#clearSearch');
+    const syncClear = () => { if (clearBtn) clearBtn.hidden = !$('#q').value; };
+    if (clearBtn) clearBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      $('#q').value = '';
+      state.q = ''; state.page = 1;
+      syncClear();
+      renderGrid();
+      $('#q').focus();
+    });
     let t = 0;
     $('#q').addEventListener('input', (e) => {
+      syncClear();
       clearTimeout(t);
       t = setTimeout(() => { state.q = e.target.value; state.page = 1; renderGrid(); }, 120);
     });
@@ -465,6 +534,13 @@
     renderStatic();
     renderChips();
     renderGrid();
+    /* Scroll reveal for the steps section (transform/opacity only). */
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { threshold: 0.15 });
+      $$('.steps li, .sec-head').forEach((el) => { el.classList.add('reveal'); io.observe(el); });
+    }
 
     const m = location.hash.match(/^#\/app\/(.+)$/);
     if (m) {

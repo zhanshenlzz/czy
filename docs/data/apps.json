@@ -36,6 +36,15 @@
   ],
   "news": [
     {
+      "identifier": "czy-wave3-2026-12-22",
+      "title": "第二批扩容：新增 36 个应用，覆盖签名、开发、模拟器与网络工具",
+      "caption": "从全网 GitHub Release 里筛出可合法分发的 IPA，新增 TrollInstaller、iLoaderX、RyukSign、SwiftIPA、SayoSign、Signet、SideNeko 等签名侧载链；Swipterm、HengeLinux、LiveContainer Swift 补上开发环境；phoneME、MuffinEMU、PocketRealm 扩充模拟器；另有 Kite Maps、Untis+、Termoso、Peerdeck、Sable、KikoFlu 等实用工具。所有版本均从包内 Info.plist 实读，可用性逐条校验。",
+      "date": "2026-12-22",
+      "tintColor": "#0071e3",
+      "url": "https://zhanshenlzz.github.io/czy/",
+      "notify": true
+    },
+    {
       "identifier": "czy-expand-2026-12-22b",
       "title": "新增 13 个应用：签名工具、桌面模式与开源阅读器",
       "caption": "Feather、SideInstaller、AltLoad、LBox、3uFPSync、WQGuard 补齐侧载工具链；BuildBox 可在手机上直接编译 Swift；另有 iDesk 桌面模式、SteveCFDNS、包裹助手、小浣熊阅读、PixAP 与 PICO-8 模拟器 Pocket8。全部为开发者自行公开发布的开源包，新增 67 条版本记录，可随时回滚。",
@@ -1266,6 +1275,1779 @@
           "size": 5609147,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.0/3uFPSync-iOS-1.0.0-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.opa334.TrollInstaller",
+      "name": "TrollInstaller",
+      "developerName": "opa334",
+      "category": "c_tool",
+      "tintColor": "#1C1C1E",
+      "localizedDescription": " permanently 安装 IPA 的越狱替补方案，支持 TrollStore 永久签名",
+      "icon": "icons/com.opa334.TrollInstaller.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "build": "1",
+          "date": "2022-09-30T00:00:00Z",
+          "size": 663650,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1.2/TrollInstaller.ipa",
+          "notes": "官方 1.0 构建，作者在 GitHub Release 直接发布"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "name": "iLoaderX",
+      "developerName": "iamgasgass",
+      "category": "c_tool",
+      "tintColor": "#0B7285",
+      "localizedDescription": "在设备上一键安装 SideStore 与 LiveContainer，免电脑",
+      "icon": "icons/com.iamgasgass.iloaderx.png",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "build": "72",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 25197182,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
+          "notes": "官方 1.7.5 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.7.4",
+          "build": "67",
+          "date": "2026-12-18T00:00:00Z",
+          "size": 20670490,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.7.1",
+          "build": "61",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 20111806,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.7.0",
+          "build": "58",
+          "date": "2026-12-10T00:00:00Z",
+          "size": 19519335,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.6.2",
+          "build": "49",
+          "date": "2026-12-07T00:00:00Z",
+          "size": 19361104,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.6.2/iLoaderX.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "name": "RyukSign",
+      "developerName": "faroukbmiled",
+      "category": "c_tool",
+      "tintColor": "#5F3DC4",
+      "localizedDescription": "设备内 IPA 签名与安装工具，支持证书、多开与应用管理",
+      "icon": "icons/ryuk2.anoxclan.com.png",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 22798634,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "notes": "官方 4.5.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "4.4.0",
+          "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-10T00:00:00Z",
+          "size": 22580668,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "4.3.0",
+          "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-02T00:00:00Z",
+          "size": 22479916,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "4.2.0",
+          "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 22247678,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "4.1.0",
+          "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-11-18T00:00:00Z",
+          "size": 22041701,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.1.0/RyukSign.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.xsxs18.SwiftIPA",
+      "name": "SwiftIPA",
+      "developerName": "xsxs18-dev",
+      "category": "c_tool",
+      "tintColor": "#1971C2",
+      "localizedDescription": "纯 Swift 实现的快速签名工具，可改 Bundle ID 与权限",
+      "icon": "icons/com.xsxs18.SwiftIPA.png",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "build": "40",
+          "date": "2026-11-03T00:00:00Z",
+          "size": 3260940,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-40/SwiftIPA-unsigned.ipa",
+          "notes": "官方 1.8.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.7.2",
+          "build": "38",
+          "date": "2026-10-28T00:00:00Z",
+          "size": 3202894,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-38/SwiftIPA-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.7.1",
+          "build": "37",
+          "date": "2026-10-18T00:00:00Z",
+          "size": 3241059,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-37/SwiftIPA-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.7.0",
+          "build": "36",
+          "date": "2026-10-18T00:00:00Z",
+          "size": 3222513,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-36/SwiftIPA-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.6.0",
+          "build": "29",
+          "date": "2026-09-24T00:00:00Z",
+          "size": 3120451,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-29/SwiftIPA-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "dev.murk.sayosign",
+      "name": "SayoSign",
+      "developerName": "Asuka4scape-team",
+      "category": "c_tool",
+      "tintColor": "#C2255C",
+      "localizedDescription": "支持 p12 与 Apple ID 双模式签名，可注入三方 dylib",
+      "icon": "icons/dev.murk.sayosign.png",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "build": "4",
+          "date": "2026-11-29T00:00:00Z",
+          "size": 6041991,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Asuka4scape-team/SayoSign/releases/download/1.3.1/SayoSiign.ipa",
+          "notes": "官方 1.3.1 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.1.1",
+          "build": "3",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 5786109,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Asuka4scape-team/SayoSign/releases/download/1.3.0/SayoSign.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.0",
+          "build": "2",
+          "date": "2026-11-22T00:00:00Z",
+          "size": 1342891,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Asuka4scape-team/SayoSign/releases/download/v1.1.0/SayoSign.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "ember.wax.signet",
+      "name": "Signet",
+      "developerName": "and101",
+      "category": "c_tool",
+      "tintColor": "#495057",
+      "localizedDescription": "轻量签名器，支持自定义图标、名称与权限重签",
+      "icon": "icons/ember.wax.signet.png",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "build": "5",
+          "date": "2026-11-30T00:00:00Z",
+          "size": 12411712,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/and101/Signet/releases/download/v1.2.2/Signet.ipa",
+          "notes": "官方 1.2.2 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.2.1",
+          "build": "4",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 12241033,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/and101/Signet/releases/download/v1.2.1/Signet.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.2",
+          "build": "3",
+          "date": "2026-11-20T00:00:00Z",
+          "size": 12227655,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/and101/Signet/releases/download/v1.2/Signet.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1",
+          "build": "2",
+          "date": "2026-11-19T00:00:00Z",
+          "size": 12093876,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/and101/Signet/releases/download/v1.1/Signet.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.0",
+          "build": "1",
+          "date": "2026-11-18T00:00:00Z",
+          "size": 9819941,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/and101/Signet/releases/download/v1.0/Signet.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "io.thanking157.sideneko",
+      "name": "SideNeko",
+      "developerName": "Thanking157",
+      "category": "c_tool",
+      "tintColor": "#E8590C",
+      "localizedDescription": "免电脑的侧载工具，自动处理配对文件与证书续签",
+      "icon": "icons/io.thanking157.sideneko.png",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "build": "11",
+          "date": "2026-12-14T00:00:00Z",
+          "size": 15715723,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Thanking157/SideNeko/releases/download/v1.1.5/SideNeko.ipa",
+          "notes": "官方 1.1.5 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.1.4",
+          "build": "10",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 15698112,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Thanking157/SideNeko/releases/download/v1.1.4/SideNeko.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.2",
+          "build": "8",
+          "date": "2026-12-10T00:00:00Z",
+          "size": 15697412,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Thanking157/SideNeko/releases/download/v1.1.2/SideNeko.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.1",
+          "build": "7",
+          "date": "2026-12-10T00:00:00Z",
+          "size": 15697410,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Thanking157/SideNeko/releases/download/v1.1.1/SideNeko.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.0",
+          "build": "6",
+          "date": "2026-12-10T00:00:00Z",
+          "size": 15697532,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Thanking157/SideNeko/releases/download/v1.1.0/SideNeko.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.ouro.host",
+      "name": "Ouro",
+      "developerName": "mengangs",
+      "category": "c_tool",
+      "tintColor": "#0C8599",
+      "localizedDescription": "签名与独立容器管理，可同时运行多个重签副本",
+      "icon": "icons/app.ouro.host.png",
+      "versions": [
+        {
+          "version": "0.3.5",
+          "build": "10",
+          "date": "2026-12-22T00:00:00Z",
+          "size": 14315646,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.5/OuroApp.ipa",
+          "notes": "官方 0.3.5 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.3.4",
+          "build": "9",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 14262721,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.4/OuroApp.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.3",
+          "build": "8",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 14238316,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.3/OuroApp.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.2",
+          "build": "7",
+          "date": "2026-12-20T00:00:00Z",
+          "size": 14125731,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.2/OuroApp.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.0",
+          "build": "5",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 14017669,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.0/OuroApp.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "cn.swing.abox",
+      "name": "ABox",
+      "developerName": "SWING1993",
+      "category": "c_tool",
+      "tintColor": "#3B5BDB",
+      "localizedDescription": "免费免越狱签名工具，支持多开、修复白图标与去除系统限制",
+      "icon": "icons/cn.swing.abox.png",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "build": "4865",
+          "date": "2024-04-26T00:00:00Z",
+          "size": 13543576,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/SWING1993/ABox_iOS/releases/download/v1.8.0/ABox_v1.8.0.ipa",
+          "notes": "官方 1.8.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.7.0",
+          "build": "4800",
+          "date": "2024-01-16T00:00:00Z",
+          "size": 13900504,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/SWING1993/ABox_iOS/releases/download/v1.7.0/ABox_v1.7.0.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.6.7.1",
+          "build": "4390",
+          "date": "2023-10-18T00:00:00Z",
+          "size": 14029930,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/SWING1993/ABox_iOS/releases/download/v1.6.7/ABox_v1.6.7.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.6.6",
+          "build": "4243",
+          "date": "2023-06-01T00:00:00Z",
+          "size": 26156347,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/SWING1993/ABox_iOS/releases/download/v1.6.6/ABox_v1.6.6.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.6.5",
+          "build": "4109",
+          "date": "2023-03-17T00:00:00Z",
+          "size": 26501318,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/SWING1993/ABox_iOS/releases/download/v1.6.5/ABox_v1.6.5.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "name": "DebToIPA",
+      "developerName": "sourcelocation",
+      "category": "c_tool",
+      "tintColor": "#6741D9",
+      "localizedDescription": "在设备上把 .deb 插件包装成可安装的 IPA",
+      "icon": "icons/net.sourceloc.DebToIPA.png",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "build": "1",
+          "date": "2022-10-18T00:00:00Z",
+          "size": 1231097,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1/DebToIPA-1.1.ipa",
+          "notes": "官方 1.0.2 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.0.1",
+          "build": "1",
+          "date": "2022-10-15T00:00:00Z",
+          "size": 2025694,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0/DebToIPA-1.0.1.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.0",
+          "build": "1",
+          "date": "2022-10-14T00:00:00Z",
+          "size": 1432146,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/0.1/deb-to-ipa.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "NNSAD.Livebox",
+      "name": "Livebox",
+      "developerName": "noneedtobesad7-sketch",
+      "category": "c_tool",
+      "tintColor": "#2E7D6F",
+      "localizedDescription": "在 LiveContainer 中管理侧载应用，支持源搜索与更新",
+      "icon": "icons/NNSAD.Livebox.png",
+      "versions": [
+        {
+          "version": "2.9.4",
+          "build": "91",
+          "date": "2026-12-19T00:00:00Z",
+          "size": 3148211,
+          "minOSVersion": "17.6",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.4/Livebox-2.9.4-unsigned.ipa",
+          "notes": "官方 2.9.4 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.9.6",
+          "build": "93",
+          "date": "2026-12-19T00:00:00Z",
+          "size": 3165113,
+          "minOSVersion": "17.6",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.6/Livebox-2.9.6-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.9.5",
+          "build": "92",
+          "date": "2026-12-19T00:00:00Z",
+          "size": 3147455,
+          "minOSVersion": "17.6",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.5/Livebox-2.9.5-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.9.3",
+          "build": "90",
+          "date": "2026-12-18T00:00:00Z",
+          "size": 3096426,
+          "minOSVersion": "17.6",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.3/Livebox-2.9.3-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.9.2",
+          "build": "89",
+          "date": "2026-12-18T00:00:00Z",
+          "size": 3088832,
+          "minOSVersion": "17.6",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.2/Livebox-2.9.2-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.xnu.veilpath",
+      "name": "Veilpath",
+      "developerName": "everettjf",
+      "category": "c_tool",
+      "tintColor": "#343A40",
+      "localizedDescription": "原生容器浏览与受保护文件管理，查看沙盒内文件",
+      "icon": "icons/com.xnu.veilpath.png",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "build": "3",
+          "date": "2026-11-15T00:00:00Z",
+          "size": 6948488,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/everettjf/veilpath/releases/download/v1.2.0/Veilpath-1.2.0-3-resign.ipa",
+          "notes": "官方 1.2.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.1.0",
+          "build": "2",
+          "date": "2026-11-14T00:00:00Z",
+          "size": 6970818,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/everettjf/veilpath/releases/download/v1.1.0/Veilpath-1.1.0-2-resign.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "name": "Swipterm",
+      "developerName": "swipt-automation",
+      "category": "c_dev",
+      "tintColor": "#212529",
+      "localizedDescription": "基于 Ghostty 的 iOS 终端，内置完整 Linux 环境",
+      "icon": "icons/io.nekohasekai.swipterm.png",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "build": "55",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 29902756,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+          "notes": "官方 0.1.2 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.1.1",
+          "build": "40",
+          "date": "2026-12-04T00:00:00Z",
+          "size": 27280850,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.1.0",
+          "build": "35",
+          "date": "2026-11-30T00:00:00Z",
+          "size": 17107398,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.0/Swipterm.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "io.hengelinux.app",
+      "name": "HengeLinux",
+      "developerName": "venim1103",
+      "category": "c_dev",
+      "tintColor": "#1C7ED6",
+      "localizedDescription": "非越狱 iPhone 上的原生 ARM64 Linux 虚拟机",
+      "icon": "icons/io.hengelinux.app.png",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "build": "12",
+          "date": "2026-12-08T00:00:00Z",
+          "size": 11453630,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/venim1103/henge-linux/releases/download/v0.4.2/HengeLinux-unsigned.ipa",
+          "notes": "官方 0.4.2 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.4.1",
+          "build": "11",
+          "date": "2026-12-05T00:00:00Z",
+          "size": 11427600,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/venim1103/henge-linux/releases/download/v0.4.1/HengeLinux-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.4.0",
+          "build": "10",
+          "date": "2026-12-05T00:00:00Z",
+          "size": 9472760,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/venim1103/henge-linux/releases/download/v0.4.0/HengeLinux-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.1",
+          "build": "9",
+          "date": "2026-12-03T00:00:00Z",
+          "size": 7625092,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/venim1103/henge-linux/releases/download/v0.3.1/HengeLinux-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.0",
+          "build": "8",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 7623246,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/venim1103/henge-linux/releases/download/v0.3.0/HengeLinux-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.ruri.livecontainer",
+      "name": "LiveContainer Swift",
+      "developerName": "ruri1208",
+      "category": "c_dev",
+      "tintColor": "#7048E8",
+      "localizedDescription": "纯 Swift 编写的轻量容器，用于并行运行多个 App",
+      "icon": "icons/com.ruri.livecontainer.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "build": "1.0.0",
+          "date": "2026-12-20T00:00:00Z",
+          "size": 3617431,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/ruri1208/LiveContainerSwift/releases/download/4.0.0/LiveContainer.ipa",
+          "notes": "官方 1.0.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.0",
+          "build": "1.0",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 1793871,
+          "minOSVersion": "26.5",
+          "downloadURL": "https://github.com/ruri1208/LiveContainerSwift/releases/download/3.0.0/LiveContainer.Swift.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "vn.truongkma.tlocation",
+      "name": "TLocation",
+      "developerName": "truongkma",
+      "category": "c_dev",
+      "tintColor": "#087F5B",
+      "localizedDescription": "在设备上模拟 GPS 定位，支持路线回放与常用地点",
+      "icon": "icons/vn.truongkma.tlocation.png",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "build": "1",
+          "date": "2026-12-07T00:00:00Z",
+          "size": 12268795,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/truongkma/t-location/releases/download/1.6.0/TLocation.ipa",
+          "notes": "官方 1.6.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.4.3",
+          "build": "1",
+          "date": "2026-08-18T00:00:00Z",
+          "size": 10352037,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/truongkma/t-location/releases/download/1.4.3/TLocation.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.4.1",
+          "build": "1",
+          "date": "2026-08-11T00:00:00Z",
+          "size": 10343708,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/truongkma/t-location/releases/download/1.4.1/TLocation.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.4.0",
+          "build": "1",
+          "date": "2026-08-11T00:00:00Z",
+          "size": 10332679,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/truongkma/t-location/releases/download/1.4.0/TLocation.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.3.5",
+          "build": "1",
+          "date": "2026-08-11T00:00:00Z",
+          "size": 10302470,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/truongkma/t-location/releases/download/1.3.5/TLocation.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "dev.phoneme.emulator",
+      "name": "phoneME",
+      "developerName": "phd051199",
+      "category": "c_emu",
+      "tintColor": "#B5179E",
+      "localizedDescription": "J2ME / Java ME 模拟器，可运行复古 Java 手机游戏",
+      "icon": "icons/dev.phoneme.emulator.png",
+      "versions": [
+        {
+          "version": "0.3.9",
+          "build": "9",
+          "date": "2026-09-03T00:00:00Z",
+          "size": 5846477,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/phd051199/phoneME-iOS/releases/download/v0.3.9-build9/phoneME-unsigned.ipa",
+          "notes": "官方 0.3.9 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.3.7",
+          "build": "8",
+          "date": "2026-08-22T00:00:00Z",
+          "size": 5663950,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/phd051199/phoneME-iOS/releases/download/v0.3.7-build8/phoneME-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.6",
+          "build": "7",
+          "date": "2026-08-20T00:00:00Z",
+          "size": 5659539,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/phd051199/phoneME-iOS/releases/download/v0.3.6-build7/phoneME-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.5",
+          "build": "6",
+          "date": "2026-08-20T00:00:00Z",
+          "size": 5659841,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/phd051199/phoneME-iOS/releases/download/v0.3.5-build6/phoneME-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.4",
+          "build": "5",
+          "date": "2026-08-17T00:00:00Z",
+          "size": 5391256,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/phd051199/phoneME-iOS/releases/download/v0.3.4-build5/phoneME-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.void.muffinemu",
+      "name": "MuffinEMU",
+      "developerName": "MuffinEMU",
+      "category": "c_emu",
+      "tintColor": "#1864AB",
+      "localizedDescription": "Wii U 模拟器，基于 Cemu 的 iOS 移植",
+      "icon": "icons/com.void.muffinemu.png",
+      "versions": [
+        {
+          "version": "11.8",
+          "build": "36",
+          "date": "2026-11-21T00:00:00Z",
+          "size": 133502129,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU.ipa",
+          "notes": "官方 11.8 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "11.7",
+          "build": "32",
+          "date": "2026-11-18T00:00:00Z",
+          "size": 133292085,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.7/MuffinEMU-fakesigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "11.6",
+          "build": "30",
+          "date": "2026-11-15T00:00:00Z",
+          "size": 133278996,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.6/MuffinEMU.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.pocketrealm.app",
+      "name": "PocketRealm",
+      "developerName": "5phnix",
+      "category": "c_emu",
+      "tintColor": "#A61E4D",
+      "localizedDescription": "RPG Maker 游戏运行器，可直接加载 MV/MZ 作品",
+      "icon": "icons/com.pocketrealm.app.png",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "build": "34",
+          "date": "2026-12-22T00:00:00Z",
+          "size": 20583902,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v3.0.0/ZRpgPlay-unsigned.ipa",
+          "notes": "官方 2.8.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.5.0",
+          "build": "30",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 20014133,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v2.5.0/ZRpgPlay-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.4.0",
+          "build": "29",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 19910665,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v2.4.0/ZRpgPlay-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.3.0",
+          "build": "28",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 19864564,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v2.3.0/ZRpgPlay-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.2.1",
+          "build": "27",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 17748326,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v2.2.1/ZRpgPlay-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "dev.cmwang.mibandpulse",
+      "name": "MiBand Pulse",
+      "developerName": "chiehmin",
+      "category": "c_eff",
+      "tintColor": "#E8590C",
+      "localizedDescription": "读取小米手环的 HRV、恢复与运动负荷数据",
+      "icon": "icons/dev.cmwang.mibandpulse.png",
+      "versions": [
+        {
+          "version": "0.2.7",
+          "build": "158",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 3988828,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/chiehmin/miband-pulse/releases/download/v0.2.7/miband-pulse-0.2.7-ios-unsigned.ipa",
+          "notes": "官方 0.2.7 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.2.6",
+          "build": "136",
+          "date": "2026-12-13T00:00:00Z",
+          "size": 3977496,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/chiehmin/miband-pulse/releases/download/v0.2.6/miband-pulse-0.2.6-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.2.5",
+          "build": "116",
+          "date": "2026-12-13T00:00:00Z",
+          "size": 3951078,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/chiehmin/miband-pulse/releases/download/v0.2.5/miband-pulse-0.2.5-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.2.4",
+          "build": "110",
+          "date": "2026-12-13T00:00:00Z",
+          "size": 3944744,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/chiehmin/miband-pulse/releases/download/v0.2.4/miband-pulse-0.2.4-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.2.2",
+          "build": "90",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 3934886,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/chiehmin/miband-pulse/releases/download/v0.2.2/miband-pulse-0.2.2-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.kitemaps.ios",
+      "name": "Kite Maps",
+      "developerName": "MatteoFX1",
+      "category": "c_eff",
+      "tintColor": "#1971C2",
+      "localizedDescription": "开源离线导航，支持路线规划与离线地图",
+      "icon": "icons/app.kitemaps.ios.png",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "build": "581",
+          "date": "2026-12-19T00:00:00Z",
+          "size": 25874300,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.9.0/Kite.ipa",
+          "notes": "官方 0.9.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.8.14",
+          "build": "494",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 25334640,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.14/Kite.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.8.13",
+          "build": "485",
+          "date": "2026-12-14T00:00:00Z",
+          "size": 25288351,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.13/Kite.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.8.12",
+          "build": "482",
+          "date": "2026-12-14T00:00:00Z",
+          "size": 25284431,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.12/Kite.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.8.11",
+          "build": "479",
+          "date": "2026-12-14T00:00:00Z",
+          "size": 25323465,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.11/Kite.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.ninocss.untisplus",
+      "name": "Untis+",
+      "developerName": "ninocss",
+      "category": "c_eff",
+      "tintColor": "#2B8A3E",
+      "localizedDescription": "WebUntis 课表客户端，支持时间表与考试提醒",
+      "icon": "icons/com.ninocss.untisplus.png",
+      "versions": [
+        {
+          "version": "6.0.0",
+          "build": "6.0.0",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 55888736,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/ninocss/UntisPlus/releases/download/v6.0.0/UntisPlus-v6.0.0.ipa",
+          "notes": "官方 6.0.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "5.6.3",
+          "build": "5.6.3",
+          "date": "2026-11-17T00:00:00Z",
+          "size": 55614068,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/ninocss/UntisPlus/releases/download/v5.7.1/UntisPlus-v5.7.1.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "5.6.2",
+          "build": "5.6.2",
+          "date": "2026-09-28T00:00:00Z",
+          "size": 55450969,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/ninocss/UntisPlus/releases/download/v5.6.2/UntisPlus-v5.6.2.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "cn.edu.gdou.schedule",
+      "name": "海大课表",
+      "developerName": "aoligei233666",
+      "category": "c_eff",
+      "tintColor": "#0C8599",
+      "localizedDescription": "广东海洋大学课表、考试与绩点查询",
+      "icon": "icons/cn.edu.gdou.schedule.png",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "build": "16",
+          "date": "2026-12-13T00:00:00Z",
+          "size": 12722558,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/aoligei233666/GDOU-haida-schedule/releases/download/v2.0.3/haida-schedule-v2.0.3-ios-unsigned.ipa",
+          "notes": "官方 2.0.3 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.0.4",
+          "build": "17",
+          "date": "2026-12-13T00:00:00Z",
+          "size": 12725097,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/aoligei233666/GDOU-haida-schedule/releases/download/v2.0.4/haida-schedule-v2.0.4-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.0.2",
+          "build": "15",
+          "date": "2026-12-05T00:00:00Z",
+          "size": 12697373,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/aoligei233666/GDOU-haida-schedule/releases/download/v2.0.2/haida-schedule-v2.0.2-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.0.0",
+          "build": "13",
+          "date": "2026-11-27T00:00:00Z",
+          "size": 12370054,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/aoligei233666/GDOU-haida-schedule/releases/download/v2.0.0/haida-schedule-v2.0.0-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.5.2",
+          "build": "12",
+          "date": "2026-11-27T00:00:00Z",
+          "size": 12289756,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/aoligei233666/GDOU-haida-schedule/releases/download/v1.5.2/haida-schedule-v1.5.2-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.termoso.ios",
+      "name": "Termoso",
+      "developerName": "termoso",
+      "category": "c_eff",
+      "tintColor": "#495057",
+      "localizedDescription": "零知识加密笔记，本地保存、端到端加密同步",
+      "icon": "icons/com.termoso.ios.png",
+      "versions": [
+        {
+          "version": "0.12.1",
+          "build": "1",
+          "date": "2026-11-11T00:00:00Z",
+          "size": 8958320,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/termoso/termoso/releases/download/v0.12.1/termoso-0.12.1-ios.ipa",
+          "notes": "官方 0.12.1 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.12.0",
+          "build": "1",
+          "date": "2026-11-10T00:00:00Z",
+          "size": 8947295,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/termoso/termoso/releases/download/v0.12.0/termoso-0.12.0-ios.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.11.9",
+          "build": "1",
+          "date": "2026-11-03T00:00:00Z",
+          "size": 8796291,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/termoso/termoso/releases/download/v0.11.9/termoso-0.11.9-ios.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.11.6",
+          "build": "1",
+          "date": "2026-11-01T00:00:00Z",
+          "size": 8738404,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/termoso/termoso/releases/download/v0.11.6/termoso-0.11.6-ios.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.11.5",
+          "build": "1",
+          "date": "2026-11-01T00:00:00Z",
+          "size": 8736584,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/termoso/termoso/releases/download/v0.11.5/termoso-0.11.5-ios.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.emanuel5014.trainable",
+      "name": "Trainable",
+      "developerName": "Emanuel5014",
+      "category": "c_eff",
+      "tintColor": "#D9480F",
+      "localizedDescription": "健身训练记录与计划，支持动作库与进步曲线",
+      "icon": "icons/com.emanuel5014.trainable.png",
+      "versions": [
+        {
+          "version": "4.0.0",
+          "build": "11",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 59244934,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Emanuel5014/Trainable/releases/download/ios-4.0.0-11/Trainable-4.0.0-11.ipa",
+          "notes": "官方 4.0.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "3.2.0",
+          "build": "10",
+          "date": "2026-12-09T00:00:00Z",
+          "size": 59030566,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Emanuel5014/Trainable/releases/download/ios-3.2.0-10/Trainable-3.2.0-10.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "3.1.0",
+          "build": "7",
+          "date": "2026-11-30T00:00:00Z",
+          "size": 58237760,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Emanuel5014/Trainable/releases/download/ios-3.1.0-7/Trainable-3.1.0-7.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "dev.peerdeck.ios",
+      "name": "Peerdeck",
+      "developerName": "xheiop",
+      "category": "c_net",
+      "tintColor": "#0B7285",
+      "localizedDescription": "原生 qBittorrent / Transmission / Flood 远程管理客户端",
+      "icon": "icons/dev.peerdeck.ios.png",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "build": "8",
+          "date": "2026-12-19T00:00:00Z",
+          "size": 4572834,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/xheiop/Peerdeck/releases/download/v1.1.0/Peerdeck-1.1.0-unsigned.ipa",
+          "notes": "官方 1.1.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.0.0",
+          "build": "7",
+          "date": "2026-12-13T00:00:00Z",
+          "size": 4564027,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/xheiop/Peerdeck/releases/download/v1.0.0/Peerdeck-1.0.0-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.5.0",
+          "build": "6",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 4506668,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/xheiop/Peerdeck/releases/download/v0.5.0/Peerdeck-0.5.0-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.4.0",
+          "build": "5",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 4426785,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/xheiop/Peerdeck/releases/download/v0.4.0/Peerdeck-0.4.0-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.3.0",
+          "build": "4",
+          "date": "2026-11-24T00:00:00Z",
+          "size": 4085557,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/xheiop/Peerdeck/releases/download/v0.3.0/Peerdeck-0.3.0-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "moe.sable.client",
+      "name": "Sable",
+      "developerName": "SableClient",
+      "category": "c_net",
+      "tintColor": "#5F3DC4",
+      "localizedDescription": "Matrix 协议聊天客户端，支持端到端加密房间",
+      "icon": "icons/moe.sable.client.png",
+      "versions": [
+        {
+          "version": "1.22.11",
+          "build": "1.22.11",
+          "date": "2026-09-30T00:00:00Z",
+          "size": 36047387,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/SableClient/Sable-Legacy/releases/download/v1.22.11/Sable-1.22.11-ios-arm64.ipa",
+          "notes": "官方 1.22.11 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.22.10",
+          "build": "1.22.10",
+          "date": "2026-09-29T00:00:00Z",
+          "size": 36021646,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/SableClient/Sable-Legacy/releases/download/v1.22.10/Sable-1.22.10-ios-arm64.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.22.9",
+          "build": "1.22.9",
+          "date": "2026-09-26T00:00:00Z",
+          "size": 36020919,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/SableClient/Sable-Legacy/releases/download/v1.22.9/Sable-1.22.9-ios-arm64.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.22.8",
+          "build": "1.22.8",
+          "date": "2026-09-25T00:00:00Z",
+          "size": 36020907,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/SableClient/Sable-Legacy/releases/download/v1.22.8/Sable-1.22.8-ios-arm64.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.22.7",
+          "build": "1.22.7",
+          "date": "2026-09-25T00:00:00Z",
+          "size": 36020645,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/SableClient/Sable-Legacy/releases/download/v1.22.7/Sable-1.22.7-ios-arm64.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "org.rhizomatica.mercury",
+      "name": "Mercury",
+      "developerName": "Rhizomatica",
+      "category": "c_net",
+      "tintColor": "#2F9E44",
+      "localizedDescription": "HF 频段 OFDM 数字电台，短波低速数据通信",
+      "icon": "icons/org.rhizomatica.mercury.png",
+      "versions": [
+        {
+          "version": "1.9.28",
+          "build": "1.9.28",
+          "date": "2026-12-09T00:00:00Z",
+          "size": 13220553,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.28/Mercury-1.9.28-ios-sideload.ipa",
+          "notes": "官方 1.9.28 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.9.27",
+          "build": "1.9.27",
+          "date": "2026-12-03T00:00:00Z",
+          "size": 13176343,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.27/Mercury-1.9.27-ios-sideload.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.9.26",
+          "build": "1.9.26",
+          "date": "2026-11-26T00:00:00Z",
+          "size": 13085139,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.26/Mercury-1.9.26-ios-sideload.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.9.25",
+          "build": "1.9.25",
+          "date": "2026-11-21T00:00:00Z",
+          "size": 13083713,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.25/Mercury-1.9.25-ios-sideload.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.9.24",
+          "build": "1.9.24",
+          "date": "2026-11-13T00:00:00Z",
+          "size": 12567457,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.24/Mercury-1.9.24-ios-sideload.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.alzaden.prisim",
+      "name": "Prisim",
+      "developerName": "Alzaden",
+      "category": "c_net",
+      "tintColor": "#1C1C1E",
+      "localizedDescription": "隐私优先的 iOS 浏览器，自带拦截与标签页管理",
+      "icon": "icons/com.alzaden.prisim.png",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "build": "7",
+          "date": "2026-12-22T00:00:00Z",
+          "size": 7426078,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.5/Prisim-v1.0.5.ipa",
+          "notes": "官方 1.0.5 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.0.4.1",
+          "build": "6",
+          "date": "2026-12-17T00:00:00Z",
+          "size": 6676059,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4.1/Prisim-v1.0.4.1-Liquid-Glass.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.0.4",
+          "build": "5",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 6569489,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4/Prisim-v1.0.4-Liquid-Glass.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "io.github.warpscout-x.app",
+      "name": "WarpScout-X",
+      "developerName": "warpscout-x",
+      "category": "c_net",
+      "tintColor": "#F08C00",
+      "localizedDescription": "Cloudflare WARP 节点诊断与优选工具",
+      "icon": "icons/io.github.warpscout-x.app.png",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "build": "12",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 13229001,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/warpscout-x/warpscout-x/releases/download/v2.3.1/WarpScout-X-2.3.1.ipa",
+          "notes": "官方 2.3.1 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.6.0",
+          "build": "16",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 13414126,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/warpscout-x/warpscout-x/releases/download/v2.6.0/WarpScout-X-2.6.0.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.5.0",
+          "build": "15",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 13372155,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/warpscout-x/warpscout-x/releases/download/v2.5.0/WarpScout-X-2.5.0.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.4.0",
+          "build": "14",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 13206923,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/warpscout-x/warpscout-x/releases/download/v2.4.0/WarpScout-X-2.4.0.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.3.2",
+          "build": "13",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 13232104,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/warpscout-x/warpscout-x/releases/download/v2.3.2/WarpScout-X-2.3.2.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.audionplayer.audion",
+      "name": "Audion",
+      "developerName": "dupitydumb",
+      "category": "c_fun",
+      "tintColor": "#C2255C",
+      "localizedDescription": "开源跨平台音乐播放器，支持本地曲库与歌词",
+      "icon": "icons/com.audionplayer.audion.png",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "build": "1.6.3",
+          "date": "2026-12-14T00:00:00Z",
+          "size": 13501925,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
+          "notes": "官方 1.6.3 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.6.2",
+          "build": "1.6.2",
+          "date": "2026-12-04T00:00:00Z",
+          "size": 14518355,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.2/Audion-1.6.2-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.6.1",
+          "build": "1.6.1",
+          "date": "2026-12-03T00:00:00Z",
+          "size": 12800856,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.1-beta/Audion-1.6.1-beta-ios-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.songloft.songloftFlutter",
+      "name": "Songloft",
+      "developerName": "songloft-org",
+      "category": "c_fun",
+      "tintColor": "#6741D9",
+      "localizedDescription": "插件化音乐播放器，支持导入自定义音源插件",
+      "icon": "icons/com.songloft.songloftFlutter.png",
+      "versions": [
+        {
+          "version": "2.13.16",
+          "build": "1",
+          "date": "2026-12-21T00:00:00Z",
+          "size": 31694990,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/dev/songloft-ios-nosign.ipa",
+          "notes": "官方 2.13.16 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "2.13.15",
+          "build": "1",
+          "date": "2026-12-04T00:00:00Z",
+          "size": 31666019,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.15/songloft-ios-nosign.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.13.14",
+          "build": "1",
+          "date": "2026-11-30T00:00:00Z",
+          "size": 31640337,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.14/songloft-ios-nosign.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "2.13.13",
+          "build": "1",
+          "date": "2026-11-21T00:00:00Z",
+          "size": 31599980,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.13/songloft-ios-nosign.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "name": "知乎--",
+      "developerName": "huamurui",
+      "category": "c_fun",
+      "tintColor": "#1C7ED6",
+      "localizedDescription": "轻量第三方知乎客户端，去除推广与多余模块",
+      "icon": "icons/com.huamurui.ZhihuMinusMinus.png",
+      "versions": [
+        {
+          "version": "0.10.3",
+          "build": "1",
+          "date": "2026-12-16T00:00:00Z",
+          "size": 15361147,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "notes": "官方 0.10.3 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "0.10.2",
+          "build": "1",
+          "date": "2026-12-15T00:00:00Z",
+          "size": 14945592,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.10.1",
+          "build": "1",
+          "date": "2026-11-25T00:00:00Z",
+          "size": 14916202,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.10.0",
+          "build": "1",
+          "date": "2026-11-21T00:00:00Z",
+          "size": 14901422,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.0/zhihu-minus-minus-v0.10.0-unsigned.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "0.9.10",
+          "build": "1",
+          "date": "2026-11-06T00:00:00Z",
+          "size": 14833319,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.9.10/zhihu-minus-minus-v0.9.10-unsigned.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "de.wiredframe.comicreader",
+      "name": "Paper Comic",
+      "developerName": "Wiredframe",
+      "category": "c_fun",
+      "tintColor": "#A61E4D",
+      "localizedDescription": "专注阅读体验的本地漫画阅读器，支持压缩包直读",
+      "icon": "icons/de.wiredframe.comicreader.png",
+      "versions": [
+        {
+          "version": "1.4.6",
+          "build": "35",
+          "date": "2026-12-04T00:00:00Z",
+          "size": 6646519,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.6/PaperComicReader-1.4.6.ipa",
+          "notes": "官方 1.4.6 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.4.5",
+          "build": "34",
+          "date": "2026-11-11T00:00:00Z",
+          "size": 6612788,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.5/PaperComicReader-1.4.5.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.4.4",
+          "build": "33",
+          "date": "2026-11-02T00:00:00Z",
+          "size": 6610676,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.4/PaperComicReader-1.4.4.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.4.3",
+          "build": "32",
+          "date": "2026-10-23T00:00:00Z",
+          "size": 6241099,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.3/PaperComicReader-1.4.3.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.4.2",
+          "build": "31",
+          "date": "2026-10-19T00:00:00Z",
+          "size": 6241164,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.2/PaperComicReader-1.4.2.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.meteor.kikoeruflutter",
+      "name": "KikoFlu",
+      "developerName": "pa-jesusf",
+      "category": "c_fun",
+      "tintColor": "#E64980",
+      "localizedDescription": "Kikoeru 同人音声客户端，支持流播放与离线缓存",
+      "icon": "icons/com.meteor.kikoeruflutter.png",
+      "versions": [
+        {
+          "version": "3.8.2",
+          "build": "3.8.2",
+          "date": "2026-08-30T00:00:00Z",
+          "size": 13375072,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.2/KikoFlu-ios-unsigned_382.ipa",
+          "notes": "官方 3.8.2 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "3.8.1",
+          "build": "3.8.1",
+          "date": "2026-08-24T00:00:00Z",
+          "size": 13312453,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.1/KikoFlu-ios-unsigned_381.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "3.8.0",
+          "build": "3.8.0",
+          "date": "2026-08-23T00:00:00Z",
+          "size": 13286950,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.0/KikoFlu-ios-unsigned_380.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "3.5.0",
+          "build": "3.5.0",
+          "date": "2026-06-19T00:00:00Z",
+          "size": 13149303,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.5.0/KikoFlu-ios-unsigned_350.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "3.1.1",
+          "build": "3.1.1",
+          "date": "2026-04-07T00:00:00Z",
+          "size": 13143146,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.1.1/KikoFlu-ios-unsigned_311.ipa",
+          "notes": "官方历史版本"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.johndie.crest",
+      "name": "Crest",
+      "developerName": "Jond-ie",
+      "category": "c_fun",
+      "tintColor": "#495057",
+      "localizedDescription": "高保真离线音乐播放器，支持 FLAC 与无缝播放",
+      "icon": "icons/com.johndie.crest.png",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "build": "1",
+          "date": "2026-12-20T00:00:00Z",
+          "size": 6926547,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.2.0/Crest_1.2.0_Sideload_1.ipa",
+          "notes": "官方 1.2.0 构建，作者在 GitHub Release 直接发布"
+        },
+        {
+          "version": "1.1.9",
+          "build": "1",
+          "date": "2026-12-08T00:00:00Z",
+          "size": 6224897,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.1.9/Crest_1.1.9_Sideload_1.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.8",
+          "build": "1",
+          "date": "2026-12-07T00:00:00Z",
+          "size": 6049661,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.1.8/Crest_1.1.8_Sideload_1.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.7",
+          "build": "1",
+          "date": "2026-12-05T00:00:00Z",
+          "size": 6048202,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.1.7/Crest_1.1.7_Sideload_1.ipa",
+          "notes": "官方历史版本"
+        },
+        {
+          "version": "1.1.6",
+          "build": "1",
+          "date": "2026-12-05T00:00:00Z",
+          "size": 6047517,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.1.6/Crest_1.1.6_Sideload_1.ipa",
           "notes": "官方历史版本"
         }
       ]

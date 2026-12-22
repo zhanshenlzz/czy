@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>items</key>
+  <array>
+    <dict>
+      <key>assets</key>
+      <array>
+        <dict>
+          <key>kind</key><string>software-package</string>
+          <key>url</key><string>https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-36/SwiftIPA-unsigned.ipa</string>
+        </dict>
+        <dict>
+          <key>kind</key><string>display-image</string>
+          <key>needs-shine</key><false/>
+          <key>url</key><string>https://zhanshenlzz.github.io/czy/icons/com.xsxs18.SwiftIPA.png</string>
+        </dict>
+        <dict>
+          <key>kind</key><string>full-size-image</string>
+          <key>needs-shine</key><false/>
+          <key>url</key><string>https://zhanshenlzz.github.io/czy/icons/com.xsxs18.SwiftIPA.png</string>
+        </dict>
+      </array>
+      <key>metadata</key>
+      <dict>
+        <key>bundle-identifier</key><string>com.xsxs18.SwiftIPA</string>
+        <key>bundle-version</key><string>36</string>
+        <key>kind</key><string>software</string>
+        <key>title</key><string>SwiftIPA</string>
+        <key>subtitle</key><string>xsxs18-dev</string>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>

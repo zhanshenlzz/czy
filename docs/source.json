@@ -5446,6 +5446,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.molinete.aerio@1.8.45/AerioTV-1.8.45.ipa",
       "size": 24910598,
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "subtitle": "娱乐",
+      "localizedDescription": "多源音乐搜索与下载",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.guohuiyuan.musicdl.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.1.11",
+          "date": "2026-12-22T12:12:10.527Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.guohuiyuan.musicdl@1.1.11/MusicDL-1.1.11.ipa",
+          "size": 15677617,
+          "minOSVersion": "13.0",
+          "localizedDescription": "官方 1.1.11 首次收录"
+        }
+      ],
+      "version": "1.1.11",
+      "versionDate": "2026-12-22T12:12:10.527Z",
+      "versionDescription": "官方 1.1.11 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.guohuiyuan.musicdl@1.1.11/MusicDL-1.1.11.ipa",
+      "size": 15677617,
+      "minOSVersion": "13.0"
     }
   ],
   "news": [

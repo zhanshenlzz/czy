@@ -5128,6 +5128,30 @@
       "tintColor": "#0071e3",
       "localizedDescription": "开源跨平台影视应用，需自备合法片源",
       "sourceIssue": 10
+    },
+    {
+      "bundleIdentifier": "app.molinete.aerio",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "build": "4",
+          "date": "2026-12-22T12:10:47.505Z",
+          "size": 24910598,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.molinete.aerio@1.8.45/AerioTV-1.8.45.ipa",
+          "notes": "官方 1.8.45 首次收录",
+          "notesAuto": false,
+          "issue": 11,
+          "releaseTag": "app.molinete.aerio@1.8.45"
+        }
+      ],
+      "name": "AerioTV",
+      "developerName": "jonzey231",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "支持自配源的 IPTV 播放器",
+      "icon": "icons/app.molinete.aerio.png",
+      "sourceIssue": 11
     }
   ]
 }

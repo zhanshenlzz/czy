@@ -1,5 +1,5 @@
 name: pages
-# first-deploy: 首次上线触发
+# first-deploy: 首次上线触发（retry-marker: 部署重试）
 
 on:
   push:

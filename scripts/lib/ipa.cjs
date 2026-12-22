@@ -6,6 +6,7 @@
 const fs = require('fs');
 const fsp = fs.promises;
 const zlib = require('zlib');
+const { toStandardPng } = require('./png.cjs');
 
 /* ---------------- ZIP ---------------- */
 
@@ -310,6 +311,9 @@ async function parseIPA(filePath) {
       iconNote = '包内未找到图标文件';
     }
   }
+
+  // iOS 的图标是 Apple 私有 CgBI PNG，浏览器/SideStore 都渲染不了，必须转标准 PNG
+  if (icon) icon = toStandardPng(icon);
 
   return {
     name: info.CFBundleDisplayName || info.CFBundleName || '未命名应用',

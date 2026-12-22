@@ -195,7 +195,7 @@
     const icon = a.icon ? abs(a.icon) : abs('favicon.png');
     const badges = [];
     if (isNew(a)) badges.push('<span class="card__badge">新上架</span>');
-    if (isTrollOnly(a)) badges.push('<span class="pill pill--troll">仅 TrollStore</span>');
+    /* 卡名旁只放「新上架」；TrollStore 标识统一放在底部 pill，避免重复 */
     return `<button class="card" data-app="${esc(a.bundleIdentifier)}">
       <img class="card__icon" src="${esc(icon)}" alt="" width="58" height="58" loading="lazy" decoding="async" onerror="this.dataset.n=(+this.dataset.n||0)+1;if(this.dataset.n<3){this.src='${esc(icon)}'+(this.src.indexOf('?')<0?'?':'&')+'r='+Date.now()}else{this.onerror=null;this.src='${abs('favicon.png')}'}">
       <div class="card__main">

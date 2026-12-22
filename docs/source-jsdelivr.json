@@ -4715,12 +4715,12 @@
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/stream.yattee.app@1.5.1/Yattee-1.5.1.ipa",
           "size": 20792685,
           "minOSVersion": "14.0",
-          "localizedDescription": "官方 1.5.1 首次收录"
+          "localizedDescription": "支持私有实例；视频描述链接可点击、章节可折叠并高亮当前章节；新增波斯语、西班牙语、土耳其语、俄语本地化。"
         }
       ],
       "version": "1.5.1",
       "versionDate": "2026-12-22T11:54:03.977Z",
-      "versionDescription": "官方 1.5.1 首次收录",
+      "versionDescription": "支持私有实例；视频描述链接可点击、章节可折叠并高亮当前章节；新增波斯语、西班牙语、土耳其语、俄语本地化。",
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/stream.yattee.app@1.5.1/Yattee-1.5.1.ipa",
       "size": 20792685,
       "minOSVersion": "14.0"
@@ -5212,6 +5212,682 @@
       "downloadURL": "https://github.com/sqzr74110/ShunBox/releases/download/v0.1.0-beta.1/ShunBox-0.1.0-unsigned.ipa",
       "size": 2737956,
       "minOSVersion": "26.0"
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "任天堂模拟器，支持 GBA、NDS、N64 等掌机游戏",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.rileytestut.Delta.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-22T11:57:23.519Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.rileytestut.Delta@1.6/Delta-1.6.ipa",
+          "size": 87734964,
+          "minOSVersion": "14.0",
+          "localizedDescription": "全新图标与社区图标；iPad 全屏与专属手柄皮肤，支持分屏；新增 Handoff 接力；melonDS 升级至 0.9.5，DS 兼容性提升，BIOS 可选，快进提至 3 倍。"
+        }
+      ],
+      "version": "1.6",
+      "versionDate": "2026-12-22T11:57:23.519Z",
+      "versionDescription": "全新图标与社区图标；iPad 全屏与专属手柄皮肤，支持分屏；新增 Handoff 接力；melonDS 升级至 0.9.5，DS 兼容性提升，BIOS 可选，快进提至 3 倍。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.rileytestut.Delta@1.6/Delta-1.6.ipa",
+      "size": 87734964,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "Dolphin Beta",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "任天堂 GameCube 与 Wii 模拟器，需 JIT",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/me.oatmealdome.DolphiniOS-njb-patreon-beta.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "date": "2026-12-22T12:00:24.979Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "localizedDescription": "修复 iOS 27 beta 下 A13/A14/M1 设备的 JIT 支持；修正上个测试版错误的版本号。"
+        }
+      ],
+      "version": "5.0.0b6",
+      "versionDate": "2026-12-22T12:00:24.979Z",
+      "versionDescription": "修复 iOS 27 beta 下 A13/A14/M1 设备的 JIT 支持；修正上个测试版错误的版本号。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
+      "size": 17963367,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance Emu",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "多系统模拟器前端，支持上百个系统",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/org.provenance-emu.provenance.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T12:02:01.895Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
+          "size": 1076407494,
+          "minOSVersion": "16.0",
+          "localizedDescription": "新增 iCloud 同步，ROM、存档与封面跨设备同步；全新 tvOS 界面；统一视频滤镜与着色器；大量核心与稳定性修复。"
+        }
+      ],
+      "version": "3.3.0",
+      "versionDate": "2026-12-22T12:02:01.895Z",
+      "versionDescription": "新增 iCloud 同步，ROM、存档与封面跨设备同步；全新 tvOS 界面；统一视频滤镜与着色器；大量核心与稳定性修复。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
+      "size": 1076407494,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "在未越狱 iOS 上运行 Windows PC 游戏",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.willfaust.madeora.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-22T12:04:03.407Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.willfaust.madeora@0.2.0/Madeira-0.2.0.ipa",
+          "size": 186400561,
+          "minOSVersion": "18.0",
+          "localizedDescription": "新增 GOG、EA app、itch.io 商店；Steam 支持 DLC、测试分支与创意工坊；图书馆重新设计，新增游戏推荐配置。"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-12-22T12:04:03.407Z",
+      "versionDescription": "新增 GOG、EA app、itch.io 商店；Steam 支持 DLC、测试分支与创意工坊；图书馆重新设计，新增游戏推荐配置。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.willfaust.madeora@0.2.0/Madeira-0.2.0.ipa",
+      "size": 186400561,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "自有 Switch 游戏 ARM64 原生运行测试版",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/io.s2arm.games.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "0.8.4",
+          "date": "2026-12-22T12:05:13.568Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.s2arm.games@0.8.4/S2Arm-0.8.4.ipa",
+          "size": 76234273,
+          "minOSVersion": "18.0",
+          "localizedDescription": "修复与体验改进：安卓双手柄分给两名玩家，可导入金手指与存档；显存紧张时卡死减少；Windows 出包缺漏补上。"
+        }
+      ],
+      "version": "0.8.4",
+      "versionDate": "2026-12-22T12:05:13.568Z",
+      "versionDescription": "修复与体验改进：安卓双手柄分给两名玩家，可导入金手指与存档；显存紧张时卡死减少；Windows 出包缺漏补上。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.s2arm.games@0.8.4/S2Arm-0.8.4.ipa",
+      "size": 76234273,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Azahar-iOS14",
+      "bundleIdentifier": "com.jaxenisr.azaharipad",
+      "developerName": "jaxenisr",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "任天堂 3DS 模拟器，无需 JIT",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.jaxenisr.azaharipad.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-22T12:06:58.434Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jaxenisr.azaharipad@0.2.0/Azahar-iOS14-0.2.0.ipa",
+          "size": 12592903,
+          "minOSVersion": "14.0",
+          "localizedDescription": "3DS 模拟器，无需 JIT；Vulkan、声音与触屏可用，已在 iOS 14.7.1 上测试通过。（无版本更新日志，以上为功能介绍）"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-12-22T12:06:58.434Z",
+      "versionDescription": "3DS 模拟器，无需 JIT；Vulkan、声音与触屏可用，已在 iOS 14.7.1 上测试通过。（无版本更新日志，以上为功能介绍）",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jaxenisr.azaharipad@0.2.0/Azahar-iOS14-0.2.0.ipa",
+      "size": 12592903,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "Spotube 6",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "Spotube Team",
+      "subtitle": "娱乐",
+      "localizedDescription": "开源音乐客户端，无需 Premium",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/org.spotube.spotube.Spotube.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-22T12:08:12.230Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
+          "size": 47659467,
+          "minOSVersion": "15.0",
+          "localizedDescription": "新增淡入淡出、智能过渡、响度归一化与十段均衡器；播放列表支持 M3U8、JSPF、CSV 导入导出；新增插件功能。"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-22T12:08:12.230Z",
+      "versionDescription": "新增淡入淡出、智能过渡、响度归一化与十段均衡器；播放列表支持 M3U8、JSPF、CSV 导入导出；新增插件功能。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
+      "size": 47659467,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "Mirarr App",
+      "subtitle": "娱乐",
+      "localizedDescription": "开源跨平台影视应用，需自备合法片源",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/favicon.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-22T12:09:32.096Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.Mirarr@3.3.6/Mirarr-3.3.6.ipa",
+          "size": 11801168,
+          "minOSVersion": "13.0",
+          "localizedDescription": "修复部分文字看不清的问题；新增复古设计主题。"
+        }
+      ],
+      "version": "3.3.6",
+      "versionDate": "2026-12-22T12:09:32.096Z",
+      "versionDescription": "修复部分文字看不清的问题；新增复古设计主题。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.Mirarr@3.3.6/Mirarr-3.3.6.ipa",
+      "size": 11801168,
+      "minOSVersion": "13.0"
+    },
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "subtitle": "娱乐",
+      "localizedDescription": "支持自配源的 IPTV 播放器",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/app.molinete.aerio.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-12-22T12:10:47.505Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.molinete.aerio@1.8.45/AerioTV-1.8.45.ipa",
+          "size": 24910598,
+          "minOSVersion": "18.0",
+          "localizedDescription": "新增多用户档案，支持 PIN 与儿童模式；收藏与观看进度可通过 Dispatcharr 同步；可向同一网络的另一台设备发送播放列表。"
+        }
+      ],
+      "version": "1.8.45",
+      "versionDate": "2026-12-22T12:10:47.505Z",
+      "versionDescription": "新增多用户档案，支持 PIN 与儿童模式；收藏与观看进度可通过 Dispatcharr 同步；可向同一网络的另一台设备发送播放列表。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.molinete.aerio@1.8.45/AerioTV-1.8.45.ipa",
+      "size": 24910598,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "subtitle": "娱乐",
+      "localizedDescription": "多源音乐搜索与下载",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.guohuiyuan.musicdl.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.1.11",
+          "date": "2026-12-22T12:12:10.527Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.guohuiyuan.musicdl@1.1.11/MusicDL-1.1.11.ipa",
+          "size": 15677617,
+          "minOSVersion": "13.0",
+          "localizedDescription": "修复 Bilibili 收藏夹报错；增强本地音乐功能并优化界面；重构本地音乐索引，搜索更快。"
+        }
+      ],
+      "version": "1.1.11",
+      "versionDate": "2026-12-22T12:12:10.527Z",
+      "versionDescription": "修复 Bilibili 收藏夹报错；增强本地音乐功能并优化界面；重构本地音乐索引，搜索更快。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.guohuiyuan.musicdl@1.1.11/MusicDL-1.1.11.ipa",
+      "size": 15677617,
+      "minOSVersion": "13.0"
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "Breeze Project",
+      "subtitle": "娱乐",
+      "localizedDescription": "Flutter 漫画阅读器，支持插件源",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.zephyr.breeze.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "3.1.4",
+          "date": "2026-12-22T12:13:01.254Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.zephyr.breeze@3.1.4/Breeze-3.1.4.ipa",
+          "size": 29177806,
+          "minOSVersion": "15.0",
+          "localizedDescription": "新增搜索订阅与列表内搜索；阅读新增图片解码模式与条漫滑动限速；iOS 新增后台保活（实验性）开关。"
+        }
+      ],
+      "version": "3.1.4",
+      "versionDate": "2026-12-22T12:13:01.254Z",
+      "versionDescription": "新增搜索订阅与列表内搜索；阅读新增图片解码模式与条漫滑动限速；iOS 新增后台保活（实验性）开关。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.zephyr.breeze@3.1.4/Breeze-3.1.4.ipa",
+      "size": 29177806,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback-iOS",
+      "subtitle": "娱乐",
+      "localizedDescription": "现代漫画阅读器，支持扩展源",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/dev.faizandurrani.moe.paperback.app.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "0.8.11",
+          "date": "2026-12-22T12:13:57.637Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
+          "size": 13597210,
+          "minOSVersion": "13.0",
+          "localizedDescription": "现代漫画阅读器，支持扩展源、追踪与离线阅读。（无版本更新日志，以上为功能介绍）"
+        }
+      ],
+      "version": "0.8.11",
+      "versionDate": "2026-12-22T12:13:57.637Z",
+      "versionDescription": "现代漫画阅读器，支持扩展源、追踪与离线阅读。（无版本更新日志，以上为功能介绍）",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
+      "size": 13597210,
+      "minOSVersion": "13.0"
+    },
+    {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "侧载工具",
+      "localizedDescription": "appdb.to 的 iOS 客户端，可安装侧载应用",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/it.ned.appdb-ios.png",
+      "tintColor": "0071e3",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-22T12:14:46.816Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
+          "size": 23229778,
+          "minOSVersion": "12.0",
+          "localizedDescription": "更新至最新 appdb API，修复错误，替换旧版 PLUS 选项。"
+        }
+      ],
+      "version": "1.1.6",
+      "versionDate": "2026-12-22T12:14:46.816Z",
+      "versionDescription": "更新至最新 appdb API，修复错误，替换旧版 PLUS 选项。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
+      "size": 23229778,
+      "minOSVersion": "12.0"
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "developerName": "Paisseon",
+      "subtitle": "开发调试",
+      "localizedDescription": "设备上向 IPA 注入动态库的补丁工具",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/Lilliana.AzulaApp.png",
+      "tintColor": "0071e3",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-22T12:15:43.332Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
+          "size": 1532047,
+          "minOSVersion": "14.0",
+          "localizedDescription": "设备上向 IPA 注入动态库的补丁工具。（无版本更新日志，以上为功能介绍）"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-22T12:15:43.332Z",
+      "versionDescription": "设备上向 IPA 注入动态库的补丁工具。（无版本更新日志，以上为功能介绍）",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
+      "size": 1532047,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "Amer Alotaibi",
+      "subtitle": "侧载工具",
+      "localizedDescription": "追踪 GitHub 侧载应用新版本",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/org.ipawatch.app.png",
+      "tintColor": "0071e3",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-22T12:16:34.151Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
+          "size": 10948741,
+          "minOSVersion": "16.0",
+          "localizedDescription": "新增签名与安装测试功能，可用自己的签名身份签 IPA；本版为未签名包，用相同签名覆盖安装可保留数据。"
+        }
+      ],
+      "version": "1.3.7",
+      "versionDate": "2026-12-22T12:16:34.151Z",
+      "versionDescription": "新增签名与安装测试功能，可用自己的签名身份签 IPA；本版为未签名包，用相同签名覆盖安装可保留数据。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
+      "size": 10948741,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "UTM Team",
+      "subtitle": "效率",
+      "localizedDescription": "基于 QEMU 的虚拟机，可运行 Windows/Linux",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.utmapp.UTM.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-12-22T12:17:32.308Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
+          "size": 150730267,
+          "minOSVersion": "15.0",
+          "localizedDescription": "iOS 触控改进，手势响应更快，新增中键、右键拖拽与拖动滚动；新增虚拟机快照功能。"
+        }
+      ],
+      "version": "5.0.9",
+      "versionDate": "2026-12-22T12:17:32.308Z",
+      "versionDescription": "iOS 触控改进，手势响应更快，新增中键、右键拖拽与拖动滚动；新增虚拟机快照功能。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
+      "size": 150730267,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "ish-app",
+      "subtitle": "效率",
+      "localizedDescription": "在 iOS 上运行 Alpine Linux 终端",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/app.ish.iSH.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-22T12:18:35.588Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ish.iSH@1.3.3/iSH-1.3.3.ipa",
+          "size": 4602446,
+          "minOSVersion": "11.0",
+          "localizedDescription": "在 iOS 上运行 Alpine Linux 终端，提供真实 Linux 命令行。（无版本更新日志，为功能介绍；本版为自动每日构建）"
+        }
+      ],
+      "version": "1.3.3",
+      "versionDate": "2026-12-22T12:18:35.588Z",
+      "versionDescription": "在 iOS 上运行 Alpine Linux 终端，提供真实 Linux 命令行。（无版本更新日志，为功能介绍；本版为自动每日构建）",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ish.iSH@1.3.3/iSH-1.3.3.ipa",
+      "size": 4602446,
+      "minOSVersion": "11.0"
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "效率",
+      "localizedDescription": "原生 Swift 种子客户端，支持磁力链",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.xitrix.iTorrent2.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-22T12:19:14.814Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
+          "size": 25073464,
+          "minOSVersion": "16.0",
+          "localizedDescription": "新增 iPhone Duo 支持与 Duo 模式 VLC；捏合缩放填满屏幕；新增泰米尔语与土耳其语；升级 libtorrent 至 2.1.2。"
+        }
+      ],
+      "version": "2.3.0",
+      "versionDate": "2026-12-22T12:19:14.814Z",
+      "versionDescription": "新增 iPhone Duo 支持与 Duo 模式 VLC；捏合缩放填满屏幕；新增泰米尔语与土耳其语；升级 libtorrent 至 2.1.2。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
+      "size": 25073464,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "developerName": "leminlimez",
+      "subtitle": "效率",
+      "localizedDescription": "iOS 14-16.1.2 免越狱个性化工具箱",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.leemin.Cowabunga.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "10.3.2",
+          "date": "2026-12-22T12:20:03.677Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
+          "size": 16288960,
+          "minOSVersion": "14.0",
+          "localizedDescription": "无 SIM 卡或双卡副卡时，也可正常修改信号栏强度显示。"
+        }
+      ],
+      "version": "10.3.2",
+      "versionDate": "2026-12-22T12:20:03.677Z",
+      "versionDescription": "无 SIM 卡或双卡副卡时，也可正常修改信号栏强度显示。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
+      "size": 16288960,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "效率",
+      "localizedDescription": "基于 Gecko 的 iOS 浏览器",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.minh-ton.Reynard.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-22T12:23:12.262Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.minh-ton.Reynard@0.25.1/Reynard_Browser-0.25.1.ipa",
+          "size": 111138226,
+          "minOSVersion": "13.0",
+          "localizedDescription": "修复部分 iOS 内置字体在网页上显示空白或字形错误；修复 iOS 18 及更早版本 iCloud 密码自动填充会输入两次的问题。"
+        }
+      ],
+      "version": "0.25.1",
+      "versionDate": "2026-12-22T12:23:12.262Z",
+      "versionDescription": "修复部分 iOS 内置字体在网页上显示空白或字形错误；修复 iOS 18 及更早版本 iCloud 密码自动填充会输入两次的问题。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.minh-ton.Reynard@0.25.1/Reynard_Browser-0.25.1.ipa",
+      "size": 111138226,
+      "minOSVersion": "13.0"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "subtitle": "效率",
+      "localizedDescription": "电脑与 iPhone 协同的远程桌面工具",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.twindesk.ios.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-22T12:24:03.815Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.twindesk.ios@3.3.5/TwinDesk-3.3.5.ipa",
+          "size": 4517062,
+          "minOSVersion": "16.0",
+          "localizedDescription": "多设备模式重做，可拖动屏幕到任意显示器；文件架重做；新增 TwinDesk TV；过期的 iPhone 应用可从电脑端恢复。"
+        }
+      ],
+      "version": "3.3.5",
+      "versionDate": "2026-12-22T12:24:03.815Z",
+      "versionDescription": "多设备模式重做，可拖动屏幕到任意显示器；文件架重做；新增 TwinDesk TV；过期的 iPhone 应用可从电脑端恢复。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.twindesk.ios@3.3.5/TwinDesk-3.3.5.ipa",
+      "size": 4517062,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "flectar",
+      "subtitle": "效率",
+      "localizedDescription": "原生高速邮件客户端",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.flectar.mail.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22T12:24:55.783Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.flectar.mail@0.1.0/Flectar_Mail-0.1.0.ipa",
+          "size": 50212147,
+          "minOSVersion": "17.0",
+          "localizedDescription": "首个测试版：新增端到端加密的多设备同步；标签页与窗口；写信、规则、搜索与翻译大幅增强；修复安全问题。"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-22T12:24:55.783Z",
+      "versionDescription": "首个测试版：新增端到端加密的多设备同步；标签页与窗口；写信、规则、搜索与翻译大幅增强；修复安全问题。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.flectar.mail@0.1.0/Flectar_Mail-0.1.0.ipa",
+      "size": 50212147,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "效率",
+      "localizedDescription": "MobileGestalt 编辑器，改地区码与设备预设",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.huami.gestultx.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-22T12:25:48.107Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
+          "size": 6774794,
+          "minOSVersion": "26.0",
+          "localizedDescription": "新增应用音频库，可用自定义音频替换通知音；新增配对与设备连接；修复开启 Apple Intelligence 后 Face ID 失效等问题。"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-12-22T12:25:48.107Z",
+      "versionDescription": "新增应用音频库，可用自定义音频替换通知音；新增配对与设备连接；修复开启 Apple Intelligence 后 Face ID 失效等问题。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
+      "size": 6774794,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "开发调试",
+      "localizedDescription": "VS Code 风格代码编辑器，带终端与 Git",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/thebaselab.VS-Code.png",
+      "tintColor": "0071e3",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-12-22T12:26:45.063Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
+          "size": 386723038,
+          "minOSVersion": "16.0",
+          "localizedDescription": "新增波斯语与法语支持，修复土耳其语本地化问题；修复拉取覆盖本地修改等多个错误。"
+        }
+      ],
+      "version": "1.12.4",
+      "versionDate": "2026-12-22T12:26:45.063Z",
+      "versionDescription": "新增波斯语与法语支持，修复土耳其语本地化问题；修复拉取覆盖本地修改等多个错误。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
+      "size": 386723038,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.roamcontrol",
+      "developerName": "Sean Howarth",
+      "subtitle": "开发调试",
+      "localizedDescription": "面向开发者的位置测试工具",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/com.roamcontrol.png",
+      "tintColor": "0071e3",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-12-22T12:28:41.909Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
+          "size": 4627321,
+          "minOSVersion": "27.0",
+          "localizedDescription": "0.9.9（Build 105）原版恢复上架，供独立侧载；App Store 与 TestFlight 已下架，建议已有用户先备份再保留安装。"
+        }
+      ],
+      "version": "0.9.9",
+      "versionDate": "2026-12-22T12:28:41.909Z",
+      "versionDescription": "0.9.9（Build 105）原版恢复上架，供独立侧载；App Store 与 TestFlight 已下架，建议已有用户先备份再保留安装。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
+      "size": 4627321,
+      "minOSVersion": "27.0"
+    },
+    {
+      "name": "Hiddify",
+      "bundleIdentifier": "apple.hiddify.com",
+      "developerName": "Hiddify 团队",
+      "subtitle": "网络",
+      "localizedDescription": "基于 sing-box 的多协议代理客户端",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zhanshenlzz/czy@main/docs/icons/apple.hiddify.com.png",
+      "tintColor": "0071e3",
+      "category": "网络",
+      "versions": [
+        {
+          "version": "5.9.15",
+          "date": "2026-12-22T12:29:37.290Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
+          "size": 117699653,
+          "minOSVersion": "15.5",
+          "localizedDescription": "更智能的 Keep top，只保留最快节点；新增 21 种语言；更省 CPU 与电量；支持 OpenVPN 配置；Psiphon 与 WARP 穿透更强。"
+        }
+      ],
+      "version": "5.9.15",
+      "versionDate": "2026-12-22T12:29:37.290Z",
+      "versionDescription": "更智能的 Keep top，只保留最快节点；新增 21 种语言；更省 CPU 与电量；支持 OpenVPN 配置；Psiphon 与 WARP 穿透更强。",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
+      "size": 117699653,
+      "minOSVersion": "15.5"
     }
   ],
   "news": [

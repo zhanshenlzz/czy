@@ -5464,6 +5464,30 @@
       "localizedDescription": "原生高速邮件客户端",
       "icon": "icons/com.flectar.mail.png",
       "sourceIssue": 25
+    },
+    {
+      "bundleIdentifier": "com.huami.gestultx",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "build": "11140102",
+          "date": "2026-12-22T12:25:48.107Z",
+          "size": 6774794,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
+          "notes": "官方 1.1.1 首次收录",
+          "notesAuto": false,
+          "issue": 26,
+          "releaseTag": "com.huami.gestultx@1.1.1"
+        }
+      ],
+      "name": "GestaltX",
+      "developerName": "huami1314",
+      "category": "c_eff",
+      "tintColor": "#0071e3",
+      "localizedDescription": "MobileGestalt 编辑器，改地区码与设备预设",
+      "icon": "icons/com.huami.gestultx.png",
+      "sourceIssue": 26
     }
   ]
 }

@@ -5784,6 +5784,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.flectar.mail@0.1.0/Flectar_Mail-0.1.0.ipa",
       "size": 50212147,
       "minOSVersion": "17.0"
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "效率",
+      "localizedDescription": "MobileGestalt 编辑器，改地区码与设备预设",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.huami.gestultx.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-22T12:25:48.107Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
+          "size": 6774794,
+          "minOSVersion": "26.0",
+          "localizedDescription": "官方 1.1.1 首次收录"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-12-22T12:25:48.107Z",
+      "versionDescription": "官方 1.1.1 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
+      "size": 6774794,
+      "minOSVersion": "26.0"
     }
   ],
   "news": [

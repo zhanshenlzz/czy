@@ -6402,6 +6402,30 @@
       "tintColor": "#0071e3",
       "localizedDescription": "在 iPhone 上运行完整 Android 17，基于 Kernarium 原生 Linux 内核",
       "sourceIssue": 47
+    },
+    {
+      "bundleIdentifier": "app.vger.voyager",
+      "versions": [
+        {
+          "version": "2.49.1",
+          "build": "988",
+          "date": "2026-12-22T13:56:03.214Z",
+          "size": 8232319,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.vger.voyager@2.49.1/Voyager-2.49.1.ipa",
+          "notes": "v2.49.1（构建 988）首次收录\n安装包 7.9 MB · 最低 iOS 15.0\n开发者 aeharding",
+          "notesAuto": true,
+          "issue": 48,
+          "releaseTag": "app.vger.voyager@2.49.1"
+        }
+      ],
+      "name": "Voyager",
+      "developerName": "aeharding",
+      "category": "c_net",
+      "tintColor": "#0071e3",
+      "localizedDescription": "Lemmy 联邦社区客户端",
+      "icon": "icons/app.vger.voyager.png",
+      "sourceIssue": 48
     }
   ]
 }

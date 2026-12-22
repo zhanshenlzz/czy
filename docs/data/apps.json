@@ -6450,6 +6450,30 @@
       "localizedDescription": "Lemmy 客户端，多账号",
       "icon": "icons/com.hjiangsu.thunder.png",
       "sourceIssue": 49
+    },
+    {
+      "bundleIdentifier": "com.poppingmoon.aria",
+      "versions": [
+        {
+          "version": "1.5.17",
+          "build": "115",
+          "date": "2026-12-22T13:58:04.456Z",
+          "size": 53343152,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.poppingmoon.aria@1.5.17/Aria-1.5.17.ipa",
+          "notes": "v1.5.17（构建 115）首次收录\n安装包 50.9 MB · 最低 iOS 15.0\n开发者 poppingmoon",
+          "notesAuto": true,
+          "issue": 50,
+          "releaseTag": "com.poppingmoon.aria@1.5.17"
+        }
+      ],
+      "name": "Aria",
+      "developerName": "poppingmoon",
+      "category": "c_net",
+      "tintColor": "#0071e3",
+      "localizedDescription": "Misskey 联邦社交客户端",
+      "icon": "icons/com.poppingmoon.aria.png",
+      "sourceIssue": 50
     }
   ]
 }

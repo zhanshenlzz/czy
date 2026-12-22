@@ -10,6 +10,10 @@
   },
   "categories": [
     {
+      "id": "c_tool",
+      "name": "侧载工具"
+    },
+    {
       "id": "c_dev",
       "name": "开发调试"
     },
@@ -61,6 +65,101 @@
       "localizedDescription": "红果短剧 v7.4.5",
       "icon": "icons/com.phoenix.video.png",
       "sourceIssue": 1
+    },
+    {
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "name": "SideStore",
+      "developerName": "SideStore Team",
+      "category": "c_tool",
+      "localizedDescription": "在 iPhone 上自签安装并自动续签应用的侧载商店，需配合 AltServer 或配对文件使用",
+      "icon": "icons/com.SideStore.SideStore.png",
+      "versions": [
+        {
+          "version": "0.7.0-alpha",
+          "build": "0700",
+          "date": "2026-09-15T11:12:49Z",
+          "size": 27770821,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "notes": "官方 0.7.0 alpha 构建（支持 iOS 17+ JIT 与后台续签）"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "name": "LiveContainer",
+      "developerName": "LiveContainer",
+      "category": "c_tool",
+      "localizedDescription": "容器化免签运行：用一个签名同时跑多个应用，省下 3 个应用的名额",
+      "icon": "icons/com.kdt.livecontainer.png",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "build": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "size": 4707271,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "notes": "官方 3.8.0 稳定版"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "name": "AltStore Classic",
+      "developerName": "Riley Testut",
+      "category": "c_tool",
+      "localizedDescription": "经典侧载商店，需在电脑上运行 AltServer 配合使用，支持增量续签",
+      "icon": "icons/com.rileytestut.AltStore.png",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "build": "63",
+          "date": "2026-09-30T20:16:23Z",
+          "size": 40616419,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "notes": "官方公证版 2.3（需 AltServer 2.3+）"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.stik.stikdebug",
+      "name": "StikDebug",
+      "developerName": "StikDebug",
+      "category": "c_tool",
+      "localizedDescription": "设备端调试器与 JIT 启用器，支持 iOS 17.4 及以上，无需电脑",
+      "icon": "icons/com.stik.stikdebug.png",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "build": "1",
+          "date": "2026-12-16T06:07:23Z",
+          "size": 17399661,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "notes": "官方 3.4.0（需 iOS 17.4+）"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "name": "PPSSPP",
+      "developerName": "Henrik Rydgård",
+      "category": "c_fun",
+      "localizedDescription": "PSP 模拟器 iOS 版，支持 Vulkan 渲染与存档互转",
+      "icon": "icons/org.ppsspp.ppsspp.png",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "build": "20000.1.0",
+          "date": "2026-12-16T20:55:29Z",
+          "size": 20507061,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "notes": "官方 2.0.1（包内版本号显示为 20000.1.0，属正常）"
+        }
+      ]
     }
   ]
 }

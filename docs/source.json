@@ -5290,6 +5290,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
       "size": 1076407494,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "在未越狱 iOS 上运行 Windows PC 游戏",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.willfaust.madeora.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-22T12:04:03.407Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.willfaust.madeora@0.2.0/Madeira-0.2.0.ipa",
+          "size": 186400561,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方 0.2.0 首次收录"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-12-22T12:04:03.407Z",
+      "versionDescription": "官方 0.2.0 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.willfaust.madeora@0.2.0/Madeira-0.2.0.ipa",
+      "size": 186400561,
+      "minOSVersion": "18.0"
     }
   ],
   "news": [

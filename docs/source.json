@@ -6122,6 +6122,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ryan.anymex@3.2.3/AnymeX-3.2.3.ipa",
       "size": 91007343,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "娱乐",
+      "localizedDescription": "第三方 Bilibili 客户端，弹幕可调",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.example.piliplus.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-22T13:06:28.698Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.piliplus@2.2.1/PiliPlus-2.2.1.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v2.2.1（构建 5655）首次收录\n安装包 23.9 MB · 最低 iOS 15.0\n开发者 bggRGjQaUbCoE"
+        }
+      ],
+      "version": "2.2.1",
+      "versionDate": "2026-12-22T13:06:28.698Z",
+      "versionDescription": "v2.2.1（构建 5655）首次收录\n安装包 23.9 MB · 最低 iOS 15.0\n开发者 bggRGjQaUbCoE",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.piliplus@2.2.1/PiliPlus-2.2.1.ipa",
+      "size": 25053075,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

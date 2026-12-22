@@ -83,30 +83,6 @@
   ],
   "apps": [
     {
-      "bundleIdentifier": "com.phoenix.video",
-      "versions": [
-        {
-          "version": "7.4.5",
-          "build": "7.4.5.33",
-          "date": "2026-12-22T08:59:35.985Z",
-          "size": 355069033,
-          "minOSVersion": "15.0.1",
-          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.phoenix.video@7.4.5/com.phoenix.video-7.4.5.ipa",
-          "notes": "v7.4.5（构建 7.4.5.33）首次收录\n安装包 339 MB · 最低 iOS 15.0.1",
-          "notesAuto": true,
-          "issue": 1,
-          "releaseTag": "com.phoenix.video@7.4.5"
-        }
-      ],
-      "name": "红果短剧",
-      "developerName": "",
-      "category": "c_fun",
-      "tintColor": "#0071e3",
-      "localizedDescription": "红果短剧 v7.4.5",
-      "icon": "icons/com.phoenix.video.png",
-      "sourceIssue": 1
-    },
-    {
       "bundleIdentifier": "com.SideStore.SideStore",
       "name": "SideStore",
       "developerName": "SideStore Team",

@@ -5316,6 +5316,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.willfaust.madeora@0.2.0/Madeira-0.2.0.ipa",
       "size": 186400561,
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "自有 Switch 游戏 ARM64 原生运行测试版",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/io.s2arm.games.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "0.8.4",
+          "date": "2026-12-22T12:05:13.568Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.s2arm.games@0.8.4/S2Arm-0.8.4.ipa",
+          "size": 76234273,
+          "minOSVersion": "18.0",
+          "localizedDescription": "官方 0.8.4 首次收录"
+        }
+      ],
+      "version": "0.8.4",
+      "versionDate": "2026-12-22T12:05:13.568Z",
+      "versionDescription": "官方 0.8.4 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.s2arm.games@0.8.4/S2Arm-0.8.4.ipa",
+      "size": 76234273,
+      "minOSVersion": "18.0"
     }
   ],
   "news": [

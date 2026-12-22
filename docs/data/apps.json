@@ -5033,6 +5033,30 @@
       "localizedDescription": "在未越狱 iOS 上运行 Windows PC 游戏",
       "icon": "icons/com.willfaust.madeora.png",
       "sourceIssue": 6
+    },
+    {
+      "bundleIdentifier": "io.s2arm.games",
+      "versions": [
+        {
+          "version": "0.8.4",
+          "build": "1",
+          "date": "2026-12-22T12:05:13.568Z",
+          "size": 76234273,
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.s2arm.games@0.8.4/S2Arm-0.8.4.ipa",
+          "notes": "官方 0.8.4 首次收录",
+          "notesAuto": false,
+          "issue": 7,
+          "releaseTag": "io.s2arm.games@0.8.4"
+        }
+      ],
+      "name": "S2Arm",
+      "developerName": "jhaizhou-ops",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "自有 Switch 游戏 ARM64 原生运行测试版",
+      "icon": "icons/io.s2arm.games.png",
+      "sourceIssue": 7
     }
   ]
 }

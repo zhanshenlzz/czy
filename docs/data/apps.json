@@ -5416,6 +5416,30 @@
       "localizedDescription": "基于 Gecko 的 iOS 浏览器",
       "icon": "icons/com.minh-ton.Reynard.png",
       "sourceIssue": 23
+    },
+    {
+      "bundleIdentifier": "com.twindesk.ios",
+      "versions": [
+        {
+          "version": "3.3.5",
+          "build": "132",
+          "date": "2026-12-22T12:24:03.815Z",
+          "size": 4517062,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.twindesk.ios@3.3.5/TwinDesk-3.3.5.ipa",
+          "notes": "官方 3.3.5 首次收录",
+          "notesAuto": false,
+          "issue": 24,
+          "releaseTag": "com.twindesk.ios@3.3.5"
+        }
+      ],
+      "name": "TwinDesk",
+      "developerName": "InukaAsith",
+      "category": "c_eff",
+      "tintColor": "#0071e3",
+      "localizedDescription": "电脑与 iPhone 协同的远程桌面工具",
+      "icon": "icons/com.twindesk.ios.png",
+      "sourceIssue": 24
     }
   ]
 }

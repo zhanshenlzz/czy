@@ -5238,6 +5238,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.rileytestut.Delta@1.6/Delta-1.6.ipa",
       "size": 87734964,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Dolphin Beta",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "任天堂 GameCube 与 Wii 模拟器，需 JIT",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/me.oatmealdome.DolphiniOS-njb-patreon-beta.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "date": "2026-12-22T12:00:24.979Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "localizedDescription": "官方 5.0.0b6 首次收录"
+        }
+      ],
+      "version": "5.0.0b6",
+      "versionDate": "2026-12-22T12:00:24.979Z",
+      "versionDescription": "官方 5.0.0b6 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
+      "size": 17963367,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

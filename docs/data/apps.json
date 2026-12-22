@@ -4961,6 +4961,30 @@
       "localizedDescription": "任天堂模拟器，支持 GBA、NDS、N64 等掌机游戏",
       "icon": "icons/com.rileytestut.Delta.png",
       "sourceIssue": 2
+    },
+    {
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "build": "26",
+          "date": "2026-12-22T12:00:24.979Z",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
+          "notes": "官方 5.0.0b6 首次收录",
+          "notesAuto": false,
+          "issue": 4,
+          "releaseTag": "me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6"
+        }
+      ],
+      "name": "Dolphin Beta",
+      "developerName": "OatmealDome",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "任天堂 GameCube 与 Wii 模拟器，需 JIT",
+      "icon": "icons/me.oatmealdome.DolphiniOS-njb-patreon-beta.png",
+      "sourceIssue": 4
     }
   ]
 }

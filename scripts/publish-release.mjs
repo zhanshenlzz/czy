@@ -235,7 +235,11 @@ async function main() {
 
   /* 6. 建 Release 并上传 */
   const tag = `${bundle}@${version}`;
-  const assetName = `${safeName(appName)}-${version}.ipa`;
+  // Release 资产名只接受 ASCII（GitHub 会剥掉中文），纯中文应用名会变成「____」，
+  // 因此 appName 洗不出字符时退回 Bundle ID，如 com.phoenix.video-7.4.5.ipa
+  const asciiSlug = (s) =>
+    String(s).replace(/[^A-Za-z0-9._-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 60);
+  const assetName = `${asciiSlug(appName) || asciiSlug(bundle) || 'app'}-${version}.ipa`;
   let downloadURL = '';
 
   if (DRY) {

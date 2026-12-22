@@ -6148,6 +6148,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.piliplus@2.2.1/PiliPlus-2.2.1.ipa",
       "size": 25053075,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699",
+      "subtitle": "娱乐",
+      "localizedDescription": "多平台直播聚合，未签名",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.xycz.simple-live.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.13.5",
+          "date": "2026-12-22T13:07:25.975Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xycz.simple-live@1.13.5/Simple_Live-1.13.5.ipa",
+          "size": 35420463,
+          "minOSVersion": "14.0",
+          "localizedDescription": "v1.13.5（构建 11305）首次收录\n安装包 33.8 MB · 最低 iOS 14.0\n开发者 June6699"
+        }
+      ],
+      "version": "1.13.5",
+      "versionDate": "2026-12-22T13:07:25.975Z",
+      "versionDescription": "v1.13.5（构建 11305）首次收录\n安装包 33.8 MB · 最低 iOS 14.0\n开发者 June6699",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xycz.simple-live@1.13.5/Simple_Live-1.13.5.ipa",
+      "size": 35420463,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

@@ -5998,6 +5998,30 @@
       "localizedDescription": "PS Vita 与 3DS 双核模拟器",
       "icon": "icons/org.vita3k.ios.png",
       "sourceIssue": 30
+    },
+    {
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "build": "2026-08-13-6901839",
+          "date": "2026-12-22T12:55:29.415Z",
+          "size": 28187923,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.7.5/VCMI-1.7.5.ipa",
+          "notes": "v1.7.5（构建 2026-08-13-6901839）首次收录\n安装包 26.9 MB · 最低 iOS 12.0\n开发者 VCMI Team",
+          "notesAuto": true,
+          "issue": 31,
+          "releaseTag": "eu.vcmi.vcmiclient@1.7.5"
+        }
+      ],
+      "name": "VCMI",
+      "developerName": "VCMI Team",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "《英雄无敌 III》开源引擎，需自备原版游戏数据",
+      "icon": "icons/eu.vcmi.vcmiclient.png",
+      "sourceIssue": 31
     }
   ]
 }

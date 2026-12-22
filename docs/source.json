@@ -5914,6 +5914,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.vita3k.ios@2.0.1/Hinoki-2.0.1.ipa",
       "size": 28253477,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "《英雄无敌 III》开源引擎，需自备原版游戏数据",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/eu.vcmi.vcmiclient.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-12-22T12:55:29.415Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.7.5/VCMI-1.7.5.ipa",
+          "size": 28187923,
+          "minOSVersion": "12.0",
+          "localizedDescription": "v1.7.5（构建 2026-08-13-6901839）首次收录\n安装包 26.9 MB · 最低 iOS 12.0\n开发者 VCMI Team"
+        }
+      ],
+      "version": "1.7.5",
+      "versionDate": "2026-12-22T12:55:29.415Z",
+      "versionDescription": "v1.7.5（构建 2026-08-13-6901839）首次收录\n安装包 26.9 MB · 最低 iOS 12.0\n开发者 VCMI Team",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.7.5/VCMI-1.7.5.ipa",
+      "size": 28187923,
+      "minOSVersion": "12.0"
     }
   ],
   "news": [

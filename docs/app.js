@@ -401,29 +401,43 @@
     $$('#dVersions [data-cp]').forEach((b) => b.addEventListener('click', () => copy(b.dataset.cp, b)));
     $$('#dVersions [data-dl]').forEach((b) => b.addEventListener('click', () => window.open(b.dataset.dl, '_blank', 'noopener')));
 
+    cancelClose($('#sheet'));
     $('#sheet').hidden = false;
     document.body.style.overflow = 'hidden';
     history.replaceState(null, '', '#/app/' + encodeURIComponent(bundleId));
   }
 
+  /* 关闭动画期间若被重新打开，必须取消挂起的隐藏，否则新打开的面板会被吞掉。 */
+  const closeTimers = new WeakMap();
+
+  function cancelClose(el) {
+    const t = closeTimers.get(el);
+    if (t) { clearTimeout(t); closeTimers.delete(el); }
+    el.classList.remove('is-closing');
+  }
+
+  function animatedClose(el, ms, done) {
+    if (el.hidden || el.classList.contains('is-closing')) return;
+    cancelClose(el);
+    el.classList.add('is-closing');
+    closeTimers.set(el, setTimeout(() => {
+      closeTimers.delete(el);
+      if (!el.classList.contains('is-closing')) return;
+      el.hidden = true;
+      el.classList.remove('is-closing');
+      if (done) done();
+    }, ms));
+  }
+
   function closeDetail() {
     const sheet = $('#sheet');
-    if (sheet.hidden || sheet.classList.contains('is-closing')) return;
-    sheet.classList.add('is-closing');
-    setTimeout(() => {
-      sheet.hidden = true;
-      sheet.classList.remove('is-closing');
-      document.body.style.overflow = '';
-    }, 180);
-    history.replaceState(null, '', location.pathname + location.search);
+    animatedClose(sheet, 180, () => { document.body.style.overflow = ''; });
+    if (!sheet.hidden) history.replaceState(null, '', location.pathname + location.search);
   }
 
   /* Animated close for the add-source modal. */
   function closeModal() {
-    const m = $('#addModal');
-    if (m.hidden || m.classList.contains('is-closing')) return;
-    m.classList.add('is-closing');
-    setTimeout(() => { m.hidden = true; m.classList.remove('is-closing'); }, 170);
+    animatedClose($('#addModal'), 170);
   }
 
   /* ---------------- 主题 ---------------- */
@@ -451,7 +465,7 @@
     $('#copySrc').addEventListener('click', (e) => copy(sourceUrl(), e.currentTarget));
     $('#copySrc2').addEventListener('click', (e) => copy(sourceUrl(), e.currentTarget));
     $$('[data-copy-src]').forEach((b) => b.addEventListener('click', () => copy(sourceUrl(), b)));
-    const openAdd = () => { $('#addModal').hidden = false; };
+    const openAdd = () => { cancelClose($('#addModal')); $('#addModal').hidden = false; };
     $('#addSourceBtn').addEventListener('click', openAdd);
     $('#addSourceBtn2').addEventListener('click', openAdd);
 

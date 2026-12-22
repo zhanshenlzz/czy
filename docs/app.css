@@ -228,7 +228,7 @@ html[data-theme="dark"] .chip.on .chip__n{opacity:.7}
 }
 .grid .card:not(.card--skeleton){animation:cardIn .45s var(--ease) backwards;animation-delay:calc(var(--i,0)*28ms)}
 @keyframes cardIn{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
-.card{position:relative;overflow:hidden;will-change:transform}
+.card{position:relative;overflow:hidden}
 .card::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--purple));opacity:0;transform:scaleX(.6);transition:opacity .25s var(--ease),transform .25s var(--ease);pointer-events:none}
 .card:hover::after{opacity:1;transform:scaleX(1)}
 .card:hover{

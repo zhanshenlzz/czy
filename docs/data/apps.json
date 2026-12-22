@@ -5176,6 +5176,30 @@
       "localizedDescription": "多源音乐搜索与下载",
       "icon": "icons/com.guohuiyuan.musicdl.png",
       "sourceIssue": 12
+    },
+    {
+      "bundleIdentifier": "com.zephyr.breeze",
+      "versions": [
+        {
+          "version": "3.1.4",
+          "build": "2227",
+          "date": "2026-12-22T12:13:01.254Z",
+          "size": 29177806,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.zephyr.breeze@3.1.4/Breeze-3.1.4.ipa",
+          "notes": "官方 3.1.4 首次收录",
+          "notesAuto": false,
+          "issue": 13,
+          "releaseTag": "com.zephyr.breeze@3.1.4"
+        }
+      ],
+      "name": "Breeze",
+      "developerName": "Breeze Project",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "Flutter 漫画阅读器，支持插件源",
+      "icon": "icons/com.zephyr.breeze.png",
+      "sourceIssue": 13
     }
   ]
 }

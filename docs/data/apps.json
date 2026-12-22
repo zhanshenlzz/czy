@@ -6140,6 +6140,30 @@
       "localizedDescription": "非官方 Amazon Luna 云游戏客户端，需自有账号",
       "icon": "icons/app.lunacore.ipados.png",
       "sourceIssue": 36
+    },
+    {
+      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "versions": [
+        {
+          "version": "0.55.2",
+          "build": "304",
+          "date": "2026-12-22T13:05:11.209Z",
+          "size": 73761532,
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.fredrikburmester.streamyfin@0.55.2/Streamyfin-0.55.2.ipa",
+          "notes": "v0.55.2（构建 304）首次收录\n安装包 70.3 MB · 最低 iOS 16.4\n开发者 streamyfin",
+          "notesAuto": true,
+          "issue": 37,
+          "releaseTag": "com.fredrikburmester.streamyfin@0.55.2"
+        }
+      ],
+      "name": "Streamyfin",
+      "developerName": "streamyfin",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "Jellyfin 影音客户端，需自建影音库",
+      "icon": "icons/com.fredrikburmester.streamyfin.png",
+      "sourceIssue": 37
     }
   ]
 }

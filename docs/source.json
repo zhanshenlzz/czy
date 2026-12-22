@@ -6070,6 +6070,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.lunacore.ipados@2.0.3/LunaONE-2.0.3.ipa",
       "size": 4059194,
       "minOSVersion": "17.0"
+    },
+    {
+      "name": "Streamyfin",
+      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "developerName": "streamyfin",
+      "subtitle": "娱乐",
+      "localizedDescription": "Jellyfin 影音客户端，需自建影音库",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.fredrikburmester.streamyfin.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "0.55.2",
+          "date": "2026-12-22T13:05:11.209Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.fredrikburmester.streamyfin@0.55.2/Streamyfin-0.55.2.ipa",
+          "size": 73761532,
+          "minOSVersion": "16.4",
+          "localizedDescription": "v0.55.2（构建 304）首次收录\n安装包 70.3 MB · 最低 iOS 16.4\n开发者 streamyfin"
+        }
+      ],
+      "version": "0.55.2",
+      "versionDate": "2026-12-22T13:05:11.209Z",
+      "versionDescription": "v0.55.2（构建 304）首次收录\n安装包 70.3 MB · 最低 iOS 16.4\n开发者 streamyfin",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.fredrikburmester.streamyfin@0.55.2/Streamyfin-0.55.2.ipa",
+      "size": 73761532,
+      "minOSVersion": "16.4"
     }
   ],
   "news": [

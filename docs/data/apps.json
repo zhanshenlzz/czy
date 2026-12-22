@@ -4489,7 +4489,7 @@
           "size": 20792685,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/stream.yattee.app@1.5.1/Yattee-1.5.1.ipa",
-          "notes": "官方 1.5.1 首次收录",
+          "notes": "支持私有实例；视频描述链接可点击、章节可折叠并高亮当前章节；新增波斯语、西班牙语、土耳其语、俄语本地化。",
           "notesAuto": false,
           "issue": 3,
           "releaseTag": "stream.yattee.app@1.5.1"
@@ -4948,7 +4948,7 @@
           "size": 87734964,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.rileytestut.Delta@1.6/Delta-1.6.ipa",
-          "notes": "官方 1.6 首次收录",
+          "notes": "全新图标与社区图标；iPad 全屏与专属手柄皮肤，支持分屏；新增 Handoff 接力；melonDS 升级至 0.9.5，DS 兼容性提升，BIOS 可选，快进提至 3 倍。",
           "notesAuto": false,
           "issue": 2,
           "releaseTag": "com.rileytestut.Delta@1.6"
@@ -4972,7 +4972,7 @@
           "size": 17963367,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
-          "notes": "官方 5.0.0b6 首次收录",
+          "notes": "修复 iOS 27 beta 下 A13/A14/M1 设备的 JIT 支持；修正上个测试版错误的版本号。",
           "notesAuto": false,
           "issue": 4,
           "releaseTag": "me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6"
@@ -4996,7 +4996,7 @@
           "size": 1076407494,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
-          "notes": "官方 3.3.0 首次收录",
+          "notes": "新增 iCloud 同步，ROM、存档与封面跨设备同步；全新 tvOS 界面；统一视频滤镜与着色器；大量核心与稳定性修复。",
           "notesAuto": false,
           "issue": 5,
           "releaseTag": "org.provenance-emu.provenance@3.3.0"
@@ -5020,7 +5020,7 @@
           "size": 186400561,
           "minOSVersion": "18.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.willfaust.madeora@0.2.0/Madeira-0.2.0.ipa",
-          "notes": "官方 0.2.0 首次收录",
+          "notes": "新增 GOG、EA app、itch.io 商店；Steam 支持 DLC、测试分支与创意工坊；图书馆重新设计，新增游戏推荐配置。",
           "notesAuto": false,
           "issue": 6,
           "releaseTag": "com.willfaust.madeora@0.2.0"
@@ -5044,7 +5044,7 @@
           "size": 76234273,
           "minOSVersion": "18.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.s2arm.games@0.8.4/S2Arm-0.8.4.ipa",
-          "notes": "官方 0.8.4 首次收录",
+          "notes": "修复与体验改进：安卓双手柄分给两名玩家，可导入金手指与存档；显存紧张时卡死减少；Windows 出包缺漏补上。",
           "notesAuto": false,
           "issue": 7,
           "releaseTag": "io.s2arm.games@0.8.4"
@@ -5068,7 +5068,7 @@
           "size": 12592903,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jaxenisr.azaharipad@0.2.0/Azahar-iOS14-0.2.0.ipa",
-          "notes": "官方 0.2.0 首次收录",
+          "notes": "3DS 模拟器，无需 JIT；Vulkan、声音与触屏可用，已在 iOS 14.7.1 上测试通过。（无版本更新日志，以上为功能介绍）",
           "notesAuto": false,
           "issue": 8,
           "releaseTag": "com.jaxenisr.azaharipad@0.2.0"
@@ -5092,7 +5092,7 @@
           "size": 47659467,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
-          "notes": "官方 6.2.0 首次收录",
+          "notes": "新增淡入淡出、智能过渡、响度归一化与十段均衡器；播放列表支持 M3U8、JSPF、CSV 导入导出；新增插件功能。",
           "notesAuto": false,
           "issue": 9,
           "releaseTag": "org.spotube.spotube.Spotube@1.0"
@@ -5116,7 +5116,7 @@
           "size": 11801168,
           "minOSVersion": "13.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.Mirarr@3.3.6/Mirarr-3.3.6.ipa",
-          "notes": "官方 3.3.6 首次收录",
+          "notes": "修复部分文字看不清的问题；新增复古设计主题。",
           "notesAuto": false,
           "issue": 10,
           "releaseTag": "com.example.Mirarr@3.3.6"
@@ -5139,7 +5139,7 @@
           "size": 24910598,
           "minOSVersion": "18.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.molinete.aerio@1.8.45/AerioTV-1.8.45.ipa",
-          "notes": "官方 1.8.45 首次收录",
+          "notes": "新增多用户档案，支持 PIN 与儿童模式；收藏与观看进度可通过 Dispatcharr 同步；可向同一网络的另一台设备发送播放列表。",
           "notesAuto": false,
           "issue": 11,
           "releaseTag": "app.molinete.aerio@1.8.45"
@@ -5163,7 +5163,7 @@
           "size": 15677617,
           "minOSVersion": "13.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.guohuiyuan.musicdl@1.1.11/MusicDL-1.1.11.ipa",
-          "notes": "官方 1.1.11 首次收录",
+          "notes": "修复 Bilibili 收藏夹报错；增强本地音乐功能并优化界面；重构本地音乐索引，搜索更快。",
           "notesAuto": false,
           "issue": 12,
           "releaseTag": "com.guohuiyuan.musicdl@1.1.11"
@@ -5187,7 +5187,7 @@
           "size": 29177806,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.zephyr.breeze@3.1.4/Breeze-3.1.4.ipa",
-          "notes": "官方 3.1.4 首次收录",
+          "notes": "新增搜索订阅与列表内搜索；阅读新增图片解码模式与条漫滑动限速；iOS 新增后台保活（实验性）开关。",
           "notesAuto": false,
           "issue": 13,
           "releaseTag": "com.zephyr.breeze@3.1.4"
@@ -5211,7 +5211,7 @@
           "size": 13597210,
           "minOSVersion": "13.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
-          "notes": "官方 0.8.11 首次收录",
+          "notes": "现代漫画阅读器，支持扩展源、追踪与离线阅读。（无版本更新日志，以上为功能介绍）",
           "notesAuto": false,
           "issue": 14,
           "releaseTag": "dev.faizandurrani.moe.paperback.app@0.8.11"
@@ -5235,7 +5235,7 @@
           "size": 23229778,
           "minOSVersion": "12.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
-          "notes": "官方 1.1.6 首次收录",
+          "notes": "更新至最新 appdb API，修复错误，替换旧版 PLUS 选项。",
           "notesAuto": false,
           "issue": 15,
           "releaseTag": "it.ned.appdb-ios@1.1.6"
@@ -5259,7 +5259,7 @@
           "size": 1532047,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/Lilliana.AzulaApp@1.0/Azula-1.0.ipa",
-          "notes": "官方 1.0 首次收录",
+          "notes": "设备上向 IPA 注入动态库的补丁工具。（无版本更新日志，以上为功能介绍）",
           "notesAuto": false,
           "issue": 16,
           "releaseTag": "Lilliana.AzulaApp@1.0"
@@ -5283,7 +5283,7 @@
           "size": 10948741,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
-          "notes": "官方 1.3.7 首次收录",
+          "notes": "新增签名与安装测试功能，可用自己的签名身份签 IPA；本版为未签名包，用相同签名覆盖安装可保留数据。",
           "notesAuto": false,
           "issue": 17,
           "releaseTag": "org.ipawatch.app@1.3.7"
@@ -5307,7 +5307,7 @@
           "size": 150730267,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
-          "notes": "官方 5.0.9 首次收录",
+          "notes": "iOS 触控改进，手势响应更快，新增中键、右键拖拽与拖动滚动；新增虚拟机快照功能。",
           "notesAuto": false,
           "issue": 18,
           "releaseTag": "com.utmapp.UTM@5.0.9"
@@ -5331,7 +5331,7 @@
           "size": 4602446,
           "minOSVersion": "11.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ish.iSH@1.3.3/iSH-1.3.3.ipa",
-          "notes": "官方 1.3.3 首次收录",
+          "notes": "在 iOS 上运行 Alpine Linux 终端，提供真实 Linux 命令行。（无版本更新日志，为功能介绍；本版为自动每日构建）",
           "notesAuto": false,
           "issue": 19,
           "releaseTag": "app.ish.iSH@1.3.3"
@@ -5355,7 +5355,7 @@
           "size": 25073464,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
-          "notes": "官方 2.3.0 首次收录",
+          "notes": "新增 iPhone Duo 支持与 Duo 模式 VLC；捏合缩放填满屏幕；新增泰米尔语与土耳其语；升级 libtorrent 至 2.1.2。",
           "notesAuto": false,
           "issue": 20,
           "releaseTag": "com.xitrix.iTorrent2@2.3.0"
@@ -5379,7 +5379,7 @@
           "size": 16288960,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.leemin.Cowabunga@10.3.2/Cowabunga-10.3.2.ipa",
-          "notes": "官方 10.3.2 首次收录",
+          "notes": "无 SIM 卡或双卡副卡时，也可正常修改信号栏强度显示。",
           "notesAuto": false,
           "issue": 21,
           "releaseTag": "com.leemin.Cowabunga@10.3.2"
@@ -5403,7 +5403,7 @@
           "size": 111138226,
           "minOSVersion": "13.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.minh-ton.Reynard@0.25.1/Reynard_Browser-0.25.1.ipa",
-          "notes": "官方 0.25.1 首次收录",
+          "notes": "修复部分 iOS 内置字体在网页上显示空白或字形错误；修复 iOS 18 及更早版本 iCloud 密码自动填充会输入两次的问题。",
           "notesAuto": false,
           "issue": 23,
           "releaseTag": "com.minh-ton.Reynard@0.25.1"
@@ -5427,7 +5427,7 @@
           "size": 4517062,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.twindesk.ios@3.3.5/TwinDesk-3.3.5.ipa",
-          "notes": "官方 3.3.5 首次收录",
+          "notes": "多设备模式重做，可拖动屏幕到任意显示器；文件架重做；新增 TwinDesk TV；过期的 iPhone 应用可从电脑端恢复。",
           "notesAuto": false,
           "issue": 24,
           "releaseTag": "com.twindesk.ios@3.3.5"
@@ -5451,7 +5451,7 @@
           "size": 50212147,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.flectar.mail@0.1.0/Flectar_Mail-0.1.0.ipa",
-          "notes": "官方 0.1.0 首次收录",
+          "notes": "首个测试版：新增端到端加密的多设备同步；标签页与窗口；写信、规则、搜索与翻译大幅增强；修复安全问题。",
           "notesAuto": false,
           "issue": 25,
           "releaseTag": "com.flectar.mail@0.1.0"
@@ -5475,7 +5475,7 @@
           "size": 6774794,
           "minOSVersion": "26.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.huami.gestultx@1.1.1/GestaltX-1.1.1.ipa",
-          "notes": "官方 1.1.1 首次收录",
+          "notes": "新增应用音频库，可用自定义音频替换通知音；新增配对与设备连接；修复开启 Apple Intelligence 后 Face ID 失效等问题。",
           "notesAuto": false,
           "issue": 26,
           "releaseTag": "com.huami.gestultx@1.1.1"
@@ -5499,7 +5499,7 @@
           "size": 386723038,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
-          "notes": "官方 1.12.4 首次收录",
+          "notes": "新增波斯语与法语支持，修复土耳其语本地化问题；修复拉取覆盖本地修改等多个错误。",
           "notesAuto": false,
           "issue": 27,
           "releaseTag": "thebaselab.VS-Code@1.12.4"
@@ -5523,7 +5523,7 @@
           "size": 4627321,
           "minOSVersion": "27.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
-          "notes": "官方 0.9.9 首次收录",
+          "notes": "0.9.9（Build 105）原版恢复上架，供独立侧载；App Store 与 TestFlight 已下架，建议已有用户先备份再保留安装。",
           "notesAuto": false,
           "issue": 28,
           "releaseTag": "com.roamcontrol@0.9.9"
@@ -5547,7 +5547,7 @@
           "size": 117699653,
           "minOSVersion": "15.5",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/apple.hiddify.com@5.9.15/Hiddify-5.9.15.ipa",
-          "notes": "官方 5.9.15 首次收录",
+          "notes": "更智能的 Keep top，只保留最快节点；新增 21 种语言；更省 CPU 与电量；支持 OpenVPN 配置；Psiphon 与 WARP 穿透更强。",
           "notesAuto": false,
           "issue": 29,
           "releaseTag": "apple.hiddify.com@5.9.15"

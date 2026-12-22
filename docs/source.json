@@ -5394,6 +5394,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
       "size": 47659467,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "Mirarr App",
+      "subtitle": "娱乐",
+      "localizedDescription": "开源跨平台影视应用，需自备合法片源",
+      "iconURL": "https://zhanshenlzz.github.io/czy/favicon.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-22T12:09:32.096Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.Mirarr@3.3.6/Mirarr-3.3.6.ipa",
+          "size": 11801168,
+          "minOSVersion": "13.0",
+          "localizedDescription": "官方 3.3.6 首次收录"
+        }
+      ],
+      "version": "3.3.6",
+      "versionDate": "2026-12-22T12:09:32.096Z",
+      "versionDescription": "官方 3.3.6 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.Mirarr@3.3.6/Mirarr-3.3.6.ipa",
+      "size": 11801168,
+      "minOSVersion": "13.0"
     }
   ],
   "news": [

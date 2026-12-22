@@ -5105,6 +5105,29 @@
       "localizedDescription": "开源音乐客户端，无需 Premium",
       "icon": "icons/org.spotube.spotube.Spotube.png",
       "sourceIssue": 9
+    },
+    {
+      "bundleIdentifier": "com.example.Mirarr",
+      "versions": [
+        {
+          "version": "3.3.6",
+          "build": "3.3.6",
+          "date": "2026-12-22T12:09:32.096Z",
+          "size": 11801168,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.example.Mirarr@3.3.6/Mirarr-3.3.6.ipa",
+          "notes": "官方 3.3.6 首次收录",
+          "notesAuto": false,
+          "issue": 10,
+          "releaseTag": "com.example.Mirarr@3.3.6"
+        }
+      ],
+      "name": "Mirarr",
+      "developerName": "Mirarr App",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "开源跨平台影视应用，需自备合法片源",
+      "sourceIssue": 10
     }
   ]
 }

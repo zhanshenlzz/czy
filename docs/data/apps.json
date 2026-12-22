@@ -5344,6 +5344,30 @@
       "localizedDescription": "在 iOS 上运行 Alpine Linux 终端",
       "icon": "icons/app.ish.iSH.png",
       "sourceIssue": 19
+    },
+    {
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "build": "1",
+          "date": "2026-12-22T12:19:14.814Z",
+          "size": 25073464,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
+          "notes": "官方 2.3.0 首次收录",
+          "notesAuto": false,
+          "issue": 20,
+          "releaseTag": "com.xitrix.iTorrent2@2.3.0"
+        }
+      ],
+      "name": "iTorrent",
+      "developerName": "XITRIX",
+      "category": "c_eff",
+      "tintColor": "#0071e3",
+      "localizedDescription": "原生 Swift 种子客户端，支持磁力链",
+      "icon": "icons/com.xitrix.iTorrent2.png",
+      "sourceIssue": 20
     }
   ]
 }

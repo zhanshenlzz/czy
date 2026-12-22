@@ -5654,6 +5654,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ish.iSH@1.3.3/iSH-1.3.3.ipa",
       "size": 4602446,
       "minOSVersion": "11.0"
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "效率",
+      "localizedDescription": "原生 Swift 种子客户端，支持磁力链",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.xitrix.iTorrent2.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-22T12:19:14.814Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
+          "size": 25073464,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方 2.3.0 首次收录"
+        }
+      ],
+      "version": "2.3.0",
+      "versionDate": "2026-12-22T12:19:14.814Z",
+      "versionDescription": "官方 2.3.0 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xitrix.iTorrent2@2.3.0/iTorrent-2.3.0.ipa",
+      "size": 25073464,
+      "minOSVersion": "16.0"
     }
   ],
   "news": [

@@ -33,6 +33,9 @@ jobs:
       - name: 配置 Pages
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          # 仓库首次运行时若 Pages 尚未开启，自动以 GitHub Actions 作为构建源启用
+          enablement: true
 
       - name: 生成 source.json
         env:

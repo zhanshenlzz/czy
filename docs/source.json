@@ -6174,6 +6174,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.xycz.simple-live@1.13.5/Simple_Live-1.13.5.ipa",
       "size": 35420463,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "MiruShin",
+      "bundleIdentifier": "com.emp0ry.mirushin",
+      "developerName": "emp0ry",
+      "subtitle": "娱乐",
+      "localizedDescription": "动漫播放与漫画小说阅读",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.emp0ry.mirushin.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "3.3.12",
+          "date": "2026-12-22T13:19:42.247Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.emp0ry.mirushin@3.3.12/MiruShin-3.3.12.ipa",
+          "size": 59337437,
+          "minOSVersion": "13.0",
+          "localizedDescription": "v3.3.12（构建 200）首次收录\n安装包 56.6 MB · 最低 iOS 13.0\n开发者 emp0ry"
+        }
+      ],
+      "version": "3.3.12",
+      "versionDate": "2026-12-22T13:19:42.247Z",
+      "versionDescription": "v3.3.12（构建 200）首次收录\n安装包 56.6 MB · 最低 iOS 13.0\n开发者 emp0ry",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.emp0ry.mirushin@3.3.12/MiruShin-3.3.12.ipa",
+      "size": 59337437,
+      "minOSVersion": "13.0"
     }
   ],
   "news": [

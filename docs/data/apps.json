@@ -6236,6 +6236,30 @@
       "localizedDescription": "多平台直播聚合，未签名",
       "icon": "icons/com.xycz.simple-live.png",
       "sourceIssue": 40
+    },
+    {
+      "bundleIdentifier": "com.emp0ry.mirushin",
+      "versions": [
+        {
+          "version": "3.3.12",
+          "build": "200",
+          "date": "2026-12-22T13:19:42.247Z",
+          "size": 59337437,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.emp0ry.mirushin@3.3.12/MiruShin-3.3.12.ipa",
+          "notes": "v3.3.12（构建 200）首次收录\n安装包 56.6 MB · 最低 iOS 13.0\n开发者 emp0ry",
+          "notesAuto": true,
+          "issue": 41,
+          "releaseTag": "com.emp0ry.mirushin@3.3.12"
+        }
+      ],
+      "name": "MiruShin",
+      "developerName": "emp0ry",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "动漫播放与漫画小说阅读",
+      "icon": "icons/com.emp0ry.mirushin.png",
+      "sourceIssue": 41
     }
   ]
 }

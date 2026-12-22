@@ -45,9 +45,11 @@ body:
       label: 分类
       description: 列表里没有合适的分类，请先在 Issue 里说明，由维护者添加后再提交
       options:
+        - 侧载工具
+        - 游戏模拟器
+        - 开发调试
         - 效率
         - 娱乐
-        - 开发调试
         - 网络
     validations:
       required: true

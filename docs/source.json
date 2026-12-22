@@ -5264,6 +5264,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.oatmealdome.DolphiniOS-njb-patreon-beta@5.0.0b6/Dolphin_Beta-5.0.0b6.ipa",
       "size": 17963367,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance Emu",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "多系统模拟器前端，支持上百个系统",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/org.provenance-emu.provenance.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T12:02:01.895Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
+          "size": 1076407494,
+          "minOSVersion": "16.0",
+          "localizedDescription": "官方 3.3.0 首次收录"
+        }
+      ],
+      "version": "3.3.0",
+      "versionDate": "2026-12-22T12:02:01.895Z",
+      "versionDescription": "官方 3.3.0 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
+      "size": 1076407494,
+      "minOSVersion": "16.0"
     }
   ],
   "news": [

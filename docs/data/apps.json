@@ -4985,6 +4985,30 @@
       "localizedDescription": "任天堂 GameCube 与 Wii 模拟器，需 JIT",
       "icon": "icons/me.oatmealdome.DolphiniOS-njb-patreon-beta.png",
       "sourceIssue": 4
+    },
+    {
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "build": "2852",
+          "date": "2026-12-22T12:02:01.895Z",
+          "size": 1076407494,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.provenance-emu.provenance@3.3.0/Provenance-3.3.0.ipa",
+          "notes": "官方 3.3.0 首次收录",
+          "notesAuto": false,
+          "issue": 5,
+          "releaseTag": "org.provenance-emu.provenance@3.3.0"
+        }
+      ],
+      "name": "Provenance",
+      "developerName": "Provenance Emu",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "多系统模拟器前端，支持上百个系统",
+      "icon": "icons/org.provenance-emu.provenance.png",
+      "sourceIssue": 5
     }
   ]
 }

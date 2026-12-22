@@ -5296,6 +5296,30 @@
       "localizedDescription": "追踪 GitHub 侧载应用新版本",
       "icon": "icons/org.ipawatch.app.png",
       "sourceIssue": 17
+    },
+    {
+      "bundleIdentifier": "com.utmapp.UTM",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "build": "132",
+          "date": "2026-12-22T12:17:32.308Z",
+          "size": 150730267,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
+          "notes": "官方 5.0.9 首次收录",
+          "notesAuto": false,
+          "issue": 18,
+          "releaseTag": "com.utmapp.UTM@5.0.9"
+        }
+      ],
+      "name": "UTM",
+      "developerName": "UTM Team",
+      "category": "c_eff",
+      "tintColor": "#0071e3",
+      "localizedDescription": "基于 QEMU 的虚拟机，可运行 Windows/Linux",
+      "icon": "icons/com.utmapp.UTM.png",
+      "sourceIssue": 18
     }
   ]
 }

@@ -5602,6 +5602,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ipawatch.app@1.3.7/IPA_Watch-1.3.7.ipa",
       "size": 10948741,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "UTM Team",
+      "subtitle": "效率",
+      "localizedDescription": "基于 QEMU 的虚拟机，可运行 Windows/Linux",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.utmapp.UTM.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-12-22T12:17:32.308Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
+          "size": 150730267,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方 5.0.9 首次收录"
+        }
+      ],
+      "version": "5.0.9",
+      "versionDate": "2026-12-22T12:17:32.308Z",
+      "versionDescription": "官方 5.0.9 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
+      "size": 150730267,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

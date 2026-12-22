@@ -17,10 +17,12 @@ concurrency:
 jobs:
   reject:
     # 关闭一个未发布的投稿，或维护者评论 /reject
+    # 注意：已 approved 但发布失败的 Issue 被关闭时不算「拒绝」，否则会误发拒绝模板
     if: |
       (github.event_name == 'issues' &&
        github.event.action == 'closed' &&
-       !contains(github.event.issue.labels.*.name, 'published')) ||
+       !contains(github.event.issue.labels.*.name, 'published') &&
+       !contains(github.event.issue.labels.*.name, 'approved')) ||
       (github.event_name == 'issue_comment' &&
        !github.event.issue.pull_request &&
        startsWith(github.event.comment.body, '/reject'))

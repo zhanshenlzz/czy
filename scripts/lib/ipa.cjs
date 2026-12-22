@@ -170,20 +170,51 @@ function parseXMLPlist(text) {
   const first = d1 === -1 ? d2 : (d2 === -1 ? d1 : Math.min(d1, d2));
   if (first > 0) clean = clean.slice(first);
   let i = 0;
+  const SELF_CLOSING = /^<([A-Za-z]+)\s*\/>/; // <array/> <dict/> <string/> 这类空节点
+
   function readVal() {
     while (i < clean.length && /\s/.test(clean[i])) i++;
+
+    // 自闭合空节点：必须单独判断，否则 <array/> 匹配不到 <array>，
+    // 解析器原地不动会让上层循环无限 push（曾导致 Actions 进程 OOM 崩溃）
+    const sc = SELF_CLOSING.exec(clean.slice(i, i + 32));
+    if (sc) {
+      i += sc[0].length;
+      switch (sc[1]) {
+        case 'array': return [];
+        case 'dict': return {};
+        case 'string':
+        case 'data':
+        case 'date': return '';
+        case 'true': return true;
+        case 'false': return false;
+        case 'integer':
+        case 'real': return 0;
+        default: return null;
+      }
+    }
+
     if (clean.startsWith('<dict>', i)) {
       i += 6;
       const obj = {};
       for (;;) {
         while (i < clean.length && /\s/.test(clean[i])) i++;
+        if (i >= clean.length) break;
         if (clean.startsWith('</dict>', i)) { i += 7; break; }
         if (clean.startsWith('<key>', i)) {
           const ke = clean.indexOf('</key>', i);
+          if (ke < 0) { i += 5; continue; }
           const key = clean.slice(i + 5, ke);
           i = ke + 6;
+          const before = i;
           obj[key] = readVal();
-        } else break;
+          if (i === before) i++; // 防御：值没被消费时强制前进
+        } else {
+          // 未知节点：跳过整个标签，不中断 dict（中断会让上层错位）
+          const gt = clean.indexOf('>', i);
+          if (gt < 0) { i = clean.length; break; }
+          i = gt + 1;
+        }
       }
       return obj;
     }
@@ -192,8 +223,12 @@ function parseXMLPlist(text) {
       const arr = [];
       for (;;) {
         while (i < clean.length && /\s/.test(clean[i])) i++;
+        if (i >= clean.length) break;
         if (clean.startsWith('</array>', i)) { i += 8; break; }
+        const before = i;
         arr.push(readVal());
+        if (i === before) i++; // 防御：未消费输入时强制前进，杜绝死循环
+        if (arr.length > 200000) throw new Error('Info.plist 数组异常过长，疑似格式损坏');
       }
       return arr;
     }

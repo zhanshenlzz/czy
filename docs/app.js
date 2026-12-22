@@ -1,5 +1,6 @@
 /* 侧载源 · 静态前台
  * 数据源：data/apps.json（唯一维护入口），由 scripts/build-source.mjs 派生出 source.json 与 manifests
+ * 2026-12-22 设计优化：首屏骨架、每页条数、新上架筛选、TrollStore-only 标识、更新说明区分官方/自动
  */
 (() => {
   'use strict';
@@ -7,10 +8,8 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
-  const state = { data: null, q: '', cat: 'all', sort: 'recent', page: 1, per: 24 };
-
-  /* 每页条数：宽屏 24，窄屏 12，让手机上一屏一页 */
-  const perPage = () => (window.matchMedia('(max-width:760px)').matches ? 12 : 24);
+  const NEW_DAYS = 14;
+  const state = { data: null, q: '', cat: 'all', sort: 'recent', page: 1, per: 24, onlyNew: false };
 
   /* ---------------- 工具 ---------------- */
   function fmtSize(bytes) {
@@ -93,10 +92,31 @@
     return c ? c.name : (id || '未分类');
   }
 
+  /* 新上架：只有一个版本、且当前版本在最近 NEW_DAYS 天内。
+   * 不能只看日期：批量导入时很多老应用的版本日期也被写成导入当天，
+   * 单版本 + 近期才是“刚上架到本站”的可靠信号（2026-12-22 实测：29 个）。 */
+  function isNew(a) {
+    if (!a.versions || a.versions.length !== 1) return false;
+    const t = new Date(a.cur.date || 0).getTime();
+    if (!t) return false;
+    return Date.now() - t < NEW_DAYS * 86400 * 1000;
+  }
+
+  /* TrollStore-only：下载链接是 .tipa。
+   * 注意：发布流程会把包重存为 .ipa，所以 apps.json/source.json 里
+   * 通常看不到 .tipa，只能在上游直链阶段判断；这里做通用检测，
+   * 若数据里没有 .tipa 链接则不显示该标识，不做硬编码名单。 */
+  function isTrollOnly(a) {
+    return (a.versions || []).some((v) => String(v.downloadURL || '').toLowerCase().endsWith('.tipa'));
+  }
+
+  function newCount() { return apps().filter(isNew).length; }
+
   function filtered() {
     const q = state.q.trim().toLowerCase();
     let list = apps();
     if (state.cat !== 'all') list = list.filter((a) => a.category === state.cat);
+    if (state.onlyNew) list = list.filter(isNew);
     if (q) {
       list = list.filter((a) =>
         [a.name, a.bundleIdentifier, a.developerName, catName(a.category), a.localizedDescription]
@@ -139,11 +159,18 @@
     const list = apps();
     const totalVer = list.reduce((n, a) => n + a.versions.length, 0);
     const totalSize = list.reduce((n, a) => n + (Number(a.cur.size) || 0), 0);
-    $('#stats').innerHTML = [
-      ['stat__n', list.length, '个应用'],
-      ['stat__n', totalVer, '个版本'],
-      ['stat__n', fmtSize(totalSize), '收录体积'],
-    ].map(([cls, v, k]) => `<div><div class="${cls}">${esc(v)}</div><div class="stat__k">${esc(k)}</div></div>`).join('');
+    const latest = list.reduce((m, a) => {
+      const d = new Date(a.cur.date || 0).getTime();
+      return d > m ? d : m;
+    }, 0);
+    const stats = [
+      [list.length, '个应用'],
+      [newCount(), `个新上架（${NEW_DAYS} 天内）`],
+      [totalVer, '个版本'],
+      [fmtSize(totalSize), '收录体积'],
+    ];
+    $('#stats').innerHTML = stats.map(([v, k]) => `<div><div class="stat__n">${esc(v)}</div><div class="stat__k">${esc(k)}</div></div>`).join('');
+    if (latest) $('#footUpdated').textContent = ` · 最后更新 ${fmtDate(new Date(latest).toISOString())}`;
   }
 
   function renderChips() {
@@ -166,15 +193,19 @@
 
   function card(a) {
     const icon = a.icon ? abs(a.icon) : abs('favicon.png');
+    const badges = [];
+    if (isNew(a)) badges.push('<span class="card__badge">新上架</span>');
+    if (isTrollOnly(a)) badges.push('<span class="pill pill--troll">仅 TrollStore</span>');
     return `<button class="card" data-app="${esc(a.bundleIdentifier)}">
-      <img class="card__icon" src="${esc(icon)}" alt="" loading="lazy" onerror="this.dataset.n=(+this.dataset.n||0)+1;if(this.dataset.n<3){this.src='${esc(icon)}'+(this.src.indexOf('?')<0?'?':'&')+'r='+Date.now()}else{this.onerror=null;this.src='${abs('favicon.png')}'}">
+      <img class="card__icon" src="${esc(icon)}" alt="" width="58" height="58" loading="lazy" decoding="async" onerror="this.dataset.n=(+this.dataset.n||0)+1;if(this.dataset.n<3){this.src='${esc(icon)}'+(this.src.indexOf('?')<0?'?':'&')+'r='+Date.now()}else{this.onerror=null;this.src='${abs('favicon.png')}'}">
       <div class="card__main">
-        <div class="card__name">${esc(a.name)}</div>
+        <div class="card__name">${esc(a.name)}${badges.join('')}</div>
         <div class="card__dev">${esc(a.developerName || '未知开发者')}</div>
         <div class="card__desc">${esc(a.localizedDescription || '暂无简介')}</div>
         <div class="card__foot">
           <span class="pill pill--accent">v${esc(a.cur.version || '—')}</span>
           <span class="pill">${esc(catName(a.category))}</span>
+          ${isTrollOnly(a) ? '<span class="pill pill--troll">仅 TrollStore</span>' : ''}
           <span class="dot-sep"></span>
           <span>${esc(fmtSize(a.cur.size))}</span>
           <span class="dot-sep"></span>
@@ -188,10 +219,12 @@
     const list = filtered();
     const all = apps();
     const grid = $('#grid'), empty = $('#empty'), pager = $('#pager');
+    const rc = $('#resultCount');
     if (!list.length) {
       grid.innerHTML = '';
       pager.hidden = true;
       pager.innerHTML = '';
+      if (rc) rc.textContent = all.length ? `共 ${all.length} 个应用，没有匹配的结果` : '';
       empty.hidden = false;
       if (!all.length) {
         $('#emptyTitle').textContent = '这个源里还没有应用';
@@ -206,7 +239,6 @@
     }
     empty.hidden = true;
 
-    state.per = perPage();
     const pages = Math.max(1, Math.ceil(list.length / state.per));
     if (state.page > pages) state.page = pages;
     if (state.page < 1) state.page = 1;
@@ -215,6 +247,7 @@
 
     grid.innerHTML = slice.map(card).join('');
     $$('#grid .card').forEach((b) => b.addEventListener('click', () => openDetail(b.dataset.app)));
+    if (rc) rc.textContent = `共 ${list.length} 个应用 · 显示第 ${start + 1}–${start + slice.length} 个${state.onlyNew ? ' · 仅新上架' : ''}`;
     renderPager(pages, list.length, start, slice.length);
     if (keepScroll) $('#catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -282,6 +315,8 @@
       `<span class="pill">${esc(catName(a.category))}</span>`,
       `<span class="pill">${esc(fmtSize(a.cur.size))}</span>`,
       `<span class="pill">最低 iOS ${esc(a.cur.minOSVersion || '—')}</span>`,
+      isNew(a) ? '<span class="pill pill--new">新上架</span>' : '',
+      isTrollOnly(a) ? '<span class="pill pill--troll">仅 TrollStore</span>' : '',
     ].join('');
 
     $('#dDesc').textContent = a.localizedDescription || '暂无简介';
@@ -296,6 +331,10 @@
 
     $('#dNotes').textContent = a.cur.notes || '这个版本没有填写更新说明。';
     $('#dAutoTag').hidden = !a.cur.notesAuto;
+    $('#dRealTag').hidden = !!a.cur.notesAuto;
+    if (isTrollOnly(a)) {
+      $('#dNotes').textContent = '仅支持 TrollStore 安装：用 AltStore / SideStore 普通签名装上后无法使用。\n\n' + $('#dNotes').textContent;
+    }
 
     $('#dInstall').onclick = () => {
       const m = manifestUrl(a, a.cur);
@@ -313,7 +352,7 @@
     $('#dVersions').innerHTML = a.versions.map((v, i) => `
       <div class="ver">
         <span class="ver__v">v${esc(v.version || '—')}${i === 0 ? '<span class="tag tag--new">最新</span>' : ''}</span>
-        <span class="ver__meta">${esc(fmtDate(v.date))} · ${esc(fmtSize(v.size))} · iOS ${esc(v.minOSVersion || '—')}</span>
+        <span class="ver__meta">${esc(fmtDate(v.date))} · ${esc(fmtSize(v.size))} · iOS ${esc(v.minOSVersion || '—')}${v.notes ? ` · ${esc(v.notes)}` : ''}</span>
         <span class="ver__acts">
           <button class="btn btn--ghost" data-dl="${esc(v.downloadURL)}">下载</button>
           ${v.size ? `<button class="btn btn--ghost" data-cp="${esc(v.downloadURL)}">复制</button>` : ''}
@@ -375,36 +414,47 @@
       t = setTimeout(() => { state.q = e.target.value; state.page = 1; renderGrid(); }, 120);
     });
     $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; state.page = 1; renderGrid(true); });
+    const perSel = $('#perPage');
+    if (perSel) perSel.addEventListener('change', (e) => {
+      state.per = Number(e.target.value) || 24;
+      state.page = 1;
+      renderGrid(true);
+    });
+    const onlyNewBtn = $('#onlyNew');
+    if (onlyNewBtn) onlyNewBtn.addEventListener('click', () => {
+      state.onlyNew = !state.onlyNew;
+      onlyNewBtn.setAttribute('aria-pressed', String(state.onlyNew));
+      onlyNewBtn.classList.toggle('on', state.onlyNew);
+      state.page = 1;
+      renderGrid(true);
+    });
     $$('[data-cat-jump]').forEach((a) => a.addEventListener('click', (e) => {
       e.preventDefault();
       state.cat = 'all'; state.q = ''; state.page = 1; $('#q').value = '';
       renderChips(); renderGrid();
       $('#catalog').scrollIntoView({ behavior: 'smooth' });
     }));
-
-    /* 窗口宽度跨过断点时每页条数会变，重排一次 */
-    let rt = 0, lastPer = perPage();
-    window.addEventListener('resize', () => {
-      clearTimeout(rt);
-      rt = setTimeout(() => {
-        if (perPage() === lastPer) return;
-        lastPer = perPage();
-        state.page = 1;
-        renderGrid();
-      }, 200);
-    });
   }
 
   /* ---------------- 启动 ---------------- */
   async function boot() {
     initTheme();
     bind();
+    /* 每页条数：优先用用户选的；否则宽屏 24，窄屏 12 */
+    const perSel = $('#perPage');
+    if (perSel && window.matchMedia('(max-width:760px)').matches) {
+      perSel.value = '12';
+      state.per = 12;
+    }
     try {
-      const res = await fetch('data/apps.json', { cache: 'no-cache' });
+      const ctrl = new AbortController();
+      const timeout = setTimeout(() => ctrl.abort(), 15000);
+      const res = await fetch('data/apps.json', { cache: 'no-cache', signal: ctrl.signal });
+      clearTimeout(timeout);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       state.data = await res.json();
     } catch (err) {
-      $('#srcDesc').textContent = '数据加载失败：' + err.message + '（请确认 data/apps.json 存在且格式正确）';
+      $('#srcDesc').textContent = '数据加载失败：' + (err.name === 'AbortError' ? '加载超时，请刷新重试' : err.message) + '（请确认 data/apps.json 存在且格式正确）';
       $('#grid').innerHTML = '';
       $('#empty').hidden = false;
       $('#emptyTitle').textContent = '数据加载失败';

@@ -6278,6 +6278,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.github.cyrilpeng.veneranext@1.21.0/VeneraNext-1.21.0.ipa",
       "size": 22276471,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Venera SSR",
+      "bundleIdentifier": "com.github.kiastr.venera-ssr",
+      "developerName": "Kiastr",
+      "subtitle": "娱乐",
+      "localizedDescription": "漫画阅读器，AI 超分上色翻译",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.github.kiastr.venera-ssr.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "2.1.5",
+          "date": "2026-12-22T13:23:23.009Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.github.kiastr.venera-ssr@2.1.5/Venera_SSR-2.1.5.ipa",
+          "size": 15740079,
+          "minOSVersion": "14.0",
+          "localizedDescription": "v2.1.5（构建 215）首次收录\n安装包 15.0 MB · 最低 iOS 14.0\n开发者 Kiastr"
+        }
+      ],
+      "version": "2.1.5",
+      "versionDate": "2026-12-22T13:23:23.009Z",
+      "versionDescription": "v2.1.5（构建 215）首次收录\n安装包 15.0 MB · 最低 iOS 14.0\n开发者 Kiastr",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.github.kiastr.venera-ssr@2.1.5/Venera_SSR-2.1.5.ipa",
+      "size": 15740079,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

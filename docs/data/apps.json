@@ -38,7 +38,7 @@
     {
       "identifier": "czy-expand-2026-12-22b",
       "title": "新增 13 个应用：签名工具、桌面模式与开源阅读器",
-      "caption": "Feather、SideInstaller、AltLoad、LBox、3uFPSync、WQGuard 补齐侧载工具链；BuildBox 可在手机上直接编译 Swift；另有 iDesk 桌面模式、SteveCFDNS、包裹助手、小浣熊阅读、PixAP 与 PICO-8 模拟器 Pocket8。全部为开发者自行公开发布的开源包，共 70 个版本可回滚。",
+      "caption": "Feather、SideInstaller、AltLoad、LBox、3uFPSync、WQGuard 补齐侧载工具链；BuildBox 可在手机上直接编译 Swift；另有 iDesk 桌面模式、SteveCFDNS、包裹助手、小浣熊阅读、PixAP 与 PICO-8 模拟器 Pocket8。全部为开发者自行公开发布的开源包，新增 67 条版本记录，可随时回滚。",
       "date": "2026-12-22",
       "tintColor": "#0071e3",
       "url": "https://zhanshenlzz.github.io/czy/",

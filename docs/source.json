@@ -5212,6 +5212,32 @@
       "downloadURL": "https://github.com/sqzr74110/ShunBox/releases/download/v0.1.0-beta.1/ShunBox-0.1.0-unsigned.ipa",
       "size": 2737956,
       "minOSVersion": "26.0"
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "任天堂模拟器，支持 GBA、NDS、N64 等掌机游戏",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.rileytestut.Delta.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-22T11:57:23.519Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.rileytestut.Delta@1.6/Delta-1.6.ipa",
+          "size": 87734964,
+          "minOSVersion": "14.0",
+          "localizedDescription": "官方 1.6 首次收录"
+        }
+      ],
+      "version": "1.6",
+      "versionDate": "2026-12-22T11:57:23.519Z",
+      "versionDescription": "官方 1.6 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.rileytestut.Delta@1.6/Delta-1.6.ipa",
+      "size": 87734964,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

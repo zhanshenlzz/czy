@@ -274,6 +274,9 @@ GITHUB_TOKEN=xxx GITHUB_REPOSITORY=owner/repo node scripts/import-releases.mjs  
 2. **Pages 有流量/体积软限制**：官方对站点体积与月带宽有上限，安装包走 Release 而不是 Pages，就是为了避开它。
 3. **外部直链会失效**：投稿人给的第三方链接若过期，重跑流水线会失败——归档到 Release 后就不再依赖原链接。
 4. **图标存在 `Assets.car` 里**：部分包无法自动提取，会退回默认图标，此时填「图标直链」。
+   包里能直接取到 PNG 时，会自动把 Apple 私有 CgBI 图标转成标准 PNG（否则浏览器与 SideStore 都渲染不出来）。
+
+4.1 **Release 资产名只支持 ASCII**：GitHub 会剥掉中文，纯中文应用名会退回 Bundle ID，例如 `com.phoenix.video-7.4.5.ipa`。
 5. **网页直装依赖签名**：`itms-services` 只能装**签名有效**的包（企业签/超级签/自签描述文件），否则系统会报「无法安装」。SideStore 侧载场景不受此限。
 6. **Pages 缓存**：`source.json` 有约 1–2 分钟 CDN 缓存，发布后客户端刷新可能稍晚看到新版。
 7. **仓库不能太大**：不要把 IPA 提交进 Git，只放 Release。

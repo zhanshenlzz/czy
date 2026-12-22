@@ -5992,6 +5992,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/me.dresserr.OpenXcom@1.0.0/OXCE_iOS-1.0.0.ipa",
       "size": 8169462,
       "minOSVersion": "8.0"
+    },
+    {
+      "name": "Cyberworld Endless",
+      "bundleIdentifier": "io.github.saschb2b.cyberworldendless",
+      "developerName": "saschb2b",
+      "subtitle": "游戏模拟器",
+      "localizedDescription": "洛克人 EXE 风格 Roguelike，需自备 ROM",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/io.github.saschb2b.cyberworldendless.png",
+      "tintColor": "0071e3",
+      "category": "游戏模拟器",
+      "versions": [
+        {
+          "version": "0.29.2",
+          "date": "2026-12-22T13:02:10.569Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.saschb2b.cyberworldendless@0.29.2/Cyberworld_Endless-0.29.2.ipa",
+          "size": 4436344,
+          "minOSVersion": "14.0",
+          "localizedDescription": "v0.29.2（构建 0.29.2）首次收录\n安装包 4.2 MB · 最低 iOS 14.0\n开发者 saschb2b"
+        }
+      ],
+      "version": "0.29.2",
+      "versionDate": "2026-12-22T13:02:10.569Z",
+      "versionDescription": "v0.29.2（构建 0.29.2）首次收录\n安装包 4.2 MB · 最低 iOS 14.0\n开发者 saschb2b",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.saschb2b.cyberworldendless@0.29.2/Cyberworld_Endless-0.29.2.ipa",
+      "size": 4436344,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

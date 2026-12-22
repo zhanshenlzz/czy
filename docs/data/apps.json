@@ -6068,6 +6068,30 @@
       "tintColor": "#0071e3",
       "localizedDescription": "X-COM 幽浮开源引擎，需自备原版游戏数据",
       "sourceIssue": 33
+    },
+    {
+      "bundleIdentifier": "io.github.saschb2b.cyberworldendless",
+      "versions": [
+        {
+          "version": "0.29.2",
+          "build": "0.29.2",
+          "date": "2026-12-22T13:02:10.569Z",
+          "size": 4436344,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.saschb2b.cyberworldendless@0.29.2/Cyberworld_Endless-0.29.2.ipa",
+          "notes": "v0.29.2（构建 0.29.2）首次收录\n安装包 4.2 MB · 最低 iOS 14.0\n开发者 saschb2b",
+          "notesAuto": true,
+          "issue": 34,
+          "releaseTag": "io.github.saschb2b.cyberworldendless@0.29.2"
+        }
+      ],
+      "name": "Cyberworld Endless",
+      "developerName": "saschb2b",
+      "category": "c_emu",
+      "tintColor": "#0071e3",
+      "localizedDescription": "洛克人 EXE 风格 Roguelike，需自备 ROM",
+      "icon": "icons/io.github.saschb2b.cyberworldendless.png",
+      "sourceIssue": 34
     }
   ]
 }

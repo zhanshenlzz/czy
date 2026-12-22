@@ -5836,6 +5836,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/thebaselab.VS-Code@1.12.4/Code_App-1.12.4.ipa",
       "size": 386723038,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.roamcontrol",
+      "developerName": "Sean Howarth",
+      "subtitle": "开发调试",
+      "localizedDescription": "面向开发者的位置测试工具",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.roamcontrol.png",
+      "tintColor": "0071e3",
+      "category": "开发调试",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-12-22T12:28:41.909Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
+          "size": 4627321,
+          "minOSVersion": "27.0",
+          "localizedDescription": "官方 0.9.9 首次收录"
+        }
+      ],
+      "version": "0.9.9",
+      "versionDate": "2026-12-22T12:28:41.909Z",
+      "versionDescription": "官方 0.9.9 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
+      "size": 4627321,
+      "minOSVersion": "27.0"
     }
   ],
   "news": [

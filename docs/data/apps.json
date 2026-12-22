@@ -5512,6 +5512,30 @@
       "localizedDescription": "VS Code 风格代码编辑器，带终端与 Git",
       "icon": "icons/thebaselab.VS-Code.png",
       "sourceIssue": 27
+    },
+    {
+      "bundleIdentifier": "com.roamcontrol",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "build": "105",
+          "date": "2026-12-22T12:28:41.909Z",
+          "size": 4627321,
+          "minOSVersion": "27.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.roamcontrol@0.9.9/Roam_Control-0.9.9.ipa",
+          "notes": "官方 0.9.9 首次收录",
+          "notesAuto": false,
+          "issue": 28,
+          "releaseTag": "com.roamcontrol@0.9.9"
+        }
+      ],
+      "name": "Roam Control",
+      "developerName": "Sean Howarth",
+      "category": "c_dev",
+      "tintColor": "#0071e3",
+      "localizedDescription": "面向开发者的位置测试工具",
+      "icon": "icons/com.roamcontrol.png",
+      "sourceIssue": 28
     }
   ]
 }

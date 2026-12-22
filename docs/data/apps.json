@@ -6426,6 +6426,30 @@
       "localizedDescription": "Lemmy 联邦社区客户端",
       "icon": "icons/app.vger.voyager.png",
       "sourceIssue": 48
+    },
+    {
+      "bundleIdentifier": "com.hjiangsu.thunder",
+      "versions": [
+        {
+          "version": "0.8.6",
+          "build": "95",
+          "date": "2026-12-22T13:57:01.513Z",
+          "size": 17830940,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.hjiangsu.thunder@0.8.6/Thunder-0.8.6.ipa",
+          "notes": "v0.8.6（构建 95）首次收录\n安装包 17.0 MB · 最低 iOS 13.0\n开发者 thunder-app",
+          "notesAuto": true,
+          "issue": 49,
+          "releaseTag": "com.hjiangsu.thunder@0.8.6"
+        }
+      ],
+      "name": "Thunder",
+      "developerName": "thunder-app",
+      "category": "c_net",
+      "tintColor": "#0071e3",
+      "localizedDescription": "Lemmy 客户端，多账号",
+      "icon": "icons/com.hjiangsu.thunder.png",
+      "sourceIssue": 49
     }
   ]
 }

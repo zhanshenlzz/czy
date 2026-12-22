@@ -5524,6 +5524,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.faizandurrani.moe.paperback.app@0.8.11/Paperback-0.8.11.ipa",
       "size": 13597210,
       "minOSVersion": "13.0"
+    },
+    {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "侧载工具",
+      "localizedDescription": "appdb.to 的 iOS 客户端，可安装侧载应用",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/it.ned.appdb-ios.png",
+      "tintColor": "0071e3",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-22T12:14:46.816Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
+          "size": 23229778,
+          "minOSVersion": "12.0",
+          "localizedDescription": "官方 1.1.6 首次收录"
+        }
+      ],
+      "version": "1.1.6",
+      "versionDate": "2026-12-22T12:14:46.816Z",
+      "versionDescription": "官方 1.1.6 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
+      "size": 23229778,
+      "minOSVersion": "12.0"
     }
   ],
   "news": [

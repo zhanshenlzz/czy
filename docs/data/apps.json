@@ -5224,6 +5224,30 @@
       "localizedDescription": "现代漫画阅读器，支持扩展源",
       "icon": "icons/dev.faizandurrani.moe.paperback.app.png",
       "sourceIssue": 14
+    },
+    {
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "build": "1",
+          "date": "2026-12-22T12:14:46.816Z",
+          "size": 23229778,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/it.ned.appdb-ios@1.1.6/AppDB-1.1.6.ipa",
+          "notes": "官方 1.1.6 首次收录",
+          "notesAuto": false,
+          "issue": 15,
+          "releaseTag": "it.ned.appdb-ios@1.1.6"
+        }
+      ],
+      "name": "AppDB",
+      "developerName": "n3d1117",
+      "category": "c_tool",
+      "tintColor": "#0071e3",
+      "localizedDescription": "appdb.to 的 iOS 客户端，可安装侧载应用",
+      "icon": "icons/it.ned.appdb-ios.png",
+      "sourceIssue": 15
     }
   ]
 }

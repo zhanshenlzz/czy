@@ -3051,6 +3051,30 @@
       "localizedDescription": "红果短剧 v7.4.5",
       "icon": "icons/com.phoenix.video.png",
       "sourceIssue": 1
+    },
+    {
+      "bundleIdentifier": "stream.yattee.app",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "build": "174",
+          "date": "2026-12-22T11:54:03.977Z",
+          "size": 20792685,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/stream.yattee.app@1.5.1/Yattee-1.5.1.ipa",
+          "notes": "官方 1.5.1 首次收录",
+          "notesAuto": false,
+          "issue": 3,
+          "releaseTag": "stream.yattee.app@1.5.1"
+        }
+      ],
+      "name": "Yattee",
+      "developerName": "Yattee",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "开源 YouTube 客户端，支持后台播放",
+      "icon": "icons/stream.yattee.app.png",
+      "sourceIssue": 3
     }
   ]
 }

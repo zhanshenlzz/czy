@@ -3138,6 +3138,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.phoenix.video@7.4.5/com.phoenix.video-7.4.5.ipa",
       "size": 355069033,
       "minOSVersion": "15.0.1"
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "娱乐",
+      "localizedDescription": "开源 YouTube 客户端，支持后台播放",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/stream.yattee.app.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-22T11:54:03.977Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/stream.yattee.app@1.5.1/Yattee-1.5.1.ipa",
+          "size": 20792685,
+          "minOSVersion": "14.0",
+          "localizedDescription": "官方 1.5.1 首次收录"
+        }
+      ],
+      "version": "1.5.1",
+      "versionDate": "2026-12-22T11:54:03.977Z",
+      "versionDescription": "官方 1.5.1 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/stream.yattee.app@1.5.1/Yattee-1.5.1.ipa",
+      "size": 20792685,
+      "minOSVersion": "14.0"
     }
   ],
   "news": [

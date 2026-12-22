@@ -283,6 +283,15 @@
       "tintColor": "0071e3",
       "url": "https://zhanshenlzz.github.io/czy/",
       "notify": false
+    },
+    {
+      "identifier": "czy-expand-2026-12-22",
+      "title": "新增模拟器分类：Aidoku、UTM SE、RetroArch、Provenance",
+      "caption": "侧载工具扩到 5 款（新增 UTM SE 虚拟机），并单独开出「游戏模拟器」分类：PPSSPP、RetroArch、Provenance 一并收录，Aidoku 作为开源漫画阅读器进了娱乐区。全部为开发者自己公开发布的官方安装包，直接指向上游下载，上游发新版这里会跟着更新。",
+      "date": "2026-12-22",
+      "tintColor": "0071e3",
+      "url": "https://zhanshenlzz.github.io/czy/",
+      "notify": true
     }
   ]
 }

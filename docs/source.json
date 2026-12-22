@@ -5758,6 +5758,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.twindesk.ios@3.3.5/TwinDesk-3.3.5.ipa",
       "size": 4517062,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "flectar",
+      "subtitle": "效率",
+      "localizedDescription": "原生高速邮件客户端",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.flectar.mail.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22T12:24:55.783Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.flectar.mail@0.1.0/Flectar_Mail-0.1.0.ipa",
+          "size": 50212147,
+          "minOSVersion": "17.0",
+          "localizedDescription": "官方 0.1.0 首次收录"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-22T12:24:55.783Z",
+      "versionDescription": "官方 0.1.0 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.flectar.mail@0.1.0/Flectar_Mail-0.1.0.ipa",
+      "size": 50212147,
+      "minOSVersion": "17.0"
     }
   ],
   "news": [

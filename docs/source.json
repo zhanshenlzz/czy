@@ -5628,6 +5628,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.utmapp.UTM@5.0.9/UTM-5.0.9.ipa",
       "size": 150730267,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "ish-app",
+      "subtitle": "效率",
+      "localizedDescription": "在 iOS 上运行 Alpine Linux 终端",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/app.ish.iSH.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-22T12:18:35.588Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ish.iSH@1.3.3/iSH-1.3.3.ipa",
+          "size": 4602446,
+          "minOSVersion": "11.0",
+          "localizedDescription": "官方 1.3.3 首次收录"
+        }
+      ],
+      "version": "1.3.3",
+      "versionDate": "2026-12-22T12:18:35.588Z",
+      "versionDescription": "官方 1.3.3 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ish.iSH@1.3.3/iSH-1.3.3.ipa",
+      "size": 4602446,
+      "minOSVersion": "11.0"
     }
   ],
   "news": [

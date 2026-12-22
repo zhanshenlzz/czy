@@ -56,6 +56,46 @@
           "size": 27770821,
           "minOSVersion": "15.0",
           "localizedDescription": "官方 0.7.0 alpha 构建（支持 iOS 17+ JIT 与后台续签）"
+        },
+        {
+          "version": "0.6.4",
+          "date": "2026-09-09T17:59:48.000Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "size": 27609918,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.6.3",
+          "date": "2026-05-05T03:59:02.000Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "size": 28632252,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.6.2",
+          "date": "2025-07-01T01:25:22.000Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
+          "size": 28873303,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.6.1",
+          "date": "2025-04-09T05:13:15.000Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa",
+          "size": 26436952,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.6.0",
+          "date": "2025-03-08T20:08:22.000Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.0/SideStore.ipa",
+          "size": 26349555,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
         }
       ],
       "version": "0.7.0-alpha",
@@ -82,6 +122,46 @@
           "size": 4707271,
           "minOSVersion": "15.0",
           "localizedDescription": "官方 3.8.0 稳定版"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41.000Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "size": 4523860,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.7.0",
+          "date": "2026-02-19T03:17:54.000Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+          "size": 4521039,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.6.1",
+          "date": "2025-08-19T04:15:32.000Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
+          "size": 4232092,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.6.0",
+          "date": "2025-08-01T07:55:01.000Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer.ipa",
+          "size": 4223004,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.5.1",
+          "date": "2025-06-16T06:26:06.000Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.5.1/LiveContainer.ipa",
+          "size": 2928772,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
         }
       ],
       "version": "3.8.0",
@@ -134,6 +214,38 @@
           "size": 17399661,
           "minOSVersion": "17.4",
           "localizedDescription": "官方 3.4.0（需 iOS 17.4+）"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49.000Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:05:57.000Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-07T05:15:03.000Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+          "size": 16924629,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-10-30T03:02:00.000Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
+          "size": 16818331,
+          "minOSVersion": "17.4",
+          "localizedDescription": "官方历史版本"
         }
       ],
       "version": "3.4.0",
@@ -160,6 +272,38 @@
           "size": 20507061,
           "minOSVersion": "15.0",
           "localizedDescription": "官方 2.0.1（包内版本号显示为 20000.1.0，属正常）"
+        },
+        {
+          "version": "2.0",
+          "date": "2026-12-09T13:58:58.000Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.20.4",
+          "date": "2026-05-16T12:35:08.000Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "size": 31124277,
+          "minOSVersion": "11.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.20.3",
+          "date": "2026-03-15T17:52:47.000Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.3/PPSSPP-iOS-v1.20.3.ipa",
+          "size": 30981742,
+          "minOSVersion": "11.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "1.20.2",
+          "date": "2026-03-10T13:35:52.000Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.2/PPSSPP-iOS-v1.20.2.ipa",
+          "size": 30962097,
+          "minOSVersion": "11.0",
+          "localizedDescription": "官方历史版本"
         }
       ],
       "version": "2.0.1",
@@ -186,6 +330,30 @@
           "size": 15039389,
           "minOSVersion": "15.0",
           "localizedDescription": "官方 0.9.1；漫画源需在应用内自行添加"
+        },
+        {
+          "version": "0.9",
+          "date": "2026-10-16T22:25:27.000Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+          "size": 14753154,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.8.4",
+          "date": "2026-07-03T05:27:41.000Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.4/Aidoku.ipa",
+          "size": 10136987,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "0.8.3",
+          "date": "2026-05-18T19:02:38.000Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.3/Aidoku.ipa",
+          "size": 9287296,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
         }
       ],
       "version": "0.9.1",
@@ -212,6 +380,30 @@
           "size": 237418770,
           "minOSVersion": "15.0",
           "localizedDescription": "SE 版不走 JIT，装上即可用（速度受限）；追求性能可自行换 UTM-HV 包"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17T02:44:56.000Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-SE.ipa",
+          "size": 237108214,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "5.0.7",
+          "date": "2026-10-16T06:25:45.000Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.7/UTM-SE.ipa",
+          "size": 237075721,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
+        },
+        {
+          "version": "5.0.6",
+          "date": "2026-09-24T05:35:31.000Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.6/UTM-SE.ipa",
+          "size": 237265886,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方历史版本"
         }
       ],
       "version": "5.0.9",
@@ -233,15 +425,47 @@
       "versions": [
         {
           "version": "1.22.2",
-          "date": "2026-12-22T07:03:20.000Z",
+          "date": "2025-11-20T00:17:08.000Z",
           "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
           "size": 461036714,
           "minOSVersion": "12.0",
           "localizedDescription": "官方 buildbot 稳定版，461MB 已内置全部核心，装完直接选核心开跑"
+        },
+        {
+          "version": "1.22.1",
+          "date": "2025-11-15T00:56:28.000Z",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.22.1/apple/ios-arm64/RetroArch.ipa",
+          "size": 460507405,
+          "minOSVersion": "12.0",
+          "localizedDescription": "官方 1.22.1 稳定版（buildbot 归档）"
+        },
+        {
+          "version": "1.22.0",
+          "date": "2025-11-14T15:58:25.000Z",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.22.0/apple/ios-arm64/RetroArch.ipa",
+          "size": 460508148,
+          "minOSVersion": "12.0",
+          "localizedDescription": "官方 1.22.0 稳定版（buildbot 归档）"
+        },
+        {
+          "version": "1.21.0",
+          "date": "2025-05-01T00:17:50.000Z",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.21.0/apple/ios-arm64/RetroArch.ipa",
+          "size": 450589076,
+          "minOSVersion": "12.0",
+          "localizedDescription": "官方 1.21.0 稳定版（buildbot 归档）"
+        },
+        {
+          "version": "1.19.1",
+          "date": "2024-06-04T18:26:41.000Z",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.19.1/apple/ios-arm64/RetroArch.ipa",
+          "size": 337819512,
+          "minOSVersion": "13.0",
+          "localizedDescription": "官方 1.19.1 稳定版（buildbot 归档）"
         }
       ],
       "version": "1.22.2",
-      "versionDate": "2026-12-22T07:03:20.000Z",
+      "versionDate": "2025-11-20T00:17:08.000Z",
       "versionDescription": "官方 buildbot 稳定版，461MB 已内置全部核心，装完直接选核心开跑",
       "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
       "size": 461036714,
@@ -288,6 +512,15 @@
       "identifier": "czy-expand-2026-12-22",
       "title": "新增模拟器分类：Aidoku、UTM SE、RetroArch、Provenance",
       "caption": "侧载工具扩到 5 款（新增 UTM SE 虚拟机），并单独开出「游戏模拟器」分类：PPSSPP、RetroArch、Provenance 一并收录，Aidoku 作为开源漫画阅读器进了娱乐区。全部为开发者自己公开发布的官方安装包，直接指向上游下载，上游发新版这里会跟着更新。",
+      "date": "2026-12-22",
+      "tintColor": "0071e3",
+      "url": "https://zhanshenlzz.github.io/czy/",
+      "notify": true
+    },
+    {
+      "identifier": "czy-history-2026-12-22",
+      "title": "历史版本补全：38 个版本可随时回滚",
+      "caption": "SideStore 回溯到 0.6.0、LiveContainer 到 3.5.1、PPSSPP 到 1.20.2、Aidoku 到 0.8.3、UTM SE 到 5.0.6、RetroArch 到 1.19.1，StikDebug 补到 3.2.0——点进应用详情页就能看到全部版本，每个版本都带独立 manifest，可直接安装或回滚。红果短剧、AltStore Classic、Provenance 上游只放出过一个安装包，暂时没有旧版可补。",
       "date": "2026-12-22",
       "tintColor": "0071e3",
       "url": "https://zhanshenlzz.github.io/czy/",

@@ -5368,6 +5368,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jaxenisr.azaharipad@0.2.0/Azahar-iOS14-0.2.0.ipa",
       "size": 12592903,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "Spotube 6",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "Spotube Team",
+      "subtitle": "娱乐",
+      "localizedDescription": "开源音乐客户端，无需 Premium",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/org.spotube.spotube.Spotube.png",
+      "tintColor": "0071e3",
+      "category": "娱乐",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-22T12:08:12.230Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
+          "size": 47659467,
+          "minOSVersion": "15.0",
+          "localizedDescription": "官方 6.2.0 首次收录"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-22T12:08:12.230Z",
+      "versionDescription": "官方 6.2.0 首次收录",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
+      "size": 47659467,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

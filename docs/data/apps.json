@@ -5081,6 +5081,30 @@
       "localizedDescription": "任天堂 3DS 模拟器，无需 JIT",
       "icon": "icons/com.jaxenisr.azaharipad.png",
       "sourceIssue": 8
+    },
+    {
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "versions": [
+        {
+          "version": "1.0",
+          "build": "1",
+          "date": "2026-12-22T12:08:12.230Z",
+          "size": 47659467,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.spotube.spotube.Spotube@1.0/Spotube_6-1.0.ipa",
+          "notes": "官方 6.2.0 首次收录",
+          "notesAuto": false,
+          "issue": 9,
+          "releaseTag": "org.spotube.spotube.Spotube@1.0"
+        }
+      ],
+      "name": "Spotube 6",
+      "developerName": "Spotube Team",
+      "category": "c_fun",
+      "tintColor": "#0071e3",
+      "localizedDescription": "开源音乐客户端，无需 Premium",
+      "icon": "icons/org.spotube.spotube.Spotube.png",
+      "sourceIssue": 9
     }
   ]
 }

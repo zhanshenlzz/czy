@@ -6460,6 +6460,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.local.iPadn@2.3.5/ipadn-2.3.5.ipa",
       "size": 50052300,
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Misaka",
+      "bundleIdentifier": "com.straight-tamago.misakaRS",
+      "developerName": "straight-tamago",
+      "subtitle": "效率",
+      "localizedDescription": "支持 KFD 与 MDC 的个性化工具",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.straight-tamago.misakaRS.png",
+      "tintColor": "0071e3",
+      "category": "效率",
+      "versions": [
+        {
+          "version": "8.2.4Beta",
+          "date": "2026-12-23T06:44:45.519Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.straight-tamago.misakaRS@8.2.4Beta/Misaka-8.2.4Beta.ipa",
+          "size": 30735726,
+          "minOSVersion": "15.0",
+          "localizedDescription": "v8.2.4Beta（构建 1）首次收录\n安装包 29.3 MB · 最低 iOS 15.0\n开发者 straight-tamago"
+        }
+      ],
+      "version": "8.2.4Beta",
+      "versionDate": "2026-12-23T06:44:45.519Z",
+      "versionDescription": "v8.2.4Beta（构建 1）首次收录\n安装包 29.3 MB · 最低 iOS 15.0\n开发者 straight-tamago",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.straight-tamago.misakaRS@8.2.4Beta/Misaka-8.2.4Beta.ipa",
+      "size": 30735726,
+      "minOSVersion": "15.0"
     }
   ],
   "news": [

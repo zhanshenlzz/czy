@@ -6474,6 +6474,30 @@
       "localizedDescription": "Misskey 联邦社交客户端",
       "icon": "icons/com.poppingmoon.aria.png",
       "sourceIssue": 50
+    },
+    {
+      "bundleIdentifier": "app.local.iPadn",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "build": "41",
+          "date": "2026-12-23T06:41:14.991Z",
+          "size": 50052300,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.local.iPadn@2.3.5/ipadn-2.3.5.ipa",
+          "notes": "v2.3.5（构建 41）首次收录\n安装包 47.7 MB · 最低 iOS 16.0\n开发者 mengangs",
+          "notesAuto": true,
+          "issue": 51,
+          "releaseTag": "app.local.iPadn@2.3.5"
+        }
+      ],
+      "name": "ipadn",
+      "developerName": "mengangs",
+      "category": "c_tool",
+      "tintColor": "#0071e3",
+      "localizedDescription": "在 iPhone 上搜索、下载自己拥有的 App（含历史版本），并可本机解密 IPA",
+      "icon": "icons/app.local.iPadn.png",
+      "sourceIssue": 51
     }
   ]
 }

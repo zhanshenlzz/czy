@@ -6434,6 +6434,32 @@
       "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.poppingmoon.aria@1.5.17/Aria-1.5.17.ipa",
       "size": 53343152,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "ipadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "侧载工具",
+      "localizedDescription": "在 iPhone 上搜索、下载自己拥有的 App（含历史版本），并可本机解密 IPA",
+      "iconURL": "https://zhanshenlzz.github.io/czy/icons/app.local.iPadn.png",
+      "tintColor": "0071e3",
+      "category": "侧载工具",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-12-23T06:41:14.991Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.local.iPadn@2.3.5/ipadn-2.3.5.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0",
+          "localizedDescription": "v2.3.5（构建 41）首次收录\n安装包 47.7 MB · 最低 iOS 16.0\n开发者 mengangs"
+        }
+      ],
+      "version": "2.3.5",
+      "versionDate": "2026-12-23T06:41:14.991Z",
+      "versionDescription": "v2.3.5（构建 41）首次收录\n安装包 47.7 MB · 最低 iOS 16.0\n开发者 mengangs",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.local.iPadn@2.3.5/ipadn-2.3.5.ipa",
+      "size": 50052300,
+      "minOSVersion": "16.0"
     }
   ],
   "news": [

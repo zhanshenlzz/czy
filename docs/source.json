@@ -153,7 +153,7 @@
           "downloadURL": "https://github.com/Leviidev/AeroStore/releases/download/v1.1.5/AeroStore.ipa",
           "size": 36086078,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "修复配对文件启动时被误删、AFC 传输失败\n适配 iOS 26/27 新配对格式，VPN 设备发现更稳"
         },
         {
           "version": "1.1.4",
@@ -198,7 +198,7 @@
       ],
       "version": "1.1.5",
       "versionDate": "2026-07-25T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "修复配对文件启动时被误删、AFC 传输失败\n适配 iOS 26/27 新配对格式，VPN 设备发现更稳",
       "downloadURL": "https://github.com/Leviidev/AeroStore/releases/download/v1.1.5/AeroStore.ipa",
       "size": 36086078,
       "minOSVersion": "15.0"
@@ -269,7 +269,7 @@
           "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/ed4bf1d/AliceHub-ed4bf1d-ios-unsigned.ipa",
           "size": 32998826,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "新增统一可搜索物品/卡牌自选器，覆盖多款游戏\nWeb/WASM 流畅度升级，修复兰斯 03 闪退等问题"
         },
         {
           "version": "0.1.1587",
@@ -314,7 +314,7 @@
       ],
       "version": "0.1.1560",
       "versionDate": "2026-12-21T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "新增统一可搜索物品/卡牌自选器，覆盖多款游戏\nWeb/WASM 流畅度升级，修复兰斯 03 闪退等问题",
       "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/ed4bf1d/AliceHub-ed4bf1d-ios-unsigned.ipa",
       "size": 32998826,
       "minOSVersion": "15.0"
@@ -419,7 +419,7 @@
           "downloadURL": "https://github.com/App-Maker-Software/AppMakerProfessional/releases/download/0.9.3/App.Maker.Pro.ipa",
           "size": 14493556,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "移除内置文本编辑器，开放自定义编辑器 API\n新增 Firefly 插件，多人功能已实现暂未启用"
         },
         {
           "version": "0.9.2",
@@ -448,7 +448,7 @@
       ],
       "version": "0.9.3",
       "versionDate": "2022-06-17T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "移除内置文本编辑器，开放自定义编辑器 API\n新增 Firefly 插件，多人功能已实现暂未启用",
       "downloadURL": "https://github.com/App-Maker-Software/AppMakerProfessional/releases/download/0.9.3/App.Maker.Pro.ipa",
       "size": 14493556,
       "minOSVersion": "15.0"
@@ -469,7 +469,7 @@
           "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-iOS.ipa",
           "size": 15653321,
           "minOSVersion": "17.4",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "可向 Mac 请求共用同一证书签名，不占名额\n证书报错提示更清晰，修复安装与配对问题"
         },
         {
           "version": "1.2.2",
@@ -514,7 +514,7 @@
       ],
       "version": "1.2.3",
       "versionDate": "2026-12-05T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "可向 Mac 请求共用同一证书签名，不占名额\n证书报错提示更清晰，修复安装与配对问题",
       "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-iOS.ipa",
       "size": 15653321,
       "minOSVersion": "17.4"
@@ -577,7 +577,7 @@
           "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.3/Blackbox-1.0.3-unsigned.ipa",
           "size": 813233,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "硬件页新增「核心配置」，屏幕/电池/硬盘/内存一屏看完\n附厂商对照与出处标注，未命中只显示原始编号"
         },
         {
           "version": "1.0.2",
@@ -606,7 +606,7 @@
       ],
       "version": "1.0.3",
       "versionDate": "2026-12-14T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "硬件页新增「核心配置」，屏幕/电池/硬盘/内存一屏看完\n附厂商对照与出处标注，未命中只显示原始编号",
       "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.3/Blackbox-1.0.3-unsigned.ipa",
       "size": 813233,
       "minOSVersion": "17.0"
@@ -693,12 +693,12 @@
           "downloadURL": "https://github.com/tls-inspector/tls-inspector/releases/download/1.0/Certificate-Inspector.ipa",
           "size": 4699491,
           "minOSVersion": "7.1",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "开源 TLS 连接检查工具，可查看、分析证书与连接详情\n首个正式版本（无版本更新日志，以上为功能介绍）"
         }
       ],
       "version": "1.0",
       "versionDate": "2016-04-12T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "开源 TLS 连接检查工具，可查看、分析证书与连接详情\n首个正式版本（无版本更新日志，以上为功能介绍）",
       "downloadURL": "https://github.com/tls-inspector/tls-inspector/releases/download/1.0/Certificate-Inspector.ipa",
       "size": 4699491,
       "minOSVersion": "7.1"
@@ -719,7 +719,7 @@
           "downloadURL": "https://github.com/clquwu/Cosmos-Music-Player/releases/download/1.3.2/Cosmos.Music.Player.ipa",
           "size": 8567235,
           "minOSVersion": "18.5",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "稳定性修复版：修复闪退、无损播放失败与暂停爆音\n修复歌单重复、专辑消失与 iCloud 同步问题"
         },
         {
           "version": "1.3.1",
@@ -764,7 +764,7 @@
       ],
       "version": "1.3.2",
       "versionDate": "2026-12-20T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "稳定性修复版：修复闪退、无损播放失败与暂停爆音\n修复歌单重复、专辑消失与 iCloud 同步问题",
       "downloadURL": "https://github.com/clquwu/Cosmos-Music-Player/releases/download/1.3.2/Cosmos.Music.Player.ipa",
       "size": 8567235,
       "minOSVersion": "18.5"
@@ -885,12 +885,12 @@
           "downloadURL": "https://github.com/GrassGuo2018/easytier-ios-15.5/releases/download/build-latest/EasyTier-iOS15.5-unsigned.ipa",
           "size": 27620243,
           "minOSVersion": "15.5",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "EasyTier iOS 客户端，iOS 15.5 适配版，TrollStore 安装\n未签名自动构建（无版本更新日志，以上为功能介绍）"
         }
       ],
       "version": "1.3.0",
       "versionDate": "2026-12-19T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "EasyTier iOS 客户端，iOS 15.5 适配版，TrollStore 安装\n未签名自动构建（无版本更新日志，以上为功能介绍）",
       "downloadURL": "https://github.com/GrassGuo2018/easytier-ios-15.5/releases/download/build-latest/EasyTier-iOS15.5-unsigned.ipa",
       "size": 27620243,
       "minOSVersion": "15.5"
@@ -977,7 +977,7 @@
           "downloadURL": "https://github.com/xXJSONDeruloXx/fliwheel/releases/download/v1.3.0/fliwheel-1.3.0-ios.ipa",
           "size": 4532489,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "新增 iPod nano 3G 固件支持，可玩内置时钟、日历与小游戏\n需自备解密的 nano 系统文件，游戏需自带正版拷贝"
         },
         {
           "version": "1.2.1",
@@ -990,7 +990,7 @@
       ],
       "version": "1.3.0",
       "versionDate": "2026-12-15T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "新增 iPod nano 3G 固件支持，可玩内置时钟、日历与小游戏\n需自备解密的 nano 系统文件，游戏需自带正版拷贝",
       "downloadURL": "https://github.com/xXJSONDeruloXx/fliwheel/releases/download/v1.3.0/fliwheel-1.3.0-ios.ipa",
       "size": 4532489,
       "minOSVersion": "15.0"
@@ -1011,12 +1011,12 @@
           "downloadURL": "https://github.com/spananide/fmhy-ios/releases/download/v1.7.0/FMHY-iOS-v1.7.0.ipa",
           "size": 4082950,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "分类浏览更方便：分组列表带站点数量与快速跳转\n滚动时分区标题固定，分类内筛选功能不变"
         }
       ],
       "version": "1.7.0",
       "versionDate": "2026-11-18T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "分类浏览更方便：分组列表带站点数量与快速跳转\n滚动时分区标题固定，分类内筛选功能不变",
       "downloadURL": "https://github.com/spananide/fmhy-ios/releases/download/v1.7.0/FMHY-iOS-v1.7.0.ipa",
       "size": 4082950,
       "minOSVersion": "17.0"
@@ -1037,7 +1037,7 @@
           "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.9/ForgeSign-2.8.9.ipa",
           "size": 4627317,
           "minOSVersion": "16.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "可从「文件」导入证书与描述文件，修复选择器置灰问题\n未签名 IPA，可用 AltServer 安装时签名"
         },
         {
           "version": "2.8.8",
@@ -1082,7 +1082,7 @@
       ],
       "version": "2.8.9",
       "versionDate": "2026-11-20T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "可从「文件」导入证书与描述文件，修复选择器置灰问题\n未签名 IPA，可用 AltServer 安装时签名",
       "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.9/ForgeSign-2.8.9.ipa",
       "size": 4627317,
       "minOSVersion": "16.0"
@@ -1103,12 +1103,12 @@
           "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
           "size": 2677959,
           "minOSVersion": "16.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 3.7.1；移除「收藏库体检」功能\n工具区保留 Star 同步、成就徽章、离线搜索、分享收藏夹\n收藏数据不受影响，最低支持 iOS 16.0"
         }
       ],
       "version": "3.7.1",
       "versionDate": "2026-11-28T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 3.7.1；移除「收藏库体检」功能\n工具区保留 Star 同步、成就徽章、离线搜索、分享收藏夹\n收藏数据不受影响，最低支持 iOS 16.0",
       "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
       "size": 2677959,
       "minOSVersion": "16.0"
@@ -1129,7 +1129,7 @@
           "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
           "size": 8552473,
           "minOSVersion": "18.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 4.2.9；修复容器列表单元格的副标题显示（#82）"
         },
         {
           "version": "4.2.8",
@@ -1174,7 +1174,7 @@
       ],
       "version": "4.2.9",
       "versionDate": "2026-05-02T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 4.2.9；修复容器列表单元格的副标题显示（#82）",
       "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
       "size": 8552473,
       "minOSVersion": "18.0"
@@ -1253,7 +1253,7 @@
           "downloadURL": "https://github.com/JohnnWi/homelab-project/releases/download/v1.6.2/Homelab.ipa",
           "size": 33523307,
           "minOSVersion": "26.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 1.6.2；移除设置中的加密货币捐赠入口\n清理相关文案，附带少量设置维护"
         },
         {
           "version": "1.6.1",
@@ -1298,7 +1298,7 @@
       ],
       "version": "1.6.2",
       "versionDate": "2026-05-06T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 1.6.2；移除设置中的加密货币捐赠入口\n清理相关文案，附带少量设置维护",
       "downloadURL": "https://github.com/JohnnWi/homelab-project/releases/download/v1.6.2/Homelab.ipa",
       "size": 33523307,
       "minOSVersion": "26.0"
@@ -1319,7 +1319,7 @@
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
           "size": 142303569,
           "minOSVersion": "15.5",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 3.4；兼容性更新，97% 的 F-Droid 应用可运行\nWord、Slack、Gmail 等更多安卓应用可打开\n新增日语，修复导入 .p12 闪退等问题"
         },
         {
           "version": "3.3",
@@ -1364,7 +1364,7 @@
       ],
       "version": "3.4",
       "versionDate": "2026-11-05T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 3.4；兼容性更新，97% 的 F-Droid 应用可运行\nWord、Slack、Gmail 等更多安卓应用可打开\n新增日语，修复导入 .p12 闪退等问题",
       "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
       "size": 142303569,
       "minOSVersion": "15.5"
@@ -1385,12 +1385,12 @@
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
           "size": 56732037,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "nightly 构建，每次提交后自动生成\n包含最新引擎与 screenpack，面向测试\n可能存在未覆盖的回归问题"
         }
       ],
       "version": "1.1",
       "versionDate": "2026-12-21T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "nightly 构建，每次提交后自动生成\n包含最新引擎与 screenpack，面向测试\n可能存在未覆盖的回归问题",
       "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
       "size": 56732037,
       "minOSVersion": "17.0"
@@ -1535,12 +1535,12 @@
           "downloadURL": "https://github.com/iPSX2/iPSX2/releases/download/v1.0.0/iPSX2-v1.0.0.ipa",
           "size": 13224804,
           "minOSVersion": "18.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 1.0.0 首版；iPhone/iPad 上的 PS2 模拟器\n内置 JIT 重编译器，需 iOS 18 及以上\n需自备 BIOS，JIT 需配合 StikDebug 开启"
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-11-12T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 1.0.0 首版；iPhone/iPad 上的 PS2 模拟器\n内置 JIT 重编译器，需 iOS 18 及以上\n需自备 BIOS，JIT 需配合 StikDebug 开启",
       "downloadURL": "https://github.com/iPSX2/iPSX2/releases/download/v1.0.0/iPSX2-v1.0.0.ipa",
       "size": 13224804,
       "minOSVersion": "18.0"
@@ -1677,7 +1677,7 @@
           "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/beta/Ksign.ipa",
           "size": 16229912,
           "minOSVersion": "16.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "Beta 构建；默认安装方式改为半本地（semi local）\niOS 26 应用禁用 Liquid Glass\n移除盗版源，版本号升至 1.6.1"
         },
         {
           "version": "1.6",
@@ -1722,7 +1722,7 @@
       ],
       "version": "1.6.1",
       "versionDate": "2026-10-22T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "Beta 构建；默认安装方式改为半本地（semi local）\niOS 26 应用禁用 Liquid Glass\n移除盗版源，版本号升至 1.6.1",
       "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/beta/Ksign.ipa",
       "size": 16229912,
       "minOSVersion": "16.0"
@@ -1777,7 +1777,7 @@
           "downloadURL": "https://github.com/Llloooggg/LetsFLUTssh/releases/download/v8.5.1/letsflutssh-8.5.1-ios-unsigned.ipa",
           "size": 26552015,
           "minOSVersion": "13.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 8.5.1；升级 russh 至 0.62.4\n修复三个认证前后 panic 相关 CVE 漏洞"
         },
         {
           "version": "8.5.0",
@@ -1822,7 +1822,7 @@
       ],
       "version": "8.5.1",
       "versionDate": "2026-07-25T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 8.5.1；升级 russh 至 0.62.4\n修复三个认证前后 panic 相关 CVE 漏洞",
       "downloadURL": "https://github.com/Llloooggg/LetsFLUTssh/releases/download/v8.5.1/letsflutssh-8.5.1-ios-unsigned.ipa",
       "size": 26552015,
       "minOSVersion": "13.0"
@@ -2117,7 +2117,7 @@
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
           "size": 3381818,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 1.7.1；电池能量可直接输入数字\n支持 1–100 Wh、保留两位小数，iPad 电池也能填\n未签名，需自签后安装"
         },
         {
           "version": "1.7.0",
@@ -2162,7 +2162,7 @@
       ],
       "version": "1.7.1",
       "versionDate": "2026-12-06T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 1.7.1；电池能量可直接输入数字\n支持 1–100 Wh、保留两位小数，iPad 电池也能填\n未签名，需自签后安装",
       "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
       "size": 3381818,
       "minOSVersion": "17.0"
@@ -2183,12 +2183,12 @@
           "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
           "size": 2447058,
           "minOSVersion": "14.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 1.0.2；「SetAppInfo」更名为「EditAppInfo」\n修改 IPA 信息，实现同一应用多开安装"
         }
       ],
       "version": "1.0",
       "versionDate": "2022-10-26T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 1.0.2；「SetAppInfo」更名为「EditAppInfo」\n修改 IPA 信息，实现同一应用多开安装",
       "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
       "size": 2447058,
       "minOSVersion": "14.0"
@@ -2251,12 +2251,12 @@
           "downloadURL": "https://github.com/annethereshewent/nds-plus/releases/download/0.6.0/NDS%2B.ipa",
           "size": 4380522,
           "minOSVersion": "18.1",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "官方 0.6.0；新增 Game Boy Advance 游戏支持\nDS 模拟器现可运行 GBA 游戏"
         }
       ],
       "version": "1.0",
       "versionDate": "2024-12-08T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "官方 0.6.0；新增 Game Boy Advance 游戏支持\nDS 模拟器现可运行 GBA 游戏",
       "downloadURL": "https://github.com/annethereshewent/nds-plus/releases/download/0.6.0/NDS%2B.ipa",
       "size": 4380522,
       "minOSVersion": "18.1"
@@ -2277,7 +2277,7 @@
           "downloadURL": "https://github.com/Shashi552/netscope/releases/download/v0.2.2/NetScope.ipa",
           "size": 585069,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "后台扫描不中断，锁屏/切应用继续扫\n静音音频保活，不打断音乐\n扫完本地通知报开端口与主机数"
         },
         {
           "version": "0.2.0",
@@ -2290,7 +2290,7 @@
       ],
       "version": "0.2.2",
       "versionDate": "2026-11-13T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "后台扫描不中断，锁屏/切应用继续扫\n静音音频保活，不打断音乐\n扫完本地通知报开端口与主机数",
       "downloadURL": "https://github.com/Shashi552/netscope/releases/download/v0.2.2/NetScope.ipa",
       "size": 585069,
       "minOSVersion": "17.0"
@@ -2311,12 +2311,12 @@
           "downloadURL": "https://github.com/NexSideloading/NexStore/releases/download/v1.2.0/NexStore.ipa",
           "size": 14975240,
           "minOSVersion": "16.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "修复安装卡在 Ready 的问题\n新增 NexRevokeDNS 动态支持\n集成 NexCerts 与证书 OCSP 状态检测"
         }
       ],
       "version": "1.2.0",
       "versionDate": "2026-10-31T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "修复安装卡在 Ready 的问题\n新增 NexRevokeDNS 动态支持\n集成 NexCerts 与证书 OCSP 状态检测",
       "downloadURL": "https://github.com/NexSideloading/NexStore/releases/download/v1.2.0/NexStore.ipa",
       "size": 14975240,
       "minOSVersion": "16.0"
@@ -2337,7 +2337,7 @@
           "downloadURL": "https://github.com/Nodewebzsz/oci-pool/releases/download/v1.1.82/OciPool-iOS-1.1.82-unsigned.ipa",
           "size": 4904122,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "账号配额快照持久化，多端共享缓存\n支持手动刷新配额\n兼容 Linux 工具栏布局测试"
         },
         {
           "version": "1.1.79",
@@ -2382,7 +2382,7 @@
       ],
       "version": "1.1.82",
       "versionDate": "2026-12-14T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "账号配额快照持久化，多端共享缓存\n支持手动刷新配额\n兼容 Linux 工具栏布局测试",
       "downloadURL": "https://github.com/Nodewebzsz/oci-pool/releases/download/v1.1.82/OciPool-iOS-1.1.82-unsigned.ipa",
       "size": 4904122,
       "minOSVersion": "17.0"
@@ -2635,7 +2635,7 @@
           "downloadURL": "https://github.com/Arrnav/photos-app/releases/download/v0.8.7/Photos.ipa",
           "size": 52807579,
           "minOSVersion": "18.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "新增文件夹浏览，按服务端目录查看原图\n相册页支持搜索、排序与新建相册\n适配 Immich 3.3.5/3.4.2"
         },
         {
           "version": "0.8.6",
@@ -2680,7 +2680,7 @@
       ],
       "version": "0.8.7",
       "versionDate": "2026-12-03T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "新增文件夹浏览，按服务端目录查看原图\n相册页支持搜索、排序与新建相册\n适配 Immich 3.3.5/3.4.2",
       "downloadURL": "https://github.com/Arrnav/photos-app/releases/download/v0.8.7/Photos.ipa",
       "size": 52807579,
       "minOSVersion": "18.0"
@@ -2701,7 +2701,7 @@
           "downloadURL": "https://github.com/wgh136/PicaComic/releases/download/v3.1.1/app-ios.ipa",
           "size": 82037444,
           "minOSVersion": "12.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "阅读器新增深色背景设置\n本地收藏支持多选\n修复缓存管理与自定义漫画源问题"
         },
         {
           "version": "3.1.0",
@@ -2746,7 +2746,7 @@
       ],
       "version": "3.1.1",
       "versionDate": "2024-05-03T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "阅读器新增深色背景设置\n本地收藏支持多选\n修复缓存管理与自定义漫画源问题",
       "downloadURL": "https://github.com/wgh136/PicaComic/releases/download/v3.1.1/app-ios.ipa",
       "size": 82037444,
       "minOSVersion": "12.0"
@@ -2833,7 +2833,7 @@
           "downloadURL": "https://github.com/pixes-app/pixes/releases/download/v1.2.3/pixes-ios.ipa",
           "size": 9594599,
           "minOSVersion": "16.6",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "搜索新增是否包含 AI 生成作品筛选\n多页面支持下拉刷新与刷新按钮\n修复菜单遮挡标题栏等问题"
         },
         {
           "version": "1.2.2",
@@ -2846,7 +2846,7 @@
       ],
       "version": "1.2.3",
       "versionDate": "2026-07-12T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "搜索新增是否包含 AI 生成作品筛选\n多页面支持下拉刷新与刷新按钮\n修复菜单遮挡标题栏等问题",
       "downloadURL": "https://github.com/pixes-app/pixes/releases/download/v1.2.3/pixes-ios.ipa",
       "size": 9594599,
       "minOSVersion": "16.6"
@@ -2991,12 +2991,12 @@
           "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
           "size": 108175347,
           "minOSVersion": "12.2",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "新增手柄配置器，触屏控制加震动反馈\n输入响应更快，窗口问题修复\n末个支持 iOS 12/13 的大版本"
         }
       ],
       "version": "2.2",
       "versionDate": "2023-05-06T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "新增手柄配置器，触屏控制加震动反馈\n输入响应更快，窗口问题修复\n末个支持 iOS 12/13 的大版本",
       "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
       "size": 108175347,
       "minOSVersion": "12.2"
@@ -3143,7 +3143,7 @@
           "downloadURL": "https://github.com/RajnishOne/qbitconnect/releases/download/v1.6.6/qBitConnect.ipa",
           "size": 11798221,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "界面优化与小幅改进\n修复若干问题"
         },
         {
           "version": "1.6.4",
@@ -3188,7 +3188,7 @@
       ],
       "version": "1.6.6",
       "versionDate": "2025-11-02T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "界面优化与小幅改进\n修复若干问题",
       "downloadURL": "https://github.com/RajnishOne/qbitconnect/releases/download/v1.6.6/qBitConnect.ipa",
       "size": 11798221,
       "minOSVersion": "15.0"
@@ -3209,12 +3209,12 @@
           "downloadURL": "https://github.com/DeeJayX/relay/releases/download/v2.1.1/Relay-2.1.1.ipa",
           "size": 1002652,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "手机连 VPN，同 Wi-Fi 电脑借它出网\n电脑无需装 VPN 或改路由（无版本更新日志，以上为功能介绍）"
         }
       ],
       "version": "2.1.1",
       "versionDate": "2026-11-18T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "手机连 VPN，同 Wi-Fi 电脑借它出网\n电脑无需装 VPN 或改路由（无版本更新日志，以上为功能介绍）",
       "downloadURL": "https://github.com/DeeJayX/relay/releases/download/v2.1.1/Relay-2.1.1.ipa",
       "size": 1002652,
       "minOSVersion": "15.0"
@@ -3235,12 +3235,12 @@
           "downloadURL": "https://github.com/reqable/reqable-app/releases/download/2.32.1/reqable-app-ios-arm64.ipa",
           "size": 65985322,
           "minOSVersion": "12.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "修复 API 集合子文件夹升级后变未命名\nJSON 树右键菜单新增节点搜索\n修复窗口最大化图标显示异常"
         }
       ],
       "version": "2.32.1",
       "versionDate": "2025-02-19T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "修复 API 集合子文件夹升级后变未命名\nJSON 树右键菜单新增节点搜索\n修复窗口最大化图标显示异常",
       "downloadURL": "https://github.com/reqable/reqable-app/releases/download/2.32.1/reqable-app-ios-arm64.ipa",
       "size": 65985322,
       "minOSVersion": "12.0"
@@ -3477,7 +3477,7 @@
           "downloadURL": "https://github.com/jorgepb96/scankit/releases/download/v1.0.6/ScanKit.ipa",
           "size": 2889686,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "扫描模式改为常驻按钮，支持双页分拆\n黑白/灰度色彩模式各自独立\n导出按所选 DPI，编辑不破坏原图"
         },
         {
           "version": "1.0.5",
@@ -3522,7 +3522,7 @@
       ],
       "version": "1.0.6",
       "versionDate": "2026-06-07T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "扫描模式改为常驻按钮，支持双页分拆\n黑白/灰度色彩模式各自独立\n导出按所选 DPI，编辑不破坏原图",
       "downloadURL": "https://github.com/jorgepb96/scankit/releases/download/v1.0.6/ScanKit.ipa",
       "size": 2889686,
       "minOSVersion": "17.0"
@@ -3543,7 +3543,7 @@
           "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/nightly/OpenScreenSharing.ipa",
           "size": 12169552,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "nightly 构建：自动化 TestFlight 发布，修复 Windows 构建；精简 Go 核心与各客户端代码"
         },
         {
           "version": "1.1.0",
@@ -3588,7 +3588,7 @@
       ],
       "version": "1.1.1",
       "versionDate": "2026-12-15T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "nightly 构建：自动化 TestFlight 发布，修复 Windows 构建；精简 Go 核心与各客户端代码",
       "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/nightly/OpenScreenSharing.ipa",
       "size": 12169552,
       "minOSVersion": "15.0"
@@ -3609,7 +3609,7 @@
           "downloadURL": "https://github.com/KawaiiAurora/SHSH-Wallet/releases/download/1.1/SHSH.Wallet.110.ipa",
           "size": 15246629,
           "minOSVersion": "10.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "1.1 新增：支持 SHSH.Host 保存 blobs，可自选保存源；设备筛选、搜索栏与全新「更多」页"
         },
         {
           "version": "1.0.1a",
@@ -3622,7 +3622,7 @@
       ],
       "version": "1.1",
       "versionDate": "2019-08-03T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "1.1 新增：支持 SHSH.Host 保存 blobs，可自选保存源；设备筛选、搜索栏与全新「更多」页",
       "downloadURL": "https://github.com/KawaiiAurora/SHSH-Wallet/releases/download/1.1/SHSH.Wallet.110.ipa",
       "size": 15246629,
       "minOSVersion": "10.0"
@@ -3767,7 +3767,7 @@
           "downloadURL": "https://github.com/CORBENDALLAS111/SideRelay/releases/download/v0.5.0/SideRelay.ipa",
           "size": 5072933,
           "minOSVersion": "18.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "0.5.0 单色新界面，Liquid Glass 风格；四步安装向导，支持热点直连与有线安装"
         },
         {
           "version": "0.4.0",
@@ -3812,7 +3812,7 @@
       ],
       "version": "0.5.0",
       "versionDate": "2026-11-09T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "0.5.0 单色新界面，Liquid Glass 风格；四步安装向导，支持热点直连与有线安装",
       "downloadURL": "https://github.com/CORBENDALLAS111/SideRelay/releases/download/v0.5.0/SideRelay.ipa",
       "size": 5072933,
       "minOSVersion": "18.0"
@@ -4541,7 +4541,7 @@
           "downloadURL": "https://github.com/venera-app/venera/releases/download/v1.6.3/venera-ios-1.6.3%2B163.ipa",
           "size": 15489327,
           "minOSVersion": "14.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "1.6.3 升级 Flutter 3.41.4；导入漫画可恢复已下载，新增设备专属设置，修复阅读器手势"
         },
         {
           "version": "1.6.2",
@@ -4586,7 +4586,7 @@
       ],
       "version": "1.6.3",
       "versionDate": "2026-03-08T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "1.6.3 升级 Flutter 3.41.4；导入漫画可恢复已下载，新增设备专属设置，修复阅读器手势",
       "downloadURL": "https://github.com/venera-app/venera/releases/download/v1.6.3/venera-ios-1.6.3%2B163.ipa",
       "size": 15489327,
       "minOSVersion": "14.0"
@@ -4741,12 +4741,12 @@
           "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1099/Sideload.ipa",
           "size": 19558685,
           "minOSVersion": "17.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "b1099 修复 GSA 重同步 cpd 错误；Anisette 服务器自动切换，-22406 错误可自愈重试"
         }
       ],
       "version": "0.1.0",
       "versionDate": "2026-12-21T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "b1099 修复 GSA 重同步 cpd 错误；Anisette 服务器自动切换，-22406 错误可自愈重试",
       "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1099/Sideload.ipa",
       "size": 19558685,
       "minOSVersion": "17.0"
@@ -4767,12 +4767,12 @@
           "downloadURL": "https://github.com/o2ol/clearnbox/releases/download/v0.0.1/CleanBox_0.0.1.ipa",
           "size": 215250,
           "minOSVersion": "15.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "0.0.1 首版：TrollStore 安全缓存清理，支持 iOS 15+，推荐使用 .tipa 安装"
         }
       ],
       "version": "0.0.1",
       "versionDate": "2026-07-15T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "0.0.1 首版：TrollStore 安全缓存清理，支持 iOS 15+，推荐使用 .tipa 安装",
       "downloadURL": "https://github.com/o2ol/clearnbox/releases/download/v0.0.1/CleanBox_0.0.1.ipa",
       "size": 215250,
       "minOSVersion": "15.0"
@@ -4893,7 +4893,7 @@
           "downloadURL": "https://github.com/xiaoqi419/joy-music-mobile/releases/download/v1.2.9/YueYin-1.2.9-unsigned.ipa",
           "size": 16756285,
           "minOSVersion": "15.1",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "1.2.9 新增多个公益音乐源适配"
         },
         {
           "version": "1.2.8",
@@ -4922,7 +4922,7 @@
       ],
       "version": "1.2.9",
       "versionDate": "2026-03-05T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "1.2.9 新增多个公益音乐源适配",
       "downloadURL": "https://github.com/xiaoqi419/joy-music-mobile/releases/download/v1.2.9/YueYin-1.2.9-unsigned.ipa",
       "size": 16756285,
       "minOSVersion": "15.1"
@@ -4943,7 +4943,7 @@
           "downloadURL": "https://github.com/LinYuanovo/BookSift/releases/download/v1.0.5/BookSift-ios-v1.0.5.ipa",
           "size": 75730925,
           "minOSVersion": "14.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "1.0.5 新增自动检查更新与下载进度显示；修复安卓首次启动卡 40% 的问题"
         },
         {
           "version": "1.0.4",
@@ -4980,7 +4980,7 @@
       ],
       "version": "1.0.5",
       "versionDate": "2026-12-11T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "1.0.5 新增自动检查更新与下载进度显示；修复安卓首次启动卡 40% 的问题",
       "downloadURL": "https://github.com/LinYuanovo/BookSift/releases/download/v1.0.5/BookSift-ios-v1.0.5.ipa",
       "size": 75730925,
       "minOSVersion": "14.0"
@@ -5001,12 +5001,12 @@
           "downloadURL": "https://github.com/jingweipro/SmartisanClock-iOS/releases/download/v0.1.0/SmartisanClock-iOS-v0.1.0-unsigned.ipa",
           "size": 8475324,
           "minOSVersion": "26.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "0.1.0 首个公开测试版：锤子时钟复刻，含世界时钟、闹钟、秒表与计时器，需 iOS 26+"
         }
       ],
       "version": "0.1.0",
       "versionDate": "2026-08-15T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "0.1.0 首个公开测试版：锤子时钟复刻，含世界时钟、闹钟、秒表与计时器，需 iOS 26+",
       "downloadURL": "https://github.com/jingweipro/SmartisanClock-iOS/releases/download/v0.1.0/SmartisanClock-iOS-v0.1.0-unsigned.ipa",
       "size": 8475324,
       "minOSVersion": "26.0"
@@ -5027,7 +5027,7 @@
           "downloadURL": "https://github.com/cc158999/EnSign/releases/download/2.1.5/ESign-2.1.5.1.ipa",
           "size": 15576147,
           "minOSVersion": "16.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "2.1.5 新增钥匙串隔离防多开数据共享；优化灵动岛与锁屏实时活动，后台下载更稳定"
         },
         {
           "version": "2.1.3",
@@ -5040,7 +5040,7 @@
       ],
       "version": "2.1.5",
       "versionDate": "2026-08-09T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "2.1.5 新增钥匙串隔离防多开数据共享；优化灵动岛与锁屏实时活动，后台下载更稳定",
       "downloadURL": "https://github.com/cc158999/EnSign/releases/download/2.1.5/ESign-2.1.5.1.ipa",
       "size": 15576147,
       "minOSVersion": "16.0"
@@ -5203,12 +5203,12 @@
           "downloadURL": "https://github.com/sqzr74110/ShunBox/releases/download/v0.1.0-beta.1/ShunBox-0.1.0-unsigned.ipa",
           "size": 2737956,
           "minOSVersion": "26.0",
-          "localizedDescription": "最新版本"
+          "localizedDescription": "0.1.0-beta.1 首个测试版：随身工具箱，图片转换、水印、铃声裁剪、PDF 合并等，需 iOS 26"
         }
       ],
       "version": "0.1.0",
       "versionDate": "2026-10-23T00:00:00.000Z",
-      "versionDescription": "最新版本",
+      "versionDescription": "0.1.0-beta.1 首个测试版：随身工具箱，图片转换、水印、铃声裁剪、PDF 合并等，需 iOS 26",
       "downloadURL": "https://github.com/sqzr74110/ShunBox/releases/download/v0.1.0-beta.1/ShunBox-0.1.0-unsigned.ipa",
       "size": 2737956,
       "minOSVersion": "26.0"

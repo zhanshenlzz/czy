@@ -6094,6 +6094,14 @@
       "category": "游戏模拟器",
       "versions": [
         {
+          "version": "1.8",
+          "date": "2026-12-26T13:47:41.471Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.8/VCMI-1.8.ipa",
+          "size": 33501373,
+          "minOSVersion": "12.0",
+          "localizedDescription": "版本 v1.7.5 → v1.8\n构建号 2026-08-13-6901839 → 2026-12-23-319be55\n安装包 26.9 MB → 31.9 MB（+5.1 MB，+19%）\n签名开发者 VCMI Team"
+        },
+        {
           "version": "1.7.5",
           "date": "2026-12-22T12:55:29.415Z",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.7.5/VCMI-1.7.5.ipa",
@@ -6102,11 +6110,11 @@
           "localizedDescription": "v1.7.5（构建 2026-08-13-6901839）首次收录\n安装包 26.9 MB · 最低 iOS 12.0\n开发者 VCMI Team"
         }
       ],
-      "version": "1.7.5",
-      "versionDate": "2026-12-22T12:55:29.415Z",
-      "versionDescription": "v1.7.5（构建 2026-08-13-6901839）首次收录\n安装包 26.9 MB · 最低 iOS 12.0\n开发者 VCMI Team",
-      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.7.5/VCMI-1.7.5.ipa",
-      "size": 28187923,
+      "version": "1.8",
+      "versionDate": "2026-12-26T13:47:41.471Z",
+      "versionDescription": "版本 v1.7.5 → v1.8\n构建号 2026-08-13-6901839 → 2026-12-23-319be55\n安装包 26.9 MB → 31.9 MB（+5.1 MB，+19%）\n签名开发者 VCMI Team",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.8/VCMI-1.8.ipa",
+      "size": 33501373,
       "minOSVersion": "12.0"
     },
     {

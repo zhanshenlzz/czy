@@ -6280,6 +6280,18 @@
       "bundleIdentifier": "eu.vcmi.vcmiclient",
       "versions": [
         {
+          "version": "1.8",
+          "build": "2026-12-23-319be55",
+          "date": "2026-12-26T13:47:41.471Z",
+          "size": 33501373,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.8/VCMI-1.8.ipa",
+          "notes": "版本 v1.7.5 → v1.8\n构建号 2026-08-13-6901839 → 2026-12-23-319be55\n安装包 26.9 MB → 31.9 MB（+5.1 MB，+19%）\n签名开发者 VCMI Team",
+          "notesAuto": true,
+          "issue": 73,
+          "releaseTag": "eu.vcmi.vcmiclient@1.8"
+        },
+        {
           "version": "1.7.5",
           "build": "2026-08-13-6901839",
           "date": "2026-12-22T12:55:29.415Z",
@@ -6298,7 +6310,7 @@
       "tintColor": "#0071e3",
       "localizedDescription": "《英雄无敌 III》开源引擎，需自备原版游戏数据",
       "icon": "icons/eu.vcmi.vcmiclient.png",
-      "sourceIssue": 31
+      "sourceIssue": 73
     },
     {
       "bundleIdentifier": "com.diasurgical.devilutionx",

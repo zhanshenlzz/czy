@@ -3664,11 +3664,19 @@
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "侧载工具",
-      "localizedDescription": "完全在 iPhone 上安装 SideStore，无需电脑与 AltServer，自动处理配对文件",
+      "localizedDescription": "完全在 iPhone 上安装 SideStore，无需电脑与",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.frizzlem.sideinstaller.png",
       "tintColor": "3B5BDB",
       "category": "侧载工具",
       "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-26T06:37:09.657Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.frizzlem.sideinstaller@2.7.1/SideInstaller-2.7.1.ipa",
+          "size": 13495981,
+          "minOSVersion": "17.4",
+          "localizedDescription": "版本 v2.6.0 → v2.7.1\n构建号 1（未变）\n安装包 12.4 MB → 12.9 MB（+454 KB，+4%）\n签名开发者 FrizzleM"
+        },
         {
           "version": "2.6.0",
           "date": "2026-12-20T00:00:00.000Z",
@@ -3718,11 +3726,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T00:00:00.000Z",
-      "versionDescription": "官方 2.6.0 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
+      "version": "2.7.1",
+      "versionDate": "2026-12-26T06:37:09.657Z",
+      "versionDescription": "版本 v2.6.0 → v2.7.1\n构建号 1（未变）\n安装包 12.4 MB → 12.9 MB（+454 KB，+4%）\n签名开发者 FrizzleM",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.frizzlem.sideinstaller@2.7.1/SideInstaller-2.7.1.ipa",
+      "size": 13495981,
       "minOSVersion": "17.4"
     },
     {

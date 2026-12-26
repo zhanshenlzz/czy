@@ -3057,6 +3057,18 @@
       "icon": "icons/com.pocketrealm.app.png",
       "versions": [
         {
+          "version": "3.1.0",
+          "build": "36",
+          "date": "2026-12-26T02:25:47.725Z",
+          "size": 20706269,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.pocketrealm.app@3.1.0/PocketRealm-3.1.0.ipa",
+          "notes": "版本 v2.8.0 → v3.1.0\n构建号 34 → 36\n安装包 19.6 MB → 19.7 MB（+119 KB，+1%）\n签名开发者 5phnix",
+          "notesAuto": true,
+          "issue": 52,
+          "releaseTag": "com.pocketrealm.app@3.1.0"
+        },
+        {
           "version": "2.8.0",
           "build": "34",
           "date": "2026-12-22T00:00:00Z",
@@ -3106,7 +3118,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 52
     },
     {
       "bundleIdentifier": "net.kdt.pojavlauncher",

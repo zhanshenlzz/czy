@@ -2928,6 +2928,14 @@
       "category": "游戏模拟器",
       "versions": [
         {
+          "version": "3.1.0",
+          "date": "2026-12-26T02:25:47.725Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.pocketrealm.app@3.1.0/PocketRealm-3.1.0.ipa",
+          "size": 20706269,
+          "minOSVersion": "16.0",
+          "localizedDescription": "版本 v2.8.0 → v3.1.0\n构建号 34 → 36\n安装包 19.6 MB → 19.7 MB（+119 KB，+1%）\n签名开发者 5phnix"
+        },
+        {
           "version": "2.8.0",
           "date": "2026-12-22T00:00:00.000Z",
           "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v3.0.0/ZRpgPlay-unsigned.ipa",
@@ -2968,11 +2976,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "2.8.0",
-      "versionDate": "2026-12-22T00:00:00.000Z",
-      "versionDescription": "官方 2.8.0 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/5phnix/PocketRealm/releases/download/v3.0.0/ZRpgPlay-unsigned.ipa",
-      "size": 20583902,
+      "version": "3.1.0",
+      "versionDate": "2026-12-26T02:25:47.725Z",
+      "versionDescription": "版本 v2.8.0 → v3.1.0\n构建号 34 → 36\n安装包 19.6 MB → 19.7 MB（+119 KB，+1%）\n签名开发者 5phnix",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.pocketrealm.app@3.1.0/PocketRealm-3.1.0.ipa",
+      "size": 20706269,
       "minOSVersion": "16.0"
     },
     {

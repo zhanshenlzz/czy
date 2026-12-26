@@ -2895,9 +2895,21 @@
       "developerName": "Duke486",
       "category": "c_fun",
       "tintColor": "#1C7ED6",
-      "localizedDescription": "原生 SwiftUI 的 Pixiv 第三方客户端，支持 iPhone、iPad 与 Mac，含下载与标签屏蔽",
+      "localizedDescription": "原生 SwiftUI 的 Pixiv 第三方客户端，支持 i",
       "icon": "icons/com.duke486.pixez.ipad.png",
       "versions": [
+        {
+          "version": "3.0.2",
+          "build": "579",
+          "date": "2026-12-26T02:29:02.795Z",
+          "size": 31478586,
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.duke486.pixez.ipad@3.0.2/PixAP-3.0.2.ipa",
+          "notes": "版本 v2.4.4 → v3.0.2\n构建号 576 → 579\n安装包 16.4 MB → 30.0 MB（+13.6 MB，+83%）\n签名开发者 Duke486",
+          "notesAuto": true,
+          "issue": 56,
+          "releaseTag": "com.duke486.pixez.ipad@3.0.2"
+        },
         {
           "version": "2.4.4",
           "build": "576",
@@ -2958,7 +2970,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 56
     },
     {
       "bundleIdentifier": "dev.nyne.pixes",

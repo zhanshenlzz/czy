@@ -2630,11 +2630,19 @@
       "bundleIdentifier": "dev.phoneme.emulator",
       "developerName": "phd051199",
       "subtitle": "游戏模拟器",
-      "localizedDescription": "J2ME / Java ME 模拟器，可运行复古 Java 手机游戏",
+      "localizedDescription": "J2ME / Java ME 模拟器，可运行复古 Java",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/dev.phoneme.emulator.png",
       "tintColor": "B5179E",
       "category": "游戏模拟器",
       "versions": [
+        {
+          "version": "0.3.10",
+          "date": "2026-12-26T07:16:40.932Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.phoneme.emulator@0.3.10/phoneME-0.3.10.ipa",
+          "size": 6010476,
+          "minOSVersion": "15.0",
+          "localizedDescription": "版本 v0.3.9 → v0.3.10\n构建号 9 → 10\n安装包 5.6 MB → 5.7 MB（+160 KB，+3%）\n签名开发者 phd051199"
+        },
         {
           "version": "0.3.9",
           "date": "2026-09-03T00:00:00.000Z",
@@ -2676,11 +2684,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "0.3.9",
-      "versionDate": "2026-09-03T00:00:00.000Z",
-      "versionDescription": "官方 0.3.9 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/phd051199/phoneME-iOS/releases/download/v0.3.9-build9/phoneME-unsigned.ipa",
-      "size": 5846477,
+      "version": "0.3.10",
+      "versionDate": "2026-12-26T07:16:40.932Z",
+      "versionDescription": "版本 v0.3.9 → v0.3.10\n构建号 9 → 10\n安装包 5.6 MB → 5.7 MB（+160 KB，+3%）\n签名开发者 phd051199",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.phoneme.emulator@0.3.10/phoneME-0.3.10.ipa",
+      "size": 6010476,
       "minOSVersion": "15.0"
     },
     {

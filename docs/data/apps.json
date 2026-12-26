@@ -6286,8 +6286,8 @@
           "size": 33501373,
           "minOSVersion": "12.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/eu.vcmi.vcmiclient@1.8/VCMI-1.8.ipa",
-          "notes": "版本 v1.7.5 → v1.8\n构建号 2026-08-13-6901839 → 2026-12-23-319be55\n安装包 26.9 MB → 31.9 MB（+5.1 MB，+19%）\n签名开发者 VCMI Team",
-          "notesAuto": true,
+          "notes": "改用 GPU 渲染大幅提速，新增敌方回合回放与 Lua 脚本支持，HotA 支持大改，存档可压缩，1.7 存档兼容。",
+          "notesAuto": false,
           "issue": 73,
           "releaseTag": "eu.vcmi.vcmiclient@1.8"
         },
@@ -6726,8 +6726,8 @@
           "size": 36427852,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.hjiangsu.thunder@0.9.1/Thunder-0.9.1.ipa",
-          "notes": "版本 v0.8.6 → v0.9.1\n构建号 95 → 103\n安装包 17.0 MB → 34.7 MB（+17.7 MB，+104%）\n最低系统 iOS 13.0 → 15.0\n签名开发者 thunder-app",
-          "notesAuto": true,
+          "notes": "新增私信、帖子与评论草稿，支持 PieFed 标签；0.9.1 热修复数据库损坏，可在报错界面清除。",
+          "notesAuto": false,
           "issue": 74,
           "releaseTag": "com.hjiangsu.thunder@0.9.1"
         },

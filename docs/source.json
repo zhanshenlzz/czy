@@ -4702,11 +4702,19 @@
       "bundleIdentifier": "com.wqguard.app",
       "developerName": "Kianuni",
       "subtitle": "侧载工具",
-      "localizedDescription": "只读式的沙盒越权检测与 IPA 审查工具，安装前先看清包内权限与注入内容",
+      "localizedDescription": "只读式的沙盒越权检测与 IPA 审查工具，安装前先看清包内权",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.wqguard.app.png",
       "tintColor": "495057",
       "category": "侧载工具",
       "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-26T06:38:27.591Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.wqguard.app@1.4.2/WQGuard-1.4.2.ipa",
+          "size": 3027285,
+          "minOSVersion": "16.0",
+          "localizedDescription": "版本 v1.3.7 → v1.4.2\n构建号 28 → 31\n安装包 2.7 MB → 2.9 MB（+232 KB，+8%）\n签名开发者 Kianuni"
+        },
         {
           "version": "1.3.7",
           "date": "2026-12-14T00:00:00.000Z",
@@ -4740,11 +4748,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.3.7",
-      "versionDate": "2026-12-14T00:00:00.000Z",
-      "versionDescription": "官方 1.3.7 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
-      "size": 2790172,
+      "version": "1.4.2",
+      "versionDate": "2026-12-26T06:38:27.591Z",
+      "versionDescription": "版本 v1.3.7 → v1.4.2\n构建号 28 → 31\n安装包 2.7 MB → 2.9 MB（+232 KB，+8%）\n签名开发者 Kianuni",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.wqguard.app@1.4.2/WQGuard-1.4.2.ipa",
+      "size": 3027285,
       "minOSVersion": "16.0"
     },
     {

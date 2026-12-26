@@ -4894,9 +4894,21 @@
       "developerName": "Kianuni",
       "category": "c_tool",
       "tintColor": "#495057",
-      "localizedDescription": "只读式的沙盒越权检测与 IPA 审查工具，安装前先看清包内权限与注入内容",
+      "localizedDescription": "只读式的沙盒越权检测与 IPA 审查工具，安装前先看清包内权",
       "icon": "icons/com.wqguard.app.png",
       "versions": [
+        {
+          "version": "1.4.2",
+          "build": "31",
+          "date": "2026-12-26T06:38:27.591Z",
+          "size": 3027285,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.wqguard.app@1.4.2/WQGuard-1.4.2.ipa",
+          "notes": "版本 v1.3.7 → v1.4.2\n构建号 28 → 31\n安装包 2.7 MB → 2.9 MB（+232 KB，+8%）\n签名开发者 Kianuni",
+          "notesAuto": true,
+          "issue": 59,
+          "releaseTag": "com.wqguard.app@1.4.2"
+        },
         {
           "version": "1.3.7",
           "build": "28",
@@ -4937,7 +4949,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 59
     },
     {
       "bundleIdentifier": "stream.yattee.app",

@@ -877,6 +877,18 @@
       "icon": "icons/com.johndie.crest.png",
       "versions": [
         {
+          "version": "1.2.1",
+          "build": "1",
+          "date": "2026-12-26T06:37:50.252Z",
+          "size": 6933260,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.johndie.crest@1.2.1/Crest-1.2.1.ipa",
+          "notes": "版本 v1.2.0 → v1.2.1\n构建号 1（未变）\n安装包 6.6 MB → 6.6 MB（+6.6 KB，+0%）\n签名开发者 Jond-ie",
+          "notesAuto": true,
+          "issue": 58,
+          "releaseTag": "com.johndie.crest@1.2.1"
+        },
+        {
           "version": "1.2.0",
           "build": "1",
           "date": "2026-12-20T00:00:00Z",
@@ -926,7 +938,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 58
     },
     {
       "bundleIdentifier": "net.sourceloc.DebToIPA",

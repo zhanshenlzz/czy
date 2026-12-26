@@ -2134,6 +2134,18 @@
       "icon": "icons/org.rhizomatica.mercury.png",
       "versions": [
         {
+          "version": "1.9.29",
+          "build": "1.9.29",
+          "date": "2026-12-26T06:40:22.585Z",
+          "size": 13273561,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.rhizomatica.mercury@1.9.29/Mercury-1.9.29.ipa",
+          "notes": "版本 v1.9.28 → v1.9.29\n构建号 1.9.28 → 1.9.29\n安装包 12.6 MB → 12.7 MB（+51.8 KB，+0%）\n签名开发者 Rhizomatica",
+          "notesAuto": true,
+          "issue": 62,
+          "releaseTag": "org.rhizomatica.mercury@1.9.29"
+        },
+        {
           "version": "1.9.28",
           "build": "1.9.28",
           "date": "2026-12-09T00:00:00Z",
@@ -2183,7 +2195,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 62
     },
     {
       "bundleIdentifier": "dev.cmwang.mibandpulse",

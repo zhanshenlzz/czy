@@ -2012,6 +2012,14 @@
       "category": "网络",
       "versions": [
         {
+          "version": "1.9.29",
+          "date": "2026-12-26T06:40:22.585Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.rhizomatica.mercury@1.9.29/Mercury-1.9.29.ipa",
+          "size": 13273561,
+          "minOSVersion": "17.0",
+          "localizedDescription": "版本 v1.9.28 → v1.9.29\n构建号 1.9.28 → 1.9.29\n安装包 12.6 MB → 12.7 MB（+51.8 KB，+0%）\n签名开发者 Rhizomatica"
+        },
+        {
           "version": "1.9.28",
           "date": "2026-12-09T00:00:00.000Z",
           "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.28/Mercury-1.9.28-ios-sideload.ipa",
@@ -2052,11 +2060,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.9.28",
-      "versionDate": "2026-12-09T00:00:00.000Z",
-      "versionDescription": "官方 1.9.28 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/Rhizomatica/mercury/releases/download/v1.9.28/Mercury-1.9.28-ios-sideload.ipa",
-      "size": 13220553,
+      "version": "1.9.29",
+      "versionDate": "2026-12-26T06:40:22.585Z",
+      "versionDescription": "版本 v1.9.28 → v1.9.29\n构建号 1.9.28 → 1.9.29\n安装包 12.6 MB → 12.7 MB（+51.8 KB，+0%）\n签名开发者 Rhizomatica",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.rhizomatica.mercury@1.9.29/Mercury-1.9.29.ipa",
+      "size": 13273561,
       "minOSVersion": "17.0"
     },
     {

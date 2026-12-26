@@ -530,6 +530,14 @@
       "category": "娱乐",
       "versions": [
         {
+          "version": "1.6.4",
+          "date": "2026-12-26T06:41:51.477Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.audionplayer.audion@1.6.4/Audion-1.6.4.ipa",
+          "size": 15056254,
+          "minOSVersion": "14.0",
+          "localizedDescription": "版本 v1.6.3 → v1.6.4\n构建号 1.6.3 → 1.6.4\n安装包 12.9 MB → 14.4 MB（+1.5 MB，+12%）\n签名开发者 dupitydumb"
+        },
+        {
           "version": "1.6.3",
           "date": "2026-12-14T00:00:00.000Z",
           "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
@@ -554,11 +562,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.6.3",
-      "versionDate": "2026-12-14T00:00:00.000Z",
-      "versionDescription": "官方 1.6.3 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
-      "size": 13501925,
+      "version": "1.6.4",
+      "versionDate": "2026-12-26T06:41:51.477Z",
+      "versionDescription": "版本 v1.6.3 → v1.6.4\n构建号 1.6.3 → 1.6.4\n安装包 12.9 MB → 14.4 MB（+1.5 MB，+12%）\n签名开发者 dupitydumb",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.audionplayer.audion@1.6.4/Audion-1.6.4.ipa",
+      "size": 15056254,
       "minOSVersion": "14.0"
     },
     {

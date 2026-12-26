@@ -625,6 +625,18 @@
       "icon": "icons/com.audionplayer.audion.png",
       "versions": [
         {
+          "version": "1.6.4",
+          "build": "1.6.4",
+          "date": "2026-12-26T06:41:51.477Z",
+          "size": 15056254,
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.audionplayer.audion@1.6.4/Audion-1.6.4.ipa",
+          "notes": "版本 v1.6.3 → v1.6.4\n构建号 1.6.3 → 1.6.4\n安装包 12.9 MB → 14.4 MB（+1.5 MB，+12%）\n签名开发者 dupitydumb",
+          "notesAuto": true,
+          "issue": 63,
+          "releaseTag": "com.audionplayer.audion@1.6.4"
+        },
+        {
           "version": "1.6.3",
           "build": "1.6.3",
           "date": "2026-12-14T00:00:00Z",
@@ -654,7 +666,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 63
     },
     {
       "bundleIdentifier": "com.sociart.blackbox",

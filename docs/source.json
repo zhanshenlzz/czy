@@ -1482,11 +1482,19 @@
       "bundleIdentifier": "com.iamgasgass.iloaderx",
       "developerName": "iamgasgass",
       "subtitle": "侧载工具",
-      "localizedDescription": "在设备上一键安装 SideStore 与 LiveContainer，免电脑",
+      "localizedDescription": "在设备上一键安装 SideStore 与 LiveConta",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.iamgasgass.iloaderx.png",
       "tintColor": "0B7285",
       "category": "侧载工具",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-26T07:13:22.020Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.iamgasgass.iloaderx@1.8.0/iLoaderX-1.8.0.ipa",
+          "size": 26173861,
+          "minOSVersion": "17.4",
+          "localizedDescription": "版本 v1.7.5 → v1.8.0\n构建号 72 → 93\n安装包 24.0 MB → 25.0 MB（+954 KB，+4%）\n签名开发者 iamgasgass"
+        },
         {
           "version": "1.7.5",
           "date": "2026-12-21T00:00:00.000Z",
@@ -1528,11 +1536,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.7.5",
-      "versionDate": "2026-12-21T00:00:00.000Z",
-      "versionDescription": "官方 1.7.5 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
-      "size": 25197182,
+      "version": "1.8.0",
+      "versionDate": "2026-12-26T07:13:22.020Z",
+      "versionDescription": "版本 v1.7.5 → v1.8.0\n构建号 72 → 93\n安装包 24.0 MB → 25.0 MB（+954 KB，+4%）\n签名开发者 iamgasgass",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.iamgasgass.iloaderx@1.8.0/iLoaderX-1.8.0.ipa",
+      "size": 26173861,
       "minOSVersion": "17.4"
     },
     {

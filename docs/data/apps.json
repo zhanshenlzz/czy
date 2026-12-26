@@ -1594,9 +1594,21 @@
       "developerName": "iamgasgass",
       "category": "c_tool",
       "tintColor": "#0B7285",
-      "localizedDescription": "在设备上一键安装 SideStore 与 LiveContainer，免电脑",
+      "localizedDescription": "在设备上一键安装 SideStore 与 LiveConta",
       "icon": "icons/com.iamgasgass.iloaderx.png",
       "versions": [
+        {
+          "version": "1.8.0",
+          "build": "93",
+          "date": "2026-12-26T07:13:22.020Z",
+          "size": 26173861,
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.iamgasgass.iloaderx@1.8.0/iLoaderX-1.8.0.ipa",
+          "notes": "版本 v1.7.5 → v1.8.0\n构建号 72 → 93\n安装包 24.0 MB → 25.0 MB（+954 KB，+4%）\n签名开发者 iamgasgass",
+          "notesAuto": true,
+          "issue": 66,
+          "releaseTag": "com.iamgasgass.iloaderx@1.8.0"
+        },
         {
           "version": "1.7.5",
           "build": "72",
@@ -1647,7 +1659,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 66
     },
     {
       "bundleIdentifier": "io.github.ipsx2.iPSX2",

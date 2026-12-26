@@ -2920,11 +2920,19 @@
       "bundleIdentifier": "com.jevon.pocket8",
       "developerName": "Jevon Lipsey",
       "subtitle": "游戏模拟器",
-      "localizedDescription": "PICO-8 幻想主机的原生 iOS 模拟器，可直接加载卡带与手柄操作",
+      "localizedDescription": "PICO-8 幻想主机的原生 iOS 模拟器，可直接加载卡带",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.jevon.pocket8.png",
       "tintColor": "B5179E",
       "category": "游戏模拟器",
       "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-26T07:13:56.662Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jevon.pocket8@2.0.0/Pocket8-2.0.0.ipa",
+          "size": 4912862,
+          "minOSVersion": "15.0",
+          "localizedDescription": "版本 v1.6.2 → v2.0.0\n构建号 11 → 16\n安装包 18.6 MB → 4.7 MB（−13.9 MB，−75%）\n签名开发者 Jevon Lipsey"
+        },
         {
           "version": "1.6.2",
           "date": "2026-01-22T00:00:00.000Z",
@@ -2974,11 +2982,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.6.2",
-      "versionDate": "2026-01-22T00:00:00.000Z",
-      "versionDescription": "官方历史版本",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
-      "size": 19479747,
+      "version": "2.0.0",
+      "versionDate": "2026-12-26T07:13:56.662Z",
+      "versionDescription": "版本 v1.6.2 → v2.0.0\n构建号 11 → 16\n安装包 18.6 MB → 4.7 MB（−13.9 MB，−75%）\n签名开发者 Jevon Lipsey",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jevon.pocket8@2.0.0/Pocket8-2.0.0.ipa",
+      "size": 4912862,
       "minOSVersion": "15.0"
     },
     {

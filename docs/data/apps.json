@@ -3088,9 +3088,21 @@
       "developerName": "Jevon Lipsey",
       "category": "c_emu",
       "tintColor": "#B5179E",
-      "localizedDescription": "PICO-8 幻想主机的原生 iOS 模拟器，可直接加载卡带与手柄操作",
+      "localizedDescription": "PICO-8 幻想主机的原生 iOS 模拟器，可直接加载卡带",
       "icon": "icons/com.jevon.pocket8.png",
       "versions": [
+        {
+          "version": "2.0.0",
+          "build": "16",
+          "date": "2026-12-26T07:13:56.662Z",
+          "size": 4912862,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jevon.pocket8@2.0.0/Pocket8-2.0.0.ipa",
+          "notes": "版本 v1.6.2 → v2.0.0\n构建号 11 → 16\n安装包 18.6 MB → 4.7 MB（−13.9 MB，−75%）\n签名开发者 Jevon Lipsey",
+          "notesAuto": true,
+          "issue": 67,
+          "releaseTag": "com.jevon.pocket8@2.0.0"
+        },
         {
           "version": "1.6.2",
           "build": "11",
@@ -3151,7 +3163,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 67
     },
     {
       "bundleIdentifier": "com.pocketrealm.app",

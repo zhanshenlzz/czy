@@ -3550,6 +3550,18 @@
       "icon": "icons/ryuk2.anoxclan.com.png",
       "versions": [
         {
+          "version": "4.8.0",
+          "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-26T07:10:57.948Z",
+          "size": 55602180,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/ryuk2.anoxclan.com@4.8.0/RyukSign-4.8.0.ipa",
+          "notes": "版本 v4.5.0 → v4.8.0\n构建号 2dbf78cc8947292c963bcef71fbde7ffad2180b4（未变）\n安装包 21.7 MB → 53.0 MB（+31.3 MB，+144%）\n签名开发者 faroukbmiled",
+          "notesAuto": true,
+          "issue": 64,
+          "releaseTag": "ryuk2.anoxclan.com@4.8.0"
+        },
+        {
           "version": "4.5.0",
           "build": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
           "date": "2026-12-15T00:00:00Z",
@@ -3599,7 +3611,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 64
     },
     {
       "bundleIdentifier": "moe.sable.client",

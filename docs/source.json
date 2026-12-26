@@ -996,6 +996,14 @@
       "category": "游戏模拟器",
       "versions": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-26T07:18:22.157Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.fliwheel@1.4.0/fliwheel-1.4.0.ipa",
+          "size": 4674980,
+          "minOSVersion": "15.0",
+          "localizedDescription": "版本 v1.3.0 → v1.4.0\n构建号 1.3.0 → 1.4.0\n安装包 4.3 MB → 4.5 MB（+139 KB，+3%）\n签名开发者 JSONDerulo"
+        },
+        {
           "version": "1.3.0",
           "date": "2026-12-15T00:00:00.000Z",
           "downloadURL": "https://github.com/xXJSONDeruloXx/fliwheel/releases/download/v1.3.0/fliwheel-1.3.0-ios.ipa",
@@ -1012,11 +1020,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.3.0",
-      "versionDate": "2026-12-15T00:00:00.000Z",
-      "versionDescription": "新增 iPod nano 3G 固件支持，可玩内置时钟、日历与小游戏\n需自备解密的 nano 系统文件，游戏需自带正版拷贝",
-      "downloadURL": "https://github.com/xXJSONDeruloXx/fliwheel/releases/download/v1.3.0/fliwheel-1.3.0-ios.ipa",
-      "size": 4532489,
+      "version": "1.4.0",
+      "versionDate": "2026-12-26T07:18:22.157Z",
+      "versionDescription": "版本 v1.3.0 → v1.4.0\n构建号 1.3.0 → 1.4.0\n安装包 4.3 MB → 4.5 MB（+139 KB，+3%）\n签名开发者 JSONDerulo",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.fliwheel@1.4.0/fliwheel-1.4.0.ipa",
+      "size": 4674980,
       "minOSVersion": "15.0"
     },
     {

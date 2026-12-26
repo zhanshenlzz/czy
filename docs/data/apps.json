@@ -1108,6 +1108,18 @@
       "icon": "icons/io.github.fliwheel.png",
       "versions": [
         {
+          "version": "1.4.0",
+          "build": "1.4.0",
+          "date": "2026-12-26T07:18:22.157Z",
+          "size": 4674980,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.fliwheel@1.4.0/fliwheel-1.4.0.ipa",
+          "notes": "版本 v1.3.0 → v1.4.0\n构建号 1.3.0 → 1.4.0\n安装包 4.3 MB → 4.5 MB（+139 KB，+3%）\n签名开发者 JSONDerulo",
+          "notesAuto": true,
+          "issue": 72,
+          "releaseTag": "io.github.fliwheel@1.4.0"
+        },
+        {
           "version": "1.3.0",
           "build": "1.3.0",
           "date": "2026-12-15T00:00:00Z",
@@ -1127,7 +1139,9 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "tintColor": "#0071e3",
+      "sourceIssue": 72
     },
     {
       "bundleIdentifier": "de.spanani.fmhy",

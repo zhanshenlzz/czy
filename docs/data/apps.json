@@ -3239,9 +3239,21 @@
       "name": "PPSSPP",
       "developerName": "Henrik Rydgård",
       "category": "c_emu",
-      "localizedDescription": "PSP 模拟器 iOS 版，支持 Vulkan 渲染与存档互转",
+      "localizedDescription": "PSP 模拟器 iOS 版，支持 Vulkan 渲染与存档互",
       "icon": "icons/org.ppsspp.ppsspp.png",
       "versions": [
+        {
+          "version": "20000.2.0",
+          "build": "20000.2.0",
+          "date": "2026-12-26T07:12:04.725Z",
+          "size": 20556282,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ppsspp.ppsspp@20000.2.0/PPSSPP-20000.2.0.ipa",
+          "notes": "版本 v2.0.1 → v20000.2.0\n构建号 20000.1.0 → 20000.2.0\n安装包 19.6 MB → 19.6 MB（+48.1 KB，+0%）\n签名开发者 Henrik Rydgård",
+          "notesAuto": true,
+          "issue": 65,
+          "releaseTag": "org.ppsspp.ppsspp@20000.2.0"
+        },
         {
           "version": "2.0.1",
           "build": "20000.1.0",
@@ -3292,7 +3304,9 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "tintColor": "#0071e3",
+      "sourceIssue": 65
     },
     {
       "bundleIdentifier": "com.alzaden.prisim",

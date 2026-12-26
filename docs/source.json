@@ -3070,11 +3070,19 @@
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "developerName": "Henrik Rydgård",
       "subtitle": "游戏模拟器",
-      "localizedDescription": "PSP 模拟器 iOS 版，支持 Vulkan 渲染与存档互转",
+      "localizedDescription": "PSP 模拟器 iOS 版，支持 Vulkan 渲染与存档互",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/org.ppsspp.ppsspp.png",
       "tintColor": "0071e3",
       "category": "游戏模拟器",
       "versions": [
+        {
+          "version": "20000.2.0",
+          "date": "2026-12-26T07:12:04.725Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ppsspp.ppsspp@20000.2.0/PPSSPP-20000.2.0.ipa",
+          "size": 20556282,
+          "minOSVersion": "15.0",
+          "localizedDescription": "版本 v2.0.1 → v20000.2.0\n构建号 20000.1.0 → 20000.2.0\n安装包 19.6 MB → 19.6 MB（+48.1 KB，+0%）\n签名开发者 Henrik Rydgård"
+        },
         {
           "version": "2.0.1",
           "date": "2026-12-16T20:55:29.000Z",
@@ -3116,11 +3124,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "2.0.1",
-      "versionDate": "2026-12-16T20:55:29.000Z",
-      "versionDescription": "官方 2.0.1（包内版本号显示为 20000.1.0，属正常）",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-      "size": 20507061,
+      "version": "20000.2.0",
+      "versionDate": "2026-12-26T07:12:04.725Z",
+      "versionDescription": "版本 v2.0.1 → v20000.2.0\n构建号 20000.1.0 → 20000.2.0\n安装包 19.6 MB → 19.6 MB（+48.1 KB，+0%）\n签名开发者 Henrik Rydgård",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ppsspp.ppsspp@20000.2.0/PPSSPP-20000.2.0.ipa",
+      "size": 20556282,
       "minOSVersion": "15.0"
     },
     {

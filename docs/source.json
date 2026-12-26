@@ -324,11 +324,19 @@
       "bundleIdentifier": "com.mirazbakis.altload",
       "developerName": "Miraz B.",
       "subtitle": "侧载工具",
-      "localizedDescription": "一台设备搞定 AltStore / SideStore 安装，内置常见侧载工具的一键部署",
+      "localizedDescription": "一台设备搞定 AltStore / SideStore 安装",
       "iconURL": "https://zhanshenlzz.github.io/czy/icons/com.mirazbakis.altload.png",
       "tintColor": "0B7285",
       "category": "侧载工具",
       "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-26T07:15:37.920Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.mirazbakis.altload@3.1.0/AltLoad-3.1.0.ipa",
+          "size": 19886744,
+          "minOSVersion": "17.4",
+          "localizedDescription": "版本 v2.9.0 → v3.1.0\n构建号 28 → 30\n安装包 15.0 MB → 19.0 MB（+3.9 MB，+26%）\n签名开发者 Miraz B."
+        },
         {
           "version": "2.9.0",
           "date": "2026-12-21T00:00:00.000Z",
@@ -370,11 +378,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "2.9.0",
-      "versionDate": "2026-12-21T00:00:00.000Z",
-      "versionDescription": "官方 2.9.0 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-      "size": 15765806,
+      "version": "3.1.0",
+      "versionDate": "2026-12-26T07:15:37.920Z",
+      "versionDescription": "版本 v2.9.0 → v3.1.0\n构建号 28 → 30\n安装包 15.0 MB → 19.0 MB（+3.9 MB，+26%）\n签名开发者 Miraz B.",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.mirazbakis.altload@3.1.0/AltLoad-3.1.0.ipa",
+      "size": 19886744,
       "minOSVersion": "17.4"
     },
     {

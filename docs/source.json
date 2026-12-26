@@ -6570,6 +6570,14 @@
       "category": "网络",
       "versions": [
         {
+          "version": "0.9.1",
+          "date": "2026-12-26T13:48:33.149Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.hjiangsu.thunder@0.9.1/Thunder-0.9.1.ipa",
+          "size": 36427852,
+          "minOSVersion": "15.0",
+          "localizedDescription": "版本 v0.8.6 → v0.9.1\n构建号 95 → 103\n安装包 17.0 MB → 34.7 MB（+17.7 MB，+104%）\n最低系统 iOS 13.0 → 15.0\n签名开发者 thunder-app"
+        },
+        {
           "version": "0.8.6",
           "date": "2026-12-22T13:57:01.513Z",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.hjiangsu.thunder@0.8.6/Thunder-0.8.6.ipa",
@@ -6578,12 +6586,12 @@
           "localizedDescription": "v0.8.6（构建 95）首次收录\n安装包 17.0 MB · 最低 iOS 13.0\n开发者 thunder-app"
         }
       ],
-      "version": "0.8.6",
-      "versionDate": "2026-12-22T13:57:01.513Z",
-      "versionDescription": "v0.8.6（构建 95）首次收录\n安装包 17.0 MB · 最低 iOS 13.0\n开发者 thunder-app",
-      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.hjiangsu.thunder@0.8.6/Thunder-0.8.6.ipa",
-      "size": 17830940,
-      "minOSVersion": "13.0"
+      "version": "0.9.1",
+      "versionDate": "2026-12-26T13:48:33.149Z",
+      "versionDescription": "版本 v0.8.6 → v0.9.1\n构建号 95 → 103\n安装包 17.0 MB → 34.7 MB（+17.7 MB，+104%）\n最低系统 iOS 13.0 → 15.0\n签名开发者 thunder-app",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.hjiangsu.thunder@0.9.1/Thunder-0.9.1.ipa",
+      "size": 36427852,
+      "minOSVersion": "15.0"
     },
     {
       "name": "Aria",

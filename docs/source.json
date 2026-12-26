@@ -2128,6 +2128,14 @@
       "category": "效率",
       "versions": [
         {
+          "version": "1.8.0",
+          "date": "2026-12-26T06:39:42.553Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.zhaohe.MiniWatts@1.8.0/MiniWatts-1.8.0.ipa",
+          "size": 3533319,
+          "minOSVersion": "17.0",
+          "localizedDescription": "版本 v1.7.1 → v1.8.0\n构建号 23 → 30\n安装包 3.2 MB → 3.4 MB（+148 KB，+4%）\n签名开发者 zhaohe"
+        },
+        {
           "version": "1.7.1",
           "date": "2026-12-06T00:00:00.000Z",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
@@ -2176,11 +2184,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "1.7.1",
-      "versionDate": "2026-12-06T00:00:00.000Z",
-      "versionDescription": "官方 1.7.1；电池能量可直接输入数字\n支持 1–100 Wh、保留两位小数，iPad 电池也能填\n未签名，需自签后安装",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-      "size": 3381818,
+      "version": "1.8.0",
+      "versionDate": "2026-12-26T06:39:42.553Z",
+      "versionDescription": "版本 v1.7.1 → v1.8.0\n构建号 23 → 30\n安装包 3.2 MB → 3.4 MB（+148 KB，+4%）\n签名开发者 zhaohe",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.zhaohe.MiniWatts@1.8.0/MiniWatts-1.8.0.ipa",
+      "size": 3533319,
       "minOSVersion": "17.0"
     },
     {

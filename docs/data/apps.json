@@ -2580,6 +2580,18 @@
       "icon": "icons/app.ouro.host.png",
       "versions": [
         {
+          "version": "0.4.5",
+          "build": "16",
+          "date": "2026-12-26T07:14:42.969Z",
+          "size": 15222598,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ouro.host@0.4.5/Ouro-0.4.5.ipa",
+          "notes": "版本 v0.3.5 → v0.4.5\n构建号 10 → 16\n安装包 13.7 MB → 14.5 MB（+886 KB，+6%）\n签名开发者 mengangs",
+          "notesAuto": true,
+          "issue": 68,
+          "releaseTag": "app.ouro.host@0.4.5"
+        },
+        {
           "version": "0.3.5",
           "build": "10",
           "date": "2026-12-22T00:00:00Z",
@@ -2629,7 +2641,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 68
     },
     {
       "bundleIdentifier": "de.wiredframe.comicreader",

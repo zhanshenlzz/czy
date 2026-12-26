@@ -2446,6 +2446,14 @@
       "category": "侧载工具",
       "versions": [
         {
+          "version": "0.4.5",
+          "date": "2026-12-26T07:14:42.969Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ouro.host@0.4.5/Ouro-0.4.5.ipa",
+          "size": 15222598,
+          "minOSVersion": "17.0",
+          "localizedDescription": "版本 v0.3.5 → v0.4.5\n构建号 10 → 16\n安装包 13.7 MB → 14.5 MB（+886 KB，+6%）\n签名开发者 mengangs"
+        },
+        {
           "version": "0.3.5",
           "date": "2026-12-22T00:00:00.000Z",
           "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.5/OuroApp.ipa",
@@ -2486,11 +2494,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "0.3.5",
-      "versionDate": "2026-12-22T00:00:00.000Z",
-      "versionDescription": "官方 0.3.5 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.5/OuroApp.ipa",
-      "size": 14315646,
+      "version": "0.4.5",
+      "versionDate": "2026-12-26T07:14:42.969Z",
+      "versionDescription": "版本 v0.3.5 → v0.4.5\n构建号 10 → 16\n安装包 13.7 MB → 14.5 MB（+886 KB，+6%）\n签名开发者 mengangs",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ouro.host@0.4.5/Ouro-0.4.5.ipa",
+      "size": 15222598,
       "minOSVersion": "17.0"
     },
     {

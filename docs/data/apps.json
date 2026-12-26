@@ -430,8 +430,8 @@
           "size": 19886744,
           "minOSVersion": "17.4",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.mirazbakis.altload@3.1.0/AltLoad-3.1.0.ipa",
-          "notes": "版本 v2.9.0 → v3.1.0\n构建号 28 → 30\n安装包 15.0 MB → 19.0 MB（+3.9 MB，+26%）\n签名开发者 Miraz B.",
-          "notesAuto": true,
+          "notes": "一键全部更新，自选保留的扩展，App ID 余量提醒，锁屏后台刷新，新增 20 种语言。",
+          "notesAuto": false,
           "issue": 69,
           "releaseTag": "com.mirazbakis.altload@3.1.0"
         },
@@ -644,8 +644,8 @@
           "size": 15056254,
           "minOSVersion": "14.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.audionplayer.audion@1.6.4/Audion-1.6.4.ipa",
-          "notes": "版本 v1.6.3 → v1.6.4\n构建号 1.6.3 → 1.6.4\n安装包 12.9 MB → 14.4 MB（+1.5 MB，+12%）\n签名开发者 dupitydumb",
-          "notesAuto": true,
+          "notes": "星级评分与标签编辑，多源元数据补全（MusicBrainz 等），局域网传歌，USB DAC 与频谱图。",
+          "notesAuto": false,
           "issue": 63,
           "releaseTag": "com.audionplayer.audion@1.6.4"
         },
@@ -909,8 +909,8 @@
           "size": 6933260,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.johndie.crest@1.2.1/Crest-1.2.1.ipa",
-          "notes": "版本 v1.2.0 → v1.2.1\n构建号 1（未变）\n安装包 6.6 MB → 6.6 MB（+6.6 KB，+0%）\n签名开发者 Jond-ie",
-          "notesAuto": true,
+          "notes": "修复 WebDAV/UPnP 歌曲无法播放，链接文件夹显示歌曲信息，修复 Opus 封面与 Now Playing 闪黑。",
+          "notesAuto": false,
           "issue": 58,
           "releaseTag": "com.johndie.crest@1.2.1"
         },
@@ -1114,8 +1114,8 @@
           "size": 4674980,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/io.github.fliwheel@1.4.0/fliwheel-1.4.0.ipa",
-          "notes": "版本 v1.3.0 → v1.4.0\n构建号 1.3.0 → 1.4.0\n安装包 4.3 MB → 4.5 MB（+139 KB，+3%）\n签名开发者 JSONDerulo",
-          "notesAuto": true,
+          "notes": "与电脑同步模拟 iPod（USB/IP），同步的游戏可离线玩，游戏内断点续玩，转盘操作更灵敏。",
+          "notesAuto": false,
           "issue": 72,
           "releaseTag": "io.github.fliwheel@1.4.0"
         },
@@ -1631,8 +1631,8 @@
           "size": 26173861,
           "minOSVersion": "17.4",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.iamgasgass.iloaderx@1.8.0/iLoaderX-1.8.0.ipa",
-          "notes": "版本 v1.7.5 → v1.8.0\n构建号 72 → 93\n安装包 24.0 MB → 25.0 MB（+954 KB，+4%）\n签名开发者 iamgasgass",
-          "notesAuto": true,
+          "notes": "免 VPN 直连安装与续签，登录绕过 -29004，自定义主题色，安装更稳，配对可重试。",
+          "notesAuto": false,
           "issue": 66,
           "releaseTag": "com.iamgasgass.iloaderx@1.8.0"
         },
@@ -1786,8 +1786,8 @@
           "size": 26047998,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.kitemaps.ios@0.9.1/Kite_Maps-0.9.1.ipa",
-          "notes": "版本 v0.9.0 → v0.9.1\n构建号 581 → 645\n安装包 24.7 MB → 24.8 MB（+170 KB，+1%）\n签名开发者 MatteoFX1",
-          "notesAuto": true,
+          "notes": "导航语音自选，地图启动更快，离线地图更新修复，新增避开轮渡，限速标志按国家显示。",
+          "notesAuto": false,
           "issue": 60,
           "releaseTag": "app.kitemaps.ios@0.9.1"
         },
@@ -2041,8 +2041,8 @@
           "size": 3165113,
           "minOSVersion": "17.6",
           "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.6/Livebox-2.9.6-unsigned.ipa",
-          "notes": "官方历史版本",
-          "notesAuto": true
+          "notes": "推荐卡片新增翻译按钮，已添加或忽略的仓库永久排除，新增兴趣画像区与详情页忽略按钮。",
+          "notesAuto": false
         },
         {
           "version": "2.9.5",
@@ -2193,8 +2193,8 @@
           "size": 13273561,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.rhizomatica.mercury@1.9.29/Mercury-1.9.29.ipa",
-          "notes": "版本 v1.9.28 → v1.9.29\n构建号 1.9.28 → 1.9.29\n安装包 12.6 MB → 12.7 MB（+51.8 KB，+0%）\n签名开发者 Rhizomatica",
-          "notesAuto": true,
+          "notes": "FreeDV 与 ARQ 底层改进：LDPC 解码、轮询与重传优化，新增按日日志与 500Hz 会话支持。",
+          "notesAuto": false,
           "issue": 62,
           "releaseTag": "org.rhizomatica.mercury@1.9.29"
         },
@@ -2327,8 +2327,8 @@
           "size": 3533319,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.zhaohe.MiniWatts@1.8.0/MiniWatts-1.8.0.ipa",
-          "notes": "版本 v1.7.1 → v1.8.0\n构建号 23 → 30\n安装包 3.2 MB → 3.4 MB（+148 KB，+4%）\n签名开发者 zhaohe",
-          "notesAuto": true,
+          "notes": "新增电池档案（导入 iOS 分析日志看循环与容量），识别 AVS 可调电压，适配 iPhone Duo。",
+          "notesAuto": false,
           "issue": 61,
           "releaseTag": "org.zhaohe.MiniWatts@1.8.0"
         },
@@ -2613,8 +2613,8 @@
           "size": 15222598,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.ouro.host@0.4.5/Ouro-0.4.5.ipa",
-          "notes": "版本 v0.3.5 → v0.4.5\n构建号 10 → 16\n安装包 13.7 MB → 14.5 MB（+886 KB，+6%）\n签名开发者 mengangs",
-          "notesAuto": true,
+          "notes": "个人证书免吊销复用（SideStore 一键读取与 .p12 导入），免回环续签修复，固定到主屏幕带数据。",
+          "notesAuto": false,
           "issue": 68,
           "releaseTag": "app.ouro.host@0.4.5"
         },
@@ -2809,8 +2809,8 @@
           "size": 6010476,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/dev.phoneme.emulator@0.3.10/phoneME-0.3.10.ipa",
-          "notes": "版本 v0.3.9 → v0.3.10\n构建号 9 → 10\n安装包 5.6 MB → 5.7 MB（+160 KB，+3%）\n签名开发者 phd051199",
-          "notesAuto": true,
+          "notes": "修复触屏输入被全屏键盘桥接遮挡，模拟器触摸按压、拖动与释放更可靠。",
+          "notesAuto": false,
           "issue": 70,
           "releaseTag": "dev.phoneme.emulator@0.3.10"
         },
@@ -2882,8 +2882,8 @@
           "size": 52842929,
           "minOSVersion": "18.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ethwood.photos@0.8.8/Photos-0.8.8.ipa",
-          "notes": "版本 v0.8.7 → v0.8.8\n构建号 1（未变）\n安装包 50.4 MB → 50.4 MB（+34.5 KB，+0%）\n签名开发者 ethwood",
-          "notesAuto": true,
+          "notes": "服务端大视频一次下载后流畅播放，原图缓存按上限清理，修复最密网格空白格。",
+          "notesAuto": false,
           "issue": 55,
           "releaseTag": "com.ethwood.photos@0.8.8"
         },
@@ -3037,8 +3037,8 @@
           "size": 31478586,
           "minOSVersion": "26.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.duke486.pixez.ipad@3.0.2/PixAP-3.0.2.ipa",
-          "notes": "版本 v2.4.4 → v3.0.2\n构建号 576 → 579\n安装包 16.4 MB → 30.0 MB（+13.6 MB，+83%）\n签名开发者 Duke486",
-          "notesAuto": true,
+          "notes": "新增订阅清单与智能过滤（垃圾内容、攻击性评论、AI 过滤），备份包含订阅清单。",
+          "notesAuto": false,
           "issue": 56,
           "releaseTag": "com.duke486.pixez.ipad@3.0.2"
         },
@@ -3151,8 +3151,8 @@
           "size": 4912862,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.jevon.pocket8@2.0.0/Pocket8-2.0.0.ipa",
-          "notes": "版本 v1.6.2 → v2.0.0\n构建号 11 → 16\n安装包 18.6 MB → 4.7 MB（−13.9 MB，−75%）\n签名开发者 Jevon Lipsey",
-          "notesAuto": true,
+          "notes": "全面重制：9 款免费游戏开局，多卡带与快进，iCloud 同步存档，支持附近联机。",
+          "notesAuto": false,
           "issue": 67,
           "releaseTag": "com.jevon.pocket8@2.0.0"
         },
@@ -3235,8 +3235,8 @@
           "size": 20706269,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.pocketrealm.app@3.1.0/PocketRealm-3.1.0.ipa",
-          "notes": "版本 v2.8.0 → v3.1.0\n构建号 34 → 36\n安装包 19.6 MB → 19.7 MB（+119 KB，+1%）\n签名开发者 5phnix",
-          "notesAuto": true,
+          "notes": "新增 Discover 免费独立游戏目录，GPU 着色器与 PS1 存档槽、换盘，应用内更新检查。",
+          "notesAuto": false,
           "issue": 52,
           "releaseTag": "com.pocketrealm.app@3.1.0"
         },
@@ -3328,8 +3328,8 @@
           "size": 20556282,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/org.ppsspp.ppsspp@20000.2.0/PPSSPP-20000.2.0.ipa",
-          "notes": "版本 v2.0.1 → v20000.2.0\n构建号 20000.1.0 → 20000.2.0\n安装包 19.6 MB → 19.6 MB（+48.1 KB，+0%）\n签名开发者 Henrik Rydgård",
-          "notesAuto": true,
+          "notes": "PSP 模拟器，支持高清渲染、存档、联机与手柄。（无版本更新日志，以上为功能介绍）",
+          "notesAuto": false,
           "issue": 65,
           "releaseTag": "org.ppsspp.ppsspp@20000.2.0"
         },
@@ -3403,8 +3403,8 @@
           "size": 5586600,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.alzaden.prisim@1.0.5.1/Prisim-1.0.5.1.ipa",
-          "notes": "版本 v1.0.5 → v1.0.5.1\n构建号 7 → 8\n安装包 7.1 MB → 5.3 MB（−1.8 MB，−25%）\n签名开发者 Alzaden",
-          "notesAuto": true,
+          "notes": "扩展页支持与 MV3 兼容修复，起始页一键设置入口，标签页预览与性能优化，安装包更小。",
+          "notesAuto": false,
           "issue": 53,
           "releaseTag": "com.alzaden.prisim@1.0.5.1"
         },
@@ -3649,8 +3649,8 @@
           "size": 55602180,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/ryuk2.anoxclan.com@4.8.0/RyukSign-4.8.0.ipa",
-          "notes": "版本 v4.5.0 → v4.8.0\n构建号 2dbf78cc8947292c963bcef71fbde7ffad2180b4（未变）\n安装包 21.7 MB → 53.0 MB（+31.3 MB，+144%）\n签名开发者 faroukbmiled",
-          "notesAuto": true,
+          "notes": "新增文件与下载标签页，内置 VPN 安装，IDevice 免 VPN 安装，小组件、灵动岛与 Offload。",
+          "notesAuto": false,
           "issue": 64,
           "releaseTag": "ryuk2.anoxclan.com@4.8.0"
         },
@@ -3995,8 +3995,8 @@
           "size": 13495981,
           "minOSVersion": "17.4",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.frizzlem.sideinstaller@2.7.1/SideInstaller-2.7.1.ipa",
-          "notes": "版本 v2.6.0 → v2.7.1\n构建号 1（未变）\n安装包 12.4 MB → 12.9 MB（+454 KB，+4%）\n签名开发者 FrizzleM",
-          "notesAuto": true,
+          "notes": "修复登录报错 -20970（提示密码错误实为未声明来源），减少 -29004，首次登录约 40 秒。",
+          "notesAuto": false,
           "issue": 57,
           "releaseTag": "com.frizzlem.sideinstaller@2.7.1"
         },
@@ -4341,8 +4341,8 @@
           "size": 31695233,
           "minOSVersion": "13.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.songloft.songloftFlutter@2.13.17/Songloft-2.13.17.ipa",
-          "notes": "版本 v2.13.16 → v2.13.17\n构建号 1（未变）\n安装包 30.2 MB → 30.2 MB（+243 B，+0%）\n签名开发者 songloft-org",
-          "notesAuto": true,
+          "notes": "插件支持后台安装与进度查询，向插件粘贴剪贴板内容需用户确认。",
+          "notesAuto": false,
           "issue": 71,
           "releaseTag": "com.songloft.songloftFlutter@2.13.17"
         },
@@ -5025,8 +5025,8 @@
           "size": 13414126,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/warpscout-x/warpscout-x/releases/download/v2.6.0/WarpScout-X-2.6.0.ipa",
-          "notes": "官方历史版本",
-          "notesAuto": true
+          "notes": "一次检测最多 24 个 WARP 节点，可单独重测，节点与出口地区变化独立查看。",
+          "notesAuto": false
         },
         {
           "version": "2.5.0",
@@ -5076,8 +5076,8 @@
           "size": 3027285,
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.wqguard.app@1.4.2/WQGuard-1.4.2.ipa",
-          "notes": "版本 v1.3.7 → v1.4.2\n构建号 28 → 31\n安装包 2.7 MB → 2.9 MB（+232 KB，+8%）\n签名开发者 Kianuni",
-          "notesAuto": true,
+          "notes": "新增 CVE-2026-114015 本机隧道 TLS 劫持高危检测，侧载全流量隧道提醒，隧道扩展权限盘点。",
+          "notesAuto": false,
           "issue": 59,
           "releaseTag": "com.wqguard.app@1.4.2"
         },
@@ -5235,8 +5235,8 @@
           "size": 33499879,
           "minOSVersion": "15.0",
           "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.epiboly.legado@0.1.29/com.epiboly.legado-0.1.29.ipa",
-          "notes": "版本 v0.1.26 → v0.1.29\n构建号 41 → 44\n安装包 30.7 MB → 31.9 MB（+1.3 MB，+4%）\n签名开发者 Aminark",
-          "notesAuto": true,
+          "notes": "书源解析加速与大列表更流畅，书源失效自动切源，新增后台悬浮听书与迷你听书条。",
+          "notesAuto": false,
           "issue": 54,
           "releaseTag": "com.epiboly.legado@0.1.29"
         },

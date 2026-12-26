@@ -2630,6 +2630,14 @@
       "category": "效率",
       "versions": [
         {
+          "version": "0.8.8",
+          "date": "2026-12-26T02:27:57.866Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ethwood.photos@0.8.8/Photos-0.8.8.ipa",
+          "size": 52842929,
+          "minOSVersion": "18.0",
+          "localizedDescription": "版本 v0.8.7 → v0.8.8\n构建号 1（未变）\n安装包 50.4 MB → 50.4 MB（+34.5 KB，+0%）\n签名开发者 ethwood"
+        },
+        {
           "version": "0.8.7",
           "date": "2026-12-03T00:00:00.000Z",
           "downloadURL": "https://github.com/Arrnav/photos-app/releases/download/v0.8.7/Photos.ipa",
@@ -2678,11 +2686,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "0.8.7",
-      "versionDate": "2026-12-03T00:00:00.000Z",
-      "versionDescription": "新增文件夹浏览，按服务端目录查看原图\n相册页支持搜索、排序与新建相册\n适配 Immich 3.3.5/3.4.2",
-      "downloadURL": "https://github.com/Arrnav/photos-app/releases/download/v0.8.7/Photos.ipa",
-      "size": 52807579,
+      "version": "0.8.8",
+      "versionDate": "2026-12-26T02:27:57.866Z",
+      "versionDescription": "版本 v0.8.7 → v0.8.8\n构建号 1（未变）\n安装包 50.4 MB → 50.4 MB（+34.5 KB，+0%）\n签名开发者 ethwood",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.ethwood.photos@0.8.8/Photos-0.8.8.ipa",
+      "size": 52842929,
       "minOSVersion": "18.0"
     },
     {

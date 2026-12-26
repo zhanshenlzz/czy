@@ -3211,6 +3211,18 @@
       "icon": "icons/com.alzaden.prisim.png",
       "versions": [
         {
+          "version": "1.0.5.1",
+          "build": "8",
+          "date": "2026-12-26T02:26:19.454Z",
+          "size": 5586600,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.alzaden.prisim@1.0.5.1/Prisim-1.0.5.1.ipa",
+          "notes": "版本 v1.0.5 → v1.0.5.1\n构建号 7 → 8\n安装包 7.1 MB → 5.3 MB（−1.8 MB，−25%）\n签名开发者 Alzaden",
+          "notesAuto": true,
+          "issue": 53,
+          "releaseTag": "com.alzaden.prisim@1.0.5.1"
+        },
+        {
           "version": "1.0.5",
           "build": "7",
           "date": "2026-12-22T00:00:00Z",
@@ -3240,7 +3252,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 53
     },
     {
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",

@@ -1727,6 +1727,18 @@
       "icon": "icons/app.kitemaps.ios.png",
       "versions": [
         {
+          "version": "0.9.1",
+          "build": "645",
+          "date": "2026-12-26T06:39:04.225Z",
+          "size": 26047998,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/app.kitemaps.ios@0.9.1/Kite_Maps-0.9.1.ipa",
+          "notes": "版本 v0.9.0 → v0.9.1\n构建号 581 → 645\n安装包 24.7 MB → 24.8 MB（+170 KB，+1%）\n签名开发者 MatteoFX1",
+          "notesAuto": true,
+          "issue": 60,
+          "releaseTag": "app.kitemaps.ios@0.9.1"
+        },
+        {
           "version": "0.9.0",
           "build": "581",
           "date": "2026-12-19T00:00:00Z",
@@ -1776,7 +1788,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 60
     },
     {
       "bundleIdentifier": "nya.asami.ksign",

@@ -4321,6 +4321,18 @@
       "icon": "icons/com.songloft.songloftFlutter.png",
       "versions": [
         {
+          "version": "2.13.17",
+          "build": "1",
+          "date": "2026-12-26T07:17:32.028Z",
+          "size": 31695233,
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.songloft.songloftFlutter@2.13.17/Songloft-2.13.17.ipa",
+          "notes": "版本 v2.13.16 → v2.13.17\n构建号 1（未变）\n安装包 30.2 MB → 30.2 MB（+243 B，+0%）\n签名开发者 songloft-org",
+          "notesAuto": true,
+          "issue": 71,
+          "releaseTag": "com.songloft.songloftFlutter@2.13.17"
+        },
+        {
           "version": "2.13.16",
           "build": "1",
           "date": "2026-12-21T00:00:00Z",
@@ -4360,7 +4372,8 @@
           "notes": "官方历史版本",
           "notesAuto": true
         }
-      ]
+      ],
+      "sourceIssue": 71
     },
     {
       "bundleIdentifier": "com.surgeee.stevecfdns",

@@ -4088,6 +4088,14 @@
       "category": "娱乐",
       "versions": [
         {
+          "version": "2.13.17",
+          "date": "2026-12-26T07:17:32.028Z",
+          "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.songloft.songloftFlutter@2.13.17/Songloft-2.13.17.ipa",
+          "size": 31695233,
+          "minOSVersion": "13.0",
+          "localizedDescription": "版本 v2.13.16 → v2.13.17\n构建号 1（未变）\n安装包 30.2 MB → 30.2 MB（+243 B，+0%）\n签名开发者 songloft-org"
+        },
+        {
           "version": "2.13.16",
           "date": "2026-12-21T00:00:00.000Z",
           "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/dev/songloft-ios-nosign.ipa",
@@ -4120,11 +4128,11 @@
           "localizedDescription": "官方历史版本"
         }
       ],
-      "version": "2.13.16",
-      "versionDate": "2026-12-21T00:00:00.000Z",
-      "versionDescription": "官方 2.13.16 构建，作者在 GitHub Release 直接发布",
-      "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/dev/songloft-ios-nosign.ipa",
-      "size": 31694990,
+      "version": "2.13.17",
+      "versionDate": "2026-12-26T07:17:32.028Z",
+      "versionDescription": "版本 v2.13.16 → v2.13.17\n构建号 1（未变）\n安装包 30.2 MB → 30.2 MB（+243 B，+0%）\n签名开发者 songloft-org",
+      "downloadURL": "https://github.com/zhanshenlzz/czy/releases/download/com.songloft.songloftFlutter@2.13.17/Songloft-2.13.17.ipa",
+      "size": 31695233,
       "minOSVersion": "13.0"
     },
     {
